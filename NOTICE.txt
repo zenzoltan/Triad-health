@@ -1,1 +1,0 @@
-Local OCR components: Tesseract.js 7.0.0 (Apache-2.0), Tesseract.js-core 7.0.0 (Apache-2.0), English traineddata (see license). Sources: https://github.com/naptha/tesseract.js ; https://github.com/naptha/tesseract.js-core ; https://github.com/tesseract-ocr/tessdata. Bundled unmodified from installed packages. The receipt parser is part of Triad Health.
