@@ -1,13 +1,13 @@
 {
   "id": "./",
-  "name": "Equilibrium \u2013 Lifestyle Planner",
-  "short_name": "Equilibrium",
-  "lang": "hu",
+  "name": "Triad Health",
+  "short_name": "Triad Health",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#141816",
-  "theme_color": "#141816",
+  "background_color": "#141414",
+  "theme_color": "#141414",
   "icons": [
     {
       "src": "./icon-192.png",
