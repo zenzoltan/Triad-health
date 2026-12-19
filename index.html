@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Triad Health</title><!-- Increment triad-release with each HTML release for the in-app update prompt. The service worker stays unchanged. --><meta name="triad-release" content="133"><meta name="theme-color" content="#141414"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><style>:root{color-scheme:dark;--triad-141414:#141414;--triad-202020:#202020;--triad-292929:#292929;--triad-272727:#272727;--triad-282828:#282828;--triad-1a1a1a:#1a1a1a;--triad-171717:#171717;--triad-111:#111;--triad-222:#222;--triad-343434:#343434;--triad-383838:#383838;--triad-3a3a3a:#3a3a3a;--triad-424242:#424242;--triad-414141:#414141;--triad-444:#444;--triad-484848:#484848;--triad-303030:#303030;--triad-3c3c3c:#3c3c3c;--triad-555:#555;--triad-626262:#626262;--triad-777:#777;--triad-747474:#747474;--triad-8a8a8a:#8a8a8a;--triad-888:#888;--triad-999:#999;--triad-9a9a9a:#9a9a9a;--triad-aaa:#aaa;--triad-aaaaaa:#aaaaaa;--triad-bbb:#bbb;--triad-b8b8b8:#b8b8b8;--triad-ccc:#ccc;--triad-d4d4d4:#d4d4d4;--triad-ddd:#ddd;--triad-e5e5e5:#e5e5e5;--triad-ededed:#ededed;--triad-eee:#eee;--triad-f1f1f1:#f1f1f1;--triad-f2f2f2:#f2f2f2;--triad-f3f3f3:#f3f3f3;--triad-fff:#fff;--triad-ffffff:#ffffff;--triad-0007:#0007;--triad-91ce9e:#91ce9e;--triad-e99a96:#e99a96;--triad-e3a79b:#e3a79b;--triad-ffb5a8:#ffb5a8;--triad-321f20:#321f20;--triad-e6c19a:#e6c19a;--triad-e3b279:#e3b279;}
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Triad Health</title><!-- Increment triad-release with each HTML release for the in-app update prompt. The service worker stays unchanged. --><meta name="triad-release" content="135"><meta name="theme-color" content="#141414"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><style>:root{color-scheme:dark;--triad-141414:#141414;--triad-202020:#202020;--triad-292929:#292929;--triad-272727:#272727;--triad-282828:#282828;--triad-1a1a1a:#1a1a1a;--triad-171717:#171717;--triad-111:#111;--triad-222:#222;--triad-343434:#343434;--triad-383838:#383838;--triad-3a3a3a:#3a3a3a;--triad-424242:#424242;--triad-414141:#414141;--triad-444:#444;--triad-484848:#484848;--triad-303030:#303030;--triad-3c3c3c:#3c3c3c;--triad-555:#555;--triad-626262:#626262;--triad-777:#777;--triad-747474:#747474;--triad-8a8a8a:#8a8a8a;--triad-888:#888;--triad-999:#999;--triad-9a9a9a:#9a9a9a;--triad-aaa:#aaa;--triad-aaaaaa:#aaaaaa;--triad-bbb:#bbb;--triad-b8b8b8:#b8b8b8;--triad-ccc:#ccc;--triad-d4d4d4:#d4d4d4;--triad-ddd:#ddd;--triad-e5e5e5:#e5e5e5;--triad-ededed:#ededed;--triad-eee:#eee;--triad-f1f1f1:#f1f1f1;--triad-f2f2f2:#f2f2f2;--triad-f3f3f3:#f3f3f3;--triad-fff:#fff;--triad-ffffff:#ffffff;--triad-0007:#0007;--triad-91ce9e:#91ce9e;--triad-e99a96:#e99a96;--triad-e3a79b:#e3a79b;--triad-ffb5a8:#ffb5a8;--triad-321f20:#321f20;--triad-e6c19a:#e6c19a;--triad-e3b279:#e3b279;}
 :root[data-theme=light]{color-scheme:light;--triad-141414:#f5f5f5;--triad-202020:#ffffff;--triad-292929:#eeeeee;--triad-272727:#eeeeee;--triad-282828:#eeeeee;--triad-1a1a1a:#f8f8f8;--triad-171717:#ffffff;--triad-111:#ffffff;--triad-222:#d7d7d7;--triad-343434:#d8d8d8;--triad-383838:#dedede;--triad-3a3a3a:#dedede;--triad-424242:#cccccc;--triad-414141:#dddddd;--triad-444:#d0d0d0;--triad-484848:#d6d6d6;--triad-303030:#eeeeee;--triad-3c3c3c:#d9d9d9;--triad-555:#b9b9b9;--triad-626262:#c6c6c6;--triad-777:#777777;--triad-747474:#888888;--triad-8a8a8a:#888888;--triad-888:#777777;--triad-999:#656565;--triad-9a9a9a:#666666;--triad-aaa:#595959;--triad-aaaaaa:#595959;--triad-bbb:#555555;--triad-b8b8b8:#555555;--triad-ccc:#444444;--triad-d4d4d4:#363636;--triad-ddd:#333333;--triad-e5e5e5:#292929;--triad-ededed:#292929;--triad-eee:#252525;--triad-f1f1f1:#202020;--triad-f2f2f2:#202020;--triad-f3f3f3:#202020;--triad-fff:#202020;--triad-ffffff:#202020;--triad-0007:#0002;--triad-91ce9e:#24733b;--triad-e99a96:#9f332b;--triad-e3a79b:#9f332b;--triad-ffb5a8:#a13126;--triad-321f20:#fcebea;--triad-e6c19a:#855315;--triad-e3b279:#855315;}
  *{box-sizing:border-box}body{margin:0;background:var(--triad-141414);color:var(--triad-f1f1f1);font:15px system-ui}main{max-width:620px;margin:auto;padding:20px 20px 100px}h1{font-weight:500;letter-spacing:-1px}h2{font-size:18px;font-weight:500}small,label{color:var(--triad-aaaaaa)}section{background:var(--triad-202020);border:1px solid var(--triad-343434);border-radius:15px;padding:16px;margin:12px 0}input,button,select{font:inherit;color:inherit;background:var(--triad-292929);border:1px solid var(--triad-424242);border-radius:8px;padding:10px;max-width:100%}input[type=number]{width:100px}button{cursor:pointer}button.primary{background:var(--triad-e5e5e5);color:var(--triad-171717);width:100%;margin-top:10px}nav{position:fixed;bottom:0;left:0;right:0;background:var(--triad-202020);display:flex;justify-content:center;gap:3px;padding:10px}nav button{font-size:12px;padding:10px 6px}.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:10px 0}.green{color:var(--triad-e5e5e5)}.muted{color:var(--triad-aaaaaa)}progress{width:100%;accent-color:var(--triad-e5e5e5)}details{margin:10px 0}p{line-height:1.5}nav{padding:9px 0 calc(9px + env(safe-area-inset-bottom));border-top:1px solid var(--triad-343434);gap:0;background:var(--triad-141414)}nav button{width:min(25%,155px);height:48px;background:none;border:0;color:var(--triad-ffffff);display:grid;place-items:center;position:relative}nav svg{width:26px;height:26px}nav button.selected{color:var(--triad-ffffff)}nav button.selected:after{content:'';position:absolute;bottom:0;width:4px;height:4px;border-radius:50%;background:var(--triad-e5e5e5)}.subnav{display:flex;gap:6px;margin:20px 0 8px;border-bottom:1px solid var(--triad-343434)}.subnav button{flex:1;background:none;border:0;border-radius:0;color:var(--triad-aaaaaa);padding:12px 4px;font-size:13px}.subnav button.selected{color:var(--triad-ffffff);border-bottom:2px solid var(--triad-e5e5e5)}nav button.selected:after{display:none}nav button{color:var(--triad-fff)}nav button.selected svg{stroke-width:2.2}nav button.selected,nav button:active,nav button:focus{background:transparent;box-shadow:none}nav button{-webkit-tap-highlight-color:transparent}nav button:focus-visible{outline:1px solid var(--triad-aaa);outline-offset:-3px}nav button{width:24%;max-width:145px}input,select{min-width:0}input[type=checkbox]{accent-color:var(--triad-ddd)}select{max-width:100%}.datebar{display:flex;align-items:center;justify-content:space-between;margin:0 0 16px;gap:8px}.datebar button{background:transparent;border:none}.datebar .date{font-size:15px;display:flex;gap:9px;align-items:center}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.calendar button{padding:10px 0;background:none;border:0}.calendar button.chosen{background:var(--triad-eee);color:var(--triad-111)}.calendar button.realToday{outline:1px solid var(--triad-999)}.calendar small{padding:6px 0}.mealedit{border-top:1px solid var(--triad-383838);padding:12px 0}.mealedit select{width:100%;margin:7px 0}.mealedit input{width:88px}button.primary{font-weight:600}.warn{color:var(--triad-e6c19a)}.row>label{flex:1}h1{margin-top:8px}main{padding-top:calc(16px + env(safe-area-inset-top))}textarea{border:1px solid var(--triad-444)}.mealcard{border-top:1px solid var(--triad-383838);padding:15px 0}.mealcard:first-of-type{border-top:0}.mealname{display:flex;align-items:center;gap:8px;flex:1;min-width:0}.mealname input{flex:none}.mealname select{flex:1;width:100%;background:var(--triad-272727);min-width:0;font-size:14px}.macrogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;margin:12px 0}.macrogrid .metric{font-size:12px;color:var(--triad-bbb)}.metric strong{color:var(--triad-f3f3f3);font-weight:500}.meter{height:5px;background:var(--triad-424242);border-radius:4px;overflow:hidden;margin:6px 0}.meter i{height:100%;display:block;background:var(--triad-ddd);border-radius:4px}.mealfoot{display:flex;justify-content:space-between;align-items:center;gap:8px}.mealfoot input{width:72px}.recipeswitch{display:flex;gap:8px;margin:12px 0}.recipeswitch button{flex:1}
 .cookday{padding:10px 0;border-top:1px solid var(--triad-383838);margin-top:10px}
@@ -491,6 +491,19 @@ button.ingredient-link:focus-visible,.ingredient-data-icon:focus-visible{outline
 .sleepquick #sleepPlanError{margin:8px 0 0;font-size:12px}
 .sleepquick #sleepPlanError:empty{display:none}
 .sleepquick #sleepNotice{font-size:12px;margin:6px 0 0}
+
+.reviewfood{padding:9px 0;border-bottom:1px solid var(--triad-343434);display:grid;gap:4px}
+.reviewfoodhead{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px}
+.reviewfoodhead strong{white-space:nowrap;font-size:14px}
+.reviewfood small{line-height:1.45;overflow-wrap:anywhere}
+.reviewfoodactions{display:flex;justify-content:flex-end;align-items:center;gap:7px;flex-wrap:wrap}
+.reviewnutrient{padding:8px 0;border-bottom:1px solid var(--triad-343434);margin:0}
+.reviewnutrient summary{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;cursor:pointer}
+.reviewnutrient summary span:before{content:'›';margin-right:7px;color:var(--triad-aaa)}
+.reviewnutrient[open] summary span:before{content:'⌄'}
+.reviewnutrient summary strong{font-size:13px;font-weight:500;white-space:nowrap}
+.reviewnutrient .meter i{background:var(--triad-91ce9e)}
+.gapscroll>small{display:block;margin:7px 0}
 </style><main><aside id=appUpdate class=app-update hidden role=status><span>Update available</span><button id=reloadApp class=compact>Reload app</button><button id=dismissUpdate class=compact aria-label="Dismiss update">×</button></aside><div id="app"></div></main><div id="bottomStack"><div id="foodDock"></div><nav id="nav"></nav></div><script>
 const defaults={sleep:8,quality:4,work:[],food:[],goal:110,cal:2500,budget:15000,people:1,times:[90,0,45,0,30,0,60],freeze:true,shop:[],plan:[],sessions:[],recipes:[{name:'Seed oatmeal',p:24,k:540,time:5,life:1,items:[['Oats',100,1],['Pumpkin seeds',20,5]]},{name:'Red lentil stew',p:28,k:520,time:30,life:3,items:[['Red lentils',100,1.5],['Carrots',100,.5],['Onion',50,.6]]},{name:'Chickpea stew',p:25,k:550,time:25,life:3,items:[['Chickpeas (dry)',100,1.4],['Tomatoes',150,1]]},{name:'Salmon with potatoes',p:36,k:550,time:25,life:2,items:[['Salmon',150,10],['Potatoes',250,.45],['Broccoli',150,1.5]]},{name:'Egg and lentil bowl',p:32,k:590,time:25,life:3,items:[['Eggs (g)',120,2.2],['Red lentils',80,1.5]]}]};let s;try{s={...defaults,...JSON.parse(localStorage.getItem('equilibrium')||'{}')}}catch{s=defaults}const translations={"Magvas zabkása": "Seed oatmeal", "Vöröslencsés ragu": "Red lentil stew", "Csicseriborsós ragu": "Chickpea stew", "Lazac burgonyával": "Salmon with potatoes", "Tojásos lencsetál": "Egg and lentil bowl", "Zabpehely": "Oats", "Tökmag": "Pumpkin seeds", "Vöröslencse": "Red lentils", "Sárgarépa": "Carrots", "Vöröshagyma": "Onion", "Csicseriborsó (száraz)": "Chickpeas (dry)", "Paradicsom": "Tomatoes", "Lazac": "Salmon", "Burgonya": "Potatoes", "Brokkoli": "Broccoli", "Tojás (g)": "Eggs (g)", "Hétfő": "Monday", "Kedd": "Tuesday", "Szerda": "Wednesday", "Csütörtök": "Thursday", "Péntek": "Friday"}; for(const r of s.recipes){r.name=translations[r.name]||r.name;for(const i of r.items)i[0]=translations[i[0]]||i[0]} for(const x of [...s.shop,...s.food])x.name=translations[x.name]||x.name; let tab='Home';const days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];const $=id=>document.getElementById(id),v=id=>$(id).value,n=id=>Math.max(0,+v(id)||0),esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),ft=x=>Math.round(x).toLocaleString('en-GB')+' HUF',sum=k=>s.food.reduce((a,x)=>a+x[k],0),cost=r=>r.items.reduce((a,x)=>a+x[1]*x[2],0),total=()=>s.shop.reduce((a,x)=>a+(x.on?x.qty*x.price:0),0),ready=()=> (Number.isFinite(hours(currentSleep()))?hours(currentSleep()):s.sleep)<6||(currentSleep()?.quality||s.quality)<2?'Rest or light activity':(Number.isFinite(hours(currentSleep()))?hours(currentSleep()):s.sleep)<7.5||(currentSleep()?.quality||s.quality)<4?'Moderate intensity':'Follow your planned workout if you feel well';function save(){syncLowStock();syncNutritionDate();refreshAutoPortions();localStorage.setItem('equilibrium',JSON.stringify(s));render()}function field(id,label,value,type='number'){return `<div class=row><label>${label}</label><input id=${id} type=${type} ${type==='number'?'step=any min=0':''} value="${esc(value)}"></div>`}function add(r,count=1){r.items.forEach(([name,qty,price])=>{let x=s.shop.find(x=>stockKey(x.name)===stockKey(name)&&!x.done&&x.on);if(x){delete x.autoRefill;x.qty+=qty*count}else s.shop.push({name,qty:qty*count,price,on:true,done:false})})}function generate(){s.people=Math.max(1,n('people'));s.budget=n('budget');s.freeze=$('freeze').checked;s.times=days.map((_,i)=>n('t'+i));if(s.mealPreferences.some(x=>x.length)){generatePreferredWeek();return}let breakfasts=savedRecipes().filter(x=>x.r.slots.includes(0)),breakfastSpent=0;s.plan=days.map((_,i)=>{let b=breakfasts[i%breakfasts.length];if(!b||breakfastSpent+cost(b.r)*s.people>s.budget)return [null,null,null];breakfastSpent+=cost(b.r)*s.people;return [{r:b.i,source:i},null,null]});s.sessions=[];let remaining=s.times.map((t,i)=>Math.max(0,t-(s.plan[i][0]?s.recipes[s.plan[i][0].r].time:0))),spent=breakfastSpent;for(let d=0;d<7;d++){while(remaining[d]>=25){let opts=s.recipes.map((r,i)=>({...r,i})).filter(r=>r.saved&&r.slots.some(i=>i>0)&&r.time<=remaining[d]).sort((a,b)=>cost(a)-cost(b));if(!opts.length)break;let r=opts[s.sessions.length%opts.length],slots=[];for(let j=d;j<7&&j<d+(s.freeze?7:r.life);j++)for(let m=1;m<3;m++)if(!s.plan[j][m]&&r.slots.includes(m))slots.push([j,m]);let count=Math.min(6,slots.length,Math.floor((s.budget-spent)/Math.max(1,cost(r)*s.people)));if(count<=0)break;slots.slice(0,count).forEach(([j,m])=>s.plan[j][m]={r:r.i,source:d,frozen:j-d>=r.life});spent+=count*cost(r)*s.people;remaining[d]-=r.time;s.sessions.push({d,r:r.i,count:count*s.people,time:r.time})}}let available=s.budget-spent;for(let [d,meals] of s.plan.entries()){if(meals.some(m=>!m))continue;let energy=meals.reduce((a,m)=>a+nutrition(effectiveRecipe(m)).k,0),base=meals.reduce((a,m)=>a+cost(effectiveRecipe(m))*s.people,0);let scale=Math.max(1,Math.min(3,Math.floor(workoutTargets(d,true).cal/Math.max(1,energy)*4)/4,Math.floor((1+available/Math.max(1,base))*4)/4));meals.forEach(m=>m.mult=scale);available-=base*(scale-1)}s.weeks[monday(today())]={plan:s.plan,people:s.people,times:[...s.times],budget:s.budget,freeze:s.freeze};save()}
 
@@ -858,21 +871,37 @@ function markExtraEaten(x,on){if(!x||!!x.eaten===!!on)return;if(on){x.usedPortio
 function toggleExtra(i,on){let x=extras()[i];if(!x||!!x.eaten===!!on)return;if(on&&stockAmount(x.name)+.001<x.qty*extraPortions(x)&&!confirm('Not enough in Food Stash. Log the food anyway?')){render();return}markExtraEaten(x,on);save()}
 function removeExtra(i){let x=extras()[i];if(!x)return;if(x.eaten&&!confirm('Remove this eaten food from the log?'))return;if(x.eaten&&x.used)addStock(x.name,x.used,x.price,true);extras().splice(i,1);save()}
 function nutrientGaps(t=totals(),m=workoutTargets()){return [{i:-1,label:'Energy',value:t.k,target:m.cal,unit:'kcal',threshold:.90},{i:0,label:'Protein',value:t.a[0],target:m.protein,unit:'g',threshold:.95},{i:1,label:'Carbs',value:t.a[1],target:m.carbs,unit:'g',threshold:.85},{i:2,label:'Fat',value:t.a[2],target:m.fat,unit:'g',threshold:.85},...Object.entries(microDV).map(([i,v])=>({i:+i,label:nutrients[i],value:t.a[i],target:v,unit:units[i],threshold:.90}))].filter(g=>g.target>0&&g.value<g.target*g.threshold)}
-function autoPortionNotice(){let t=totals(),m=workoutTargets();if(!planned().length&&!extras().length)return '';let issues=nutrientGaps(t,m).map(g=>g.label);if(t.unknown)issues.push('missing nutrition data');else if(t.microUnknown)issues.push('incomplete micronutrient data');if(t.k>m.cal*1.10)issues.push('energy above target');if(!issues.length&&actualBreakdown(eatenTotals(),m))issues.push('above target');if(t.a[1]>m.carbs*1.15)issues.push('carbs above target');if(t.a[2]>m.fat*1.15)issues.push('fat above target');return issues.length?'<button class="portionwarning gaptrigger" onclick="openGapDialog()">Review nutrition · '+esc(issues.join(', '))+' '+chevron+'</button>':''}
-function gapAvailable(name){let reserved=combineRequirements(unconsumed()).filter(x=>stockKey(x.name)===stockKey(name)).reduce((a,x)=>a+x.qty,0)+extras().filter(x=>!x.eaten&&stockKey(x.name)===stockKey(name)).reduce((a,x)=>a+x.qty,0);return Math.max(0,stockAmount(name)-reserved)}
-let gapStashOnly=false;
+function reviewGaps(t,m){
+ let refs=[[-1,'Energy',m.cal,'kcal'],[0,'Protein',m.protein,'g'],[1,'Carbs',m.carbs,'g'],[2,'Fat',m.fat,'g'],[4,'MUFA',Number(s.fatGoal4)||0,'g'],[5,'PUFA',Number(s.fatGoal5)||0,'g'],...Object.entries(microDV).map(([i,v])=>[+i,nutrients[i],v,units[i]])];
+ return refs.map(([i,label,target,unit])=>({i,label,target,unit,value:i===-1?t.k:t.a[i]})).filter(g=>g.target>0&&Number.isFinite(g.value)&&g.value<g.target-.005);
+}
+function defaultGapBasis(){return eatenTotals().count||today()<realToday()?'logged':'planned'}
+function reviewBasisTotals(){return gapBasis==='planned'?totals():eatenTotals()}
+function reviewBasisTargets(){return workoutTargets(weekday(),gapBasis==='planned')}
+function autoPortionNotice(){
+ let actual=eatenTotals(),plan=totals(),m=workoutTargets(),hasPlan=planned().length||extras().length;
+ if(!hasPlan&&!actual.count)return '';
+ let logged=actual.count&&reviewGaps(actual,m).length,estimate=reviewGaps(plan,workoutTargets(weekday(),true)).length;
+ let issues=logged||estimate||actual.unknown||actual.microUnknown||plan.unknown||plan.microUnknown;
+ if(!issues&&!actualBreakdown(actual,m))return '';
+ let label=logged?'Review nutrition · '+logged+' below reference':estimate?'Review planned nutrition · '+estimate+' below reference':'Review nutrition';
+ return '<button class="portionwarning gaptrigger" onclick="openGapDialog()">'+esc(label)+' '+chevron+'</button>'
+}
+function gapAvailable(name){let reserved=combineRequirements(unconsumed()).filter(x=>stockKey(x.name)===stockKey(name)).reduce((a,x)=>a+x.qty,0)+extras().filter(x=>!x.eaten&&stockKey(x.name)===stockKey(name)).reduce((a,x)=>a+x.qty*extraPortions(x),0);return Math.max(0,stockAmount(name)-reserved)}
+let gapStashOnly=false,gapBasis='logged',gapChoices=[];
+function setGapBasis(basis){gapBasis=basis==='planned'?'planned':'logged';render()}
 function setGapSource(only){gapStashOnly=only;render()}
 function gapSuggestions(){let t=totals(),m=workoutTargets(),gaps=nutrientGaps(t,m),out=[];if(!gaps.length)return out;for(let name of nutritionFoodNames()){let stock=gapAvailable(name),z=nutrition({items:[[name,100,0]]});if(z.unknown||z.k<=0)continue;let isFat=z.a[2]>55,seed=/seed|nut|almond|walnut|tahini/i.test(name),dry=/dry|lentil|oats/i.test(name),max=isEgg(name)?150:isFat?20:seed?35:dry?80:150;let amounts=isEgg(name)?[50,100,150]:[10,20,30,50,80,100,150].filter(q=>q<=max);for(let qty of amounts){let inStock=stock+.001>=qty;if(gapStashOnly&&!inStock)continue;let benefit=gaps.reduce((sum,g)=>{let per=g.i===-1?z.k:z.a[g.i],missing=g.target-g.value;return sum+Math.min(missing,per*qty/100)/g.target*(g.i===-1||g.i===0?2:1)},0);let excess=Math.max(0,Math.max(0,t.k+z.k*qty/100-m.cal*1.05)-Math.max(0,t.k-m.cal*1.05))/Math.max(1,m.cal);let macroExcess=[m.protein,m.carbs,m.fat].reduce((sum,target,i)=>sum+(target>0?Math.max(0,Math.max(0,t.a[i]+z.a[i]*qty/100-target*1.15)-Math.max(0,t.a[i]-target*1.15))/target*(i===0?.25:1):0),0),score=benefit-2*excess-macroExcess;if(benefit>.015&&score>0)out.push({name,qty,score,inStock,k:z.k*qty/100,price:draftIngredientPrice(name),helps:gaps.filter(g=>(g.i===-1?z.k:z.a[g.i])*qty/100>=g.target*.04).map(g=>g.label)})}}out.sort((a,b)=>b.score-a.score);let seen=new Set();return out.filter(x=>{let key=stockKey(x.name);if(seen.has(key))return false;seen.add(key);return true}).slice(0,8)}
-function openGapDialog(){gapOpen=true;render()}
+function openGapDialog(){gapBasis=defaultGapBasis();gapOpen=true;render()}
 function closeGapDialog(){gapOpen=false;let d=$('gapDialog');if(d)d.close();render()}
 function showGapDialog(){let d=$('gapDialog');if(d&&!d.open)d.showModal()}
 function addGapFood(i){let x=gapSuggestions()[i];if(!x)return;let list=s.nutritionExtras[today()]||(s.nutritionExtras[today()]=[]);list.push({name:x.name,qty:x.qty,price:x.price,eaten:false,used:0});save()}
-function gapDataRows(){
+function gapDataRows(eatenOnly=false){
  let foods=new Map();
  function add(name,qty,slot){let key=stockKey(name),ref=nutritionReference(name);if(ref&&!customIngredientNutrition(name)&&!importedNutritionInfo(name)?.partial)return;
  let item=foods.get(key)||{name,qty:0,missing:!ref,slots:new Set()};item.qty+=qty;item.slots.add(mealNames[slot]||'Extra');foods.set(key,item)}
- for(let m of planned())for(let [n,g] of m.recipe.items)add(n,g*m.mult,m.slot);
- for(let x of extras())add(x.name,x.qty,extraMealSlot(x));return [...foods.values()]
+ for(let m of planned())if(!eatenOnly||m.eaten)for(let [n,g] of m.recipe.items)add(n,g*m.mult,m.slot);
+ for(let x of extras())if(!eatenOnly||x.eaten)add(x.name,x.qty,extraMealSlot(x));return [...foods.values()]
 }
 function gapSwapOptions(t,m){
  let result=[],base=planScore(t.a,t.k,m),rows=daily();
@@ -894,26 +923,101 @@ function applyGapSwap(slot,i,old){
  s.daily[today()]=swap.next;save()
 }
 function gapRecipes(){recipeMode='saved';recipeQuery='';go('Eat')}
+function reviewFoodPortions(name){
+ let c=stashCategory(name);
+ if(/powder|isolate|supplement|oil|lard|goose fat|duck fat|butter(?!.*(?:peanut|almond))|salt|spice|chili powder|vinegar|water|coffee|tea\b/i.test(name)&&!/nut butter|peanut butter|almond butter/i.test(name))return [];
+ if(isEgg(name))return [50,100];
+ if(c==='Nuts & seeds')return [15,25,30];
+ if(c==='Milk & drinks')return [100,150,200];
+ if(/dry|lentil|oats/i.test(name)&&!/cooked|canned/i.test(name))return [30,50,75];
+ if(c==='Fats'||c==='Pantry & snacks')return [];
+ return [50,100,150];
+}
+function reviewEatenFoods(){
+ let map=new Map();
+ function put(name,slot){let key=stockKey(name),v=map.get(key)||{name,slots:new Set()};v.slots.add(mealNames[slot]||'Extra');map.set(key,v)}
+ for(let m of planned())if(m.eaten)for(let [n,g] of m.recipe.items)if(g>0)put(n,m.slot);
+ for(let x of extras())if(x.eaten&&x.qty>0)put(x.name,extraMealSlot(x));
+ return map
+}
+function reviewCandidates(gaps){
+ let eaten=reviewEatenFoods(),out=[],seen=new Set();
+ for(let name of nutritionFoodNames()){
+  let key=stockKey(name);if(seen.has(key))continue;seen.add(key);
+  let ref=nutritionReference(name),p=reviewFoodPortions(name);if(!ref||!p.length)continue;
+  let z=nutrition({items:[[name,100,0]]});if(z.unknown||!(z.k>0))continue;
+  let available=gapAvailable(name),price=draftIngredientPrice(name);
+  for(let qty of p){
+   let inStock=available+.001>=qty;if(gapStashOnly&&!inStock)continue;
+   let values=gaps.map(g=>Math.max(0,(g.i===-1?z.k:z.a[g.i])*qty/100));
+   let cover=values.map((v,i)=>Math.min(1,v/Math.max(.001,gaps[i].target-gaps[i].value)));
+   // Score how broadly ordinary portions contribute; never disqualify food just because energy is above a target.
+   let score=cover.reduce((a,v,i)=>a+v*Math.min(1,(gaps[i].target-gaps[i].value)/gaps[i].target*4),0);
+   if(score>0)out.push({name,qty,price,inStock,k:z.k*qty/100,values,cover,score,earlier:eaten.get(key)?[...eaten.get(key).slots]:[]})
+  }
+ }
+ return out
+}
+function reviewBestFoods(candidates,gaps){
+ let rest=gaps.map(g=>g.target-g.value),ideas=[],used=new Set();
+ for(let j=0;j<3;j++){
+  let rank=candidates.filter(x=>!used.has(stockKey(x.name))).map(x=>({x,score:x.values.reduce((a,v,i)=>a+Math.min(rest[i],v)/gaps[i].target,0)*(x.inStock?1.06:1)})).sort((a,b)=>b.score-a.score||a.x.qty-b.x.qty);
+  if(!rank.length||rank[0].score<.01)break;
+  let x=rank[0].x;ideas.push(x);used.add(stockKey(x.name));rest=rest.map((v,i)=>Math.max(0,v-x.values[i]))
+ }
+ return ideas
+}
+function reviewForNutrient(candidates,gaps,i,earlier=false){
+ let g=gaps[i],need=g.target-g.value;
+ let list=candidates.filter(x=>x.values[i]>0&&(!earlier||x.earlier.length)).sort((a,b)=>{
+  let score=x=>Math.min(x.values[i]/need,1)+(x.inStock?.04:0)+Math.min(.04,x.score*.005);
+  return score(b)-score(a)||a.qty-b.qty
+ });
+ return list[0]||null
+}
+function reviewNumber(n){return Number(n.toFixed(n<1?2:1)).toString()}
+function reviewFoodRow(x,gaps,focus=-1,earlier=false){
+ if(!x)return '';
+ let j=gapChoices.push(x)-1,key=stockKey(x.name),pending=extras().some(e=>!e.eaten&&stockKey(e.name)===key);
+ let contributions=gaps.map((g,i)=>({label:g.label,unit:g.unit,v:x.values[i],i,g})).filter(y=>y.v>0&&(focus===y.i||focus===-1&&y.v>=y.g.target*.025)).sort((a,b)=>b.v/b.g.target-a.v/a.g.target);
+ let text=contributions.slice(0,focus===-1?5:1).map(y=>y.label+' +'+reviewNumber(y.v)+' '+y.unit).join(' · ');
+ let canAct=today()>=realToday()&&!earlier,shopping=s.shop.filter(v=>!v.done&&v.on&&stockKey(v.name)===key).reduce((n,v)=>n+v.qty,0),alreadyShopping=shopping>0&&shopping+.001>=Math.max(0,x.qty-gapAvailable(x.name));
+ return `<div class=reviewfood><div class=reviewfoodhead>${foodLabel(x.name,x.qty)}<strong>${quantityLabel(x.name,x.qty)}</strong></div><small>${esc(text)} · ${Math.round(x.k)} kcal${x.inStock?' · In stash':''}${x.earlier.length?' · Earlier: '+esc(x.earlier.join(', ')):''}${/dry|lentil|oats/i.test(x.name)&&!/cooked|canned/i.test(x.name)?' · Dry weight; prepare first':''}</small>${canAct?`<div class=reviewfoodactions>${pending?'<small>Already planned</small>':`<button class=compact onclick="addReviewFood(${j})">+ Plan food</button>`}${!x.inStock?(alreadyShopping?'<small>On Shop List</small>':`<button class=compact onclick="shopReviewFood(${j})">+ Shop List</button>`):''}</div>`:''}</div>`
+}
+function addReviewFood(i){
+ let x=gapChoices[i];if(!x||today()<realToday()||extras().some(e=>!e.eaten&&stockKey(e.name)===stockKey(x.name)))return;
+ let list=s.nutritionExtras[today()]||(s.nutritionExtras[today()]=[]);
+ list.push({name:x.name,qty:x.qty,price:x.price,eaten:false,used:0});save()
+}
+function shopReviewFood(i){
+ let x=gapChoices[i];if(!x||today()<realToday())return;
+ let pending=s.shop.filter(v=>!v.done&&v.on&&stockKey(v.name)===stockKey(x.name)).reduce((n,v)=>n+v.qty,0);
+ let amount=Math.max(0,x.qty-gapAvailable(x.name)-pending);
+ if(amount>.001)add({items:[[x.name,amount,x.price]]});save()
+}
 function gapDialogView(){
  if(!gapOpen)return '';
- let t=totals(),m=workoutTargets(),gaps=nutrientGaps(t,m),data=gapDataRows(),over=[['Energy',t.k,m.cal,1.1,'kcal'],['Carbs',t.a[1],m.carbs,1.15,'g'],['Fat',t.a[2],m.fat,1.15,'g']].filter(([,v,target,f])=>v>target*f);
- let suggest=!t.unknown&&!over.length&&gaps.length?gapSuggestions():[],swaps=!t.unknown&&(over.length||gaps.length&&!suggest.length)?gapSwapOptions(t,m):[];
- let html=`<dialog id=gapDialog class=gapdialog oncancel="event.preventDefault();closeGapDialog()"><div class=row><strong>Review daily nutrition</strong><button class=stashremove onclick="closeGapDialog()" aria-label="Close">×</button></div><div class=gapscroll>`;
- if(t.unknown)html+='<h2>Missing nutrition data</h2><p class=muted>Tap an ingredient to enter its label values. The daily totals will update when you save.</p>'+data.filter(x=>x.missing).map(x=>`<div class=row>${foodLabel(x.name,x.qty)}<small>${[...x.slots].join(' · ')} ›</small></div>`).join('');
- if(t.microUnknown&&data.some(x=>!x.missing))html+='<details><summary>Incomplete micronutrient data</summary><p class=muted>Some vitamins, minerals or fats are estimates or unavailable. Their totals may be low.</p>'+data.filter(x=>!x.missing).map(x=>'<div class=row>'+foodLabel(x.name,x.qty)+'</div>').join('')+'</details>';
- html+=over.map(([label,v,target,,unit])=>`<div class="row warn"><span>${label} · ${Math.round(v)} / ${Math.round(target)} ${unit}</span><strong>+${Math.round(v-target)} ${unit}</strong></div>`).join('');
- html+=actualBreakdown(eatenTotals(),m);if(!t.unknown)html+=gaps.map(g=>`<div class=row><span>${g.label}</span><strong>${Math.round((g.target-g.value)*10)/10} ${g.unit} below target</strong></div>${nutrientExample(g)}`).join('');
- if(!t.unknown&&!over.length&&!gaps.length)html+='<p>No estimated shortfalls.</p>';
- if(!t.unknown&&(over.length||gaps.length)){
- let pending=planned().some(x=>!x.eaten);
- if(pending||!over.length||gaps.length)html+=`<div class="gap-source-switch"><button class="${!gapStashOnly?'primary':''}" aria-pressed="${!gapStashOnly}" onclick="setGapSource(false)">Best match</button><button class="${gapStashOnly?'primary':''}" aria-pressed="${gapStashOnly}" onclick="setGapSource(true)">Food Stash only</button></div>`;
- if(swaps.length)html+='<h2>Swap a planned meal</h2>'+swaps.map(x=>`<div class=mealcard><small>${mealNames[x.slot]} · ${esc(recipeDisplayName(s.recipes[x.old]))}</small><div class=row><strong>${esc(recipeDisplayName(s.recipes[x.i]))}</strong><button class=compact onclick="applyGapSwap(${x.slot},${x.i},${x.old})">Swap</button></div><small>Day · ${Math.round(t.k)} → ${Math.round(x.total.k)} kcal · ${Math.round(x.total.a[0])} g protein · ${x.available?'In stash':'Shopping needed'}</small></div>`).join('');
- else if(suggest.length)html+='<h2>Suggested foods</h2>'+suggest.map((x,i)=>`<div class=mealcard><div class=row>${foodLabel(x.name,x.qty)}<strong>${quantityLabel(x.name,x.qty)}</strong><button class=compact onclick="addGapFood(${i})">+ Add</button></div><small>${x.inStock?'In Food Stash':'Not enough in stash'} · ${Math.round(x.k)} kcal · ${ft(x.qty*x.price)}</small><p class=muted>${esc(x.helps.join(' · '))}</p></div>`).join('');
- else html+='<p class=muted>'+(over.length&&!pending?'No planned main meal left to swap. Logged meals stay unchanged.':gapStashOnly?'No suitable option in stock. Try Best match.':'No saved swap improves the estimated balance.')+'</p>';
- if(!suggest.length)html+='<button onclick="gapRecipes()">Plan a meal in Recipes</button>';
+ gapChoices=[];
+ let t=reviewBasisTotals(),m=reviewBasisTargets(),gaps=reviewGaps(t,m),data=gapDataRows(gapBasis==='logged'),candidates=reviewCandidates(gaps),ideas=reviewBestFoods(candidates,gaps),past=today()<realToday(),actual=gapBasis==='logged',logged=eatenTotals(),swaps=!actual&&!t.unknown?gapSwapOptions(t,m):[];
+ let html=`<dialog id=gapDialog class=gapdialog oncancel="event.preventDefault();closeGapDialog()"><div class=row><strong>Review daily nutrition</strong><button class=stashremove onclick="closeGapDialog()" aria-label="Close">×</button></div><div class=gapscroll><div class=gap-source-switch><button class="${actual?'primary':''}" aria-pressed="${actual}" onclick="setGapBasis('logged')">Eaten</button><button class="${actual?'':'primary'}" aria-pressed="${!actual}" onclick="setGapBasis('planned')">Planned</button></div>`;
+ if(actual&&!logged.count)html+='<p class=muted>No meals logged yet. Check Planned to review the menu.</p>';
+ if(t.unknown||t.microUnknown)html+='<details><summary>Incomplete nutrition data</summary><small>These foods have missing or estimated values. Tap to check their label data.</small>'+data.map(x=>'<div class=row>'+foodLabel(x.name,x.qty)+'</div>').join('')+'</details>';
+ if(t.unknown)html+='<small>Some contributions are unknown, so the gaps below are estimates only.</small>';
+ if(t.k>m.cal)html+=`<small>Energy · ${Math.round(t.k)} / ${Math.round(m.cal)} kcal</small>`;
+ if(actual&&!logged.count)return html+'</div><button class=primary onclick="closeGapDialog()">Done</button></dialog>';
+ if(!gaps.length)html+='<p>Tracked reference goals reached'+(t.unknown||t.microUnknown?' in the available data':'')+'.</p>';
+ else {
+  html+=`<div class=gap-source-switch><button class="${!gapStashOnly?'primary':''}" aria-pressed="${!gapStashOnly}" onclick="setGapSource(false)">Best match</button><button class="${gapStashOnly?'primary':''}" aria-pressed="${gapStashOnly}" onclick="setGapSource(true)">Food Stash only</button></div><h2>${past?'Ideas for next time':'Food ideas'}</h2><small>Optional portions, if hungry or planning a meal. Choose what suits you; intake references are averages, not a daily pass/fail test.</small>`;
+  html+=ideas.length?ideas.map(x=>reviewFoodRow(x,gaps)).join(''):'<p class=muted>No suitable food data'+(gapStashOnly?' in stock. Try Best match.':'.')+'</p>';
+  html+='<h2>By nutrient</h2>'+gaps.map((g,i)=>{
+   let best=reviewForNutrient(candidates,gaps,i),earlier=actual?reviewForNutrient(candidates,gaps,i,true):null;
+   return `<details class=reviewnutrient><summary><span>${esc(g.label)}</span><strong>${reviewNumber(g.value)} / ${reviewNumber(g.target)} ${g.unit}</strong></summary><div class=meter><i style="width:${Math.min(100,g.value/g.target*100)}%"></i></div><small>${reviewNumber(g.target-g.value)} ${g.unit} below reference</small>${best?reviewFoodRow(best,gaps,i):'<p class=muted>No suitable match'+(gapStashOnly?' in stock':'')+'.</p>'}${earlier&&stockKey(earlier.name)!==stockKey(best?.name||'')?'<small>Could have included more with an earlier meal:</small>'+reviewFoodRow(earlier,gaps,i,true):''}</details>`
+  }).join('');
  }
- return html+'</div><button class=primary onclick="closeGapDialog()">Done</button></dialog>'
+ if(swaps.length)html+='<h2>Swap a planned meal</h2>'+swaps.map(x=>`<div class=mealcard><small>${mealNames[x.slot]} · ${esc(recipeDisplayName(s.recipes[x.old]))}</small><div class=row><strong>${esc(recipeDisplayName(s.recipes[x.i]))}</strong><button class=compact onclick="applyGapSwap(${x.slot},${x.i},${x.old})">Swap</button></div></div>`).join('');
+ return html+'<small>Values are estimates; only nutrients with available data and reference goals are reviewed. Logged meals stay unchanged.</small></div><button class=primary onclick="closeGapDialog()">Done</button></dialog>'
 }
+
 
 
 function setManualPortion(i,value){let raw=daily(),m=raw[i];if(!m||m.eaten)return;let q=Number(value);if(!Number.isFinite(q)||q<=0)return;s.daily[today()]=raw.map((x,j)=>j===i?{...x,mult:Math.min(10,q),manualPortion:true}:x);save()}
@@ -955,7 +1059,7 @@ function nutrientExample(g){
  return `<div class=gapexample>Next meal · ${foodLabel(x.name,x.q)} ${quantityLabel(x.name,x.q)}<br>≈ ${Math.round(x.amount*100)/100} ${g.unit} · ${Math.round(x.energy)} kcal${x.available?' · In stash':''}</div>`
 }
 function consumedNutrientsView(){let t=eatenTotals(),m=workoutTargets();return `<details ${consumedNutrientsOpen?'open':''} ontoggle="consumedNutrientsOpen=this.open"><summary>Other nutrients eaten</summary>${nutrients.slice(3).map((name,j)=>{let i=j+3,target=i===3?m.cal/90:i<=5?Number(s['fatGoal'+i])||0:microDV[i],metric=i<=5?'fat':i===6?'fiber':i<=11?'mineral':'vitamin',value=t.a[i],ref=target||t.fat;
- return `<div class="row nutrient-row" data-metric="${metric}"><span>${name}${i===3?' · limit':''}</span><strong>${value.toFixed(1)}${target?' / '+Math.round(target*10)/10:''} ${units[i]}${target&&value-target>.049?' (+'+Math.round((value-target)*10)/10+')':!target&&ref?' · '+Math.round(100*value/ref)+'% of fat':''}</strong></div><div class=meter data-metric="${metric}">${metricFill(value,ref)}</div>${i===14&&value<target&&!t.unknown?nutrientExample({i,value,target,unit:units[i]}):''}`}).join('')}<small>Stripes show the share above the reference. Daily values are not upper limits. MUFA and PUFA use total fat unless you set personal goals.</small>${t.unknown||t.microUnknown?'<p class=muted>Some nutrient totals are incomplete.</p>':''}</details>`}
+ return `<div class="row nutrient-row" data-metric="${metric}"><span>${name}${i===3?' · limit':''}</span><strong>${value.toFixed(1)}${target?' / '+Math.round(target*10)/10:''} ${units[i]}${target&&value-target>.049?' (+'+Math.round((value-target)*10)/10+')':!target&&ref?' · '+Math.round(100*value/ref)+'% of fat':''}</strong></div><div class=meter data-metric="${metric}">${metricFill(value,ref)}</div>`}).join('')}<small>Stripes show the share above the reference. Daily values are not upper limits. MUFA and PUFA use total fat unless you set personal goals.</small>${t.unknown||t.microUnknown?'<p class=muted>Some nutrient totals are incomplete.</p>':''}</details>`}
 // The adjusted target and actual excess are separate segments, on the same proportional scale.
 function workoutIntakeSegments(value,target,base){
  let scale=Math.max(target,value),extra=target-base;
@@ -2037,6 +2141,63 @@ $('nav').hidden=!!solo;$('nav').innerHTML=(solo?[]:['Home','Sleep','Eat','Exerci
 function go(t){t=validPage(t);if(t==='Cooked'||t==='Meal Prep')t='Daily';closeIngredientNutrition();if(t!=='Eat'||tab!=='Eat'){recipeInfoOpen=false;closeDraftRepair()}gapOpen=false;if(t!=='Exercise')workoutChangeOpen=false;if(t!=='Exercise')progressionOpen=false;if(t!=='Eat'&&draftStashPickerOpen)resetDraftStashPicker();if(stashDrag&&((stashDrag.kind==='group'&&t!=='Stash')||(stashDrag.kind==='recipe'&&t!=='Eat')||(stashDrag.kind==='home'&&t!=='Home')))finishStashDrag(null,stashDrag.mode,true);if(t!=='Shopping'&&t!=='Receipts')shopExpanded=-1;if(t!=='Stash'||tab!=='Stash'){stashInfoOpen=false;stashOpenGroups.clear()}if(t!=='Home'||tab!=='Home'){homeMealOpen=[false,false,false];homeSettings=false}if(t!=='Daily'||tab!=='Daily'){nutritionSettings=false;nutritionInfoOpen=false}if(t!=='Sleep'||tab!=='Sleep'){sleepSettings=false;sleepEditOpen=false;sleepNotice=''}if(t!=='Exercise'||tab!=='Exercise')exerciseSettings=false;tab=t;render();window.scrollTo(0,0)}
 let lastSleepOpenDate=realToday();
 function onSleepAppOpen(now=new Date()){checkBedtimeReminder(now);let key=dateKey(now),changed=recordWakeOnOpen(now),rollover=key!==lastSleepOpenDate&&today()===lastSleepOpenDate&&(tab==='Home'||tab==='Sleep'||nutritionTab(tab));lastSleepOpenDate=key;if(rollover){changeDate(key);return changed}if(changed){localStorage.setItem('equilibrium',JSON.stringify(s));if((tab==='Home'||tab==='Sleep'||tab==='Daily')&&today()===key)render()}return changed}
+
+// Curated, editable budget meals; a one-time migration preserves the user's recipe IDs, logs and favorites.
+// Reference portions are for one person; the existing recipe UI handles scaling (including four portions).
+const valueMealPack=[
+ ['lentil-carrot-rice','Red lentil, carrot & spinach rice bowl',[1,2],35,2,[['Red lentils',85],['Brown rice (dry)',70],['Carrots',130],['Spinach',80],['Onion',45],['Pumpkin seeds',20]],'Cook the lentils and brown rice according to the packets. Simmer the carrots and onion in a little water, fold in spinach and serve with unsalted pumpkin seeds.'],
+ ['lentil-egg-cabbage','Red lentil, egg & cabbage skillet',[0,1,2],30,2,[['Red lentils',70],['Eggs (g)',100],['Cabbage',140],['Carrots',80],['Potatoes',220],['Onion',40],['Pumpkin seeds',15]],'Cook the lentils and potatoes separately. Soften the onion, carrots and cabbage with a splash of water, add the lentils and fully cook the eggs.'],
+ ['pea-potato-egg','Green pea, potato & egg hash',[0,1,2],25,2,[['Green peas',180],['Eggs (g)',150],['Potatoes',230],['Carrots',80],['Onion',40],['Rye bread',65]],'Boil the potatoes, steam peas and carrots, soften the onion and cook the eggs thoroughly. Serve with rye bread.'],
+ ['apple-seed-oats','Apple, pumpkin seed & chia oats',[2],10,1,[['Oats',100],['Fortified almond drink',220],['Apple',150],['Pumpkin seeds',25],['Chia seeds',10]],'Simmer oats in unsweetened fortified almond drink and additional water as needed. Stir in diced apple, pumpkin and chia seeds.'],
+ ['chickpea-cabbage-rice','Chickpea, cabbage & tahini rice bowl',[1,2],35,2,[['Chickpeas (dry)',85],['Brown rice (dry)',65],['Cabbage',140],['Carrots',100],['Onion',45],['Tahini',25]],'Soak and fully cook dry chickpeas as directed on the package; cook extra for later meals. Cook the rice, steam the cabbage and carrots, mix tahini with water and combine.'],
+ ['white-bean-tomato-potato','White bean, tomato & potato ragout',[1,2],35,2,[['White beans (dry)',90],['Potatoes',270],['Tomato sauce',140],['Onion',45],['Cabbage',100],['Pumpkin seeds',20]],'Soak and fully boil the dry beans as directed on the package before adding to the tomato and potato stew. Simmer the cabbage until tender; top with unsalted seeds.'],
+ ['lentil-spinach-pasta','Red lentil & spinach whole wheat pasta',[1,2],25,2,[['Red lentils',70],['Whole wheat pasta (dry)',90],['Tomato sauce',150],['Spinach',100],['Onion',45],['Pumpkin seeds',15]],'Simmer the lentils and onion in tomato sauce with water and herbs. Cook the pasta separately, fold in spinach and top with pumpkin seeds.'],
+ ['egg-tomato-rye','Egg, tomato & pepper skillet with rye',[0],20,1,[['Eggs (g)',150],['Tomato sauce',120],['Bell pepper',100],['Onion',40],['Rye bread',110],['Apple',150]],'Soften peppers and onion in a nonstick pan with a splash of water, add tomato sauce and cook the eggs through. Serve with rye bread and apple.'],
+ ['chickpea-carrot-potato','Chickpea, carrot & potato stew',[1,2],35,2,[['Chickpeas (dry)',90],['Potatoes',240],['Tomato sauce',130],['Carrots',100],['Onion',50],['Tahini',20]],'Soak and fully cook the chickpeas as directed on the package before adding to the vegetable stew. Simmer potatoes and carrots until tender and stir in tahini.'],
+ ['buckwheat-pea-egg','Buckwheat, pea & egg bowl',[0,1,2],25,2,[['Buckwheat (dry)',85],['Green peas',140],['Eggs (g)',100],['Carrots',100],['Spinach',80],['Pumpkin seeds',15]],'Cook buckwheat and steam peas and carrots; wilt spinach and cook the eggs thoroughly. Mix and serve with pumpkin seeds.'],
+ ['kidney-corn-rice','Kidney bean & sweetcorn brown rice bowl',[1,2],25,2,[['Red kidney beans (canned, drained)',180],['Sweetcorn',85],['Brown rice (dry)',75],['Tomato sauce',100],['Red onion',45],['Carrots',80],['Pumpkin seeds',15]],'Cook brown rice according to the packet. Rinse drained canned beans and combine with sweetcorn, onion, carrots and tomato sauce; simmer until heated through.'],
+ ['savory-oat-pea-egg','Savory oats with peas, carrots & eggs',[2],15,1,[['Oats',80],['Green peas',140],['Eggs (g)',100],['Spinach',80],['Carrots',80],['Pumpkin seeds',15]],'Cook oats with water as a savory porridge. Steam the vegetables, cook the eggs through, and add pumpkin seeds.'],
+ ['mackerel-potato-cabbage','Mackerel, potato & cabbage plate',[1,2],30,1,[['Mackerel',130],['Potatoes',300],['Cabbage',140],['Carrots',100],['Onion',40],['Rye bread',60]],'Use Atlantic mackerel; bake until cooked through. Boil potatoes, steam cabbage and carrots, and serve with rye bread.'],
+ ['sardine-bean-rye','Sardines, white beans & rye salad',[1,2],20,1,[['Sardines (canned, drained)',90],['White beans (dry)',65],['Cabbage',140],['Tomatoes',120],['Rye bread',80]],'Use fully cooked white beans, prepared according to the package. Combine with drained canned sardines in water or their own juice, cabbage, tomatoes and rye bread.'],
+ ['sardine-apple-cabbage','Sardine, apple & cabbage rye toast',[0,1,2],10,1,[['Sardines (canned, drained)',100],['Rye bread',120],['Apple',150],['Cabbage',130],['Pumpkin seeds',15]],'Choose sardines in water or their own juice. Drain and serve on rye toast with shredded cabbage, apple and unsalted pumpkin seeds.']
+];
+// A few published Hungarian unit-price examples, used only if no personal purchase price exists.
+// Other items retain the app's editable sample price estimates.
+const valueMealPriceExamples={'Oats':658,'Red lentils':998,'Green peas':753};
+function valueMealUnitPrice(name){
+ let stock=stashEntry(name),price=Number(stock?.price);
+ if(Number.isFinite(price)&&price>=0&&(price>0||stock?.priceKnown))return price;
+ let receipt=Object.entries(s.receiptPrices||{}).find(([key,p])=>stockKey(key)===stockKey(name)&&Number.isFinite(p)&&p>=0);
+ if(receipt)return receipt[1];
+ return Number(valueMealPriceExamples[name]??ingredientPrices[name])/1000
+}
+// A practical relative score, not a medical rating: saturating coverage of protein, fiber,
+// and tracked micronutrients per serving, balanced against ingredient cost.
+// Capping each contribution avoids rewarding extreme amounts of a single nutrient.
+function valueMealScore(r){
+ let z=nutrition(r),price=cost(r),ref=[[0,25,2],[6,9,1.3],[7,400,1.3],[8,6,.8],[9,140,.8],[10,1500,.8],[11,4,.8],[12,300,.7],[13,30,.8],[14,6,1.4],[15,5,.9],[16,.8,1.2],[17,130,.7]];
+ if(z.unknown||!(price>0))return 0;
+ let coverage=ref.reduce((sum,[i,target,weight])=>sum+Math.min(1,z.a[i]/target)*weight,0);
+ return coverage/Math.sqrt(Math.max(100,price)/500)
+}
+function importValueMealPack(){
+ if(s.valueMealPackV1)return 0;
+ let prior=recipeOrder().slice(),added=[];
+ let key=name=>String(name||'').trim().toLowerCase().replace(/\s+/g,' ');
+ for(let [id,name,slots,time,life,ingredients,method] of valueMealPack){
+  if(s.recipes.some(r=>r.valueMealId===id||key(r.name)===key(name)))continue;
+  let items=ingredients.map(([n,g])=>[n,g,valueMealUnitPrice(n)]);
+  if(items.some(([n,g,p])=>!nutritionReference(n)||!(g>0)||!Number.isFinite(p)||p<0))continue;
+  let r={name,slots:[...slots],time,life,items,method,saved:true,archived:false,origin:'value-meals',valueMealId:id,recipePeople:1},z=nutrition(r);
+  r.p=z.a[0];r.k=z.k;let index=s.recipes.push(r)-1;added.push({index,score:valueMealScore(r)})
+ }
+ added.sort((a,b)=>b.score-a.score||a.index-b.index);
+ // Favorites still appear first; preserve the relative order and indices of existing recipes.
+ s.recipeOrder=[...added.map(x=>x.index),...prior];
+ s.valueMealPackV1=true;return added.length
+}
+
+importValueMealPack();
 s.food=s.logs[realToday()].food;s.work=s.logs[realToday()].work;tab=validPage(s.generalSettings.startPage);syncLowStock();recordWakeOnOpen();localStorage.setItem('equilibrium',JSON.stringify(s));render();checkBedtimeReminder();handleMealImportLink();window.addEventListener?.('hashchange',handleMealImportLink);
 document.addEventListener?.('visibilitychange',()=>{if(document.visibilityState==='visible')onSleepAppOpen()});
 window.addEventListener?.('pageshow',()=>onSleepAppOpen());</script><script>
