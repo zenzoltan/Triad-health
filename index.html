@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Triad Health</title><!-- Increment triad-release with each HTML release for the in-app update prompt. The service worker stays unchanged. --><meta name="triad-release" content="141"><meta name="theme-color" content="#141414"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><style>:root{color-scheme:dark;--triad-141414:#141414;--triad-202020:#202020;--triad-292929:#292929;--triad-272727:#272727;--triad-282828:#282828;--triad-1a1a1a:#1a1a1a;--triad-171717:#171717;--triad-111:#111;--triad-222:#222;--triad-343434:#343434;--triad-383838:#383838;--triad-3a3a3a:#3a3a3a;--triad-424242:#424242;--triad-414141:#414141;--triad-444:#444;--triad-484848:#484848;--triad-303030:#303030;--triad-3c3c3c:#3c3c3c;--triad-555:#555;--triad-626262:#626262;--triad-777:#777;--triad-747474:#747474;--triad-8a8a8a:#8a8a8a;--triad-888:#888;--triad-999:#999;--triad-9a9a9a:#9a9a9a;--triad-aaa:#aaa;--triad-aaaaaa:#aaaaaa;--triad-bbb:#bbb;--triad-b8b8b8:#b8b8b8;--triad-ccc:#ccc;--triad-d4d4d4:#d4d4d4;--triad-ddd:#ddd;--triad-e5e5e5:#e5e5e5;--triad-ededed:#ededed;--triad-eee:#eee;--triad-f1f1f1:#f1f1f1;--triad-f2f2f2:#f2f2f2;--triad-f3f3f3:#f3f3f3;--triad-fff:#fff;--triad-ffffff:#ffffff;--triad-0007:#0007;--triad-91ce9e:#91ce9e;--triad-e99a96:#e99a96;--triad-e3a79b:#e3a79b;--triad-ffb5a8:#ffb5a8;--triad-321f20:#321f20;--triad-e6c19a:#e6c19a;--triad-e3b279:#e3b279;}
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Triad Health</title><!-- Increment triad-release with each HTML release for the in-app update prompt. The service worker stays unchanged. --><meta name="triad-release" content="142"><meta name="theme-color" content="#141414"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><style>:root{color-scheme:dark;--triad-141414:#141414;--triad-202020:#202020;--triad-292929:#292929;--triad-272727:#272727;--triad-282828:#282828;--triad-1a1a1a:#1a1a1a;--triad-171717:#171717;--triad-111:#111;--triad-222:#222;--triad-343434:#343434;--triad-383838:#383838;--triad-3a3a3a:#3a3a3a;--triad-424242:#424242;--triad-414141:#414141;--triad-444:#444;--triad-484848:#484848;--triad-303030:#303030;--triad-3c3c3c:#3c3c3c;--triad-555:#555;--triad-626262:#626262;--triad-777:#777;--triad-747474:#747474;--triad-8a8a8a:#8a8a8a;--triad-888:#888;--triad-999:#999;--triad-9a9a9a:#9a9a9a;--triad-aaa:#aaa;--triad-aaaaaa:#aaaaaa;--triad-bbb:#bbb;--triad-b8b8b8:#b8b8b8;--triad-ccc:#ccc;--triad-d4d4d4:#d4d4d4;--triad-ddd:#ddd;--triad-e5e5e5:#e5e5e5;--triad-ededed:#ededed;--triad-eee:#eee;--triad-f1f1f1:#f1f1f1;--triad-f2f2f2:#f2f2f2;--triad-f3f3f3:#f3f3f3;--triad-fff:#fff;--triad-ffffff:#ffffff;--triad-0007:#0007;--triad-91ce9e:#91ce9e;--triad-e99a96:#e99a96;--triad-e3a79b:#e3a79b;--triad-ffb5a8:#ffb5a8;--triad-321f20:#321f20;--triad-e6c19a:#e6c19a;--triad-e3b279:#e3b279;}
 :root[data-theme=light]{color-scheme:light;--triad-141414:#f5f5f5;--triad-202020:#ffffff;--triad-292929:#eeeeee;--triad-272727:#eeeeee;--triad-282828:#eeeeee;--triad-1a1a1a:#f8f8f8;--triad-171717:#ffffff;--triad-111:#ffffff;--triad-222:#d7d7d7;--triad-343434:#d8d8d8;--triad-383838:#dedede;--triad-3a3a3a:#dedede;--triad-424242:#cccccc;--triad-414141:#dddddd;--triad-444:#d0d0d0;--triad-484848:#d6d6d6;--triad-303030:#eeeeee;--triad-3c3c3c:#d9d9d9;--triad-555:#b9b9b9;--triad-626262:#c6c6c6;--triad-777:#777777;--triad-747474:#888888;--triad-8a8a8a:#888888;--triad-888:#777777;--triad-999:#656565;--triad-9a9a9a:#666666;--triad-aaa:#595959;--triad-aaaaaa:#595959;--triad-bbb:#555555;--triad-b8b8b8:#555555;--triad-ccc:#444444;--triad-d4d4d4:#363636;--triad-ddd:#333333;--triad-e5e5e5:#292929;--triad-ededed:#292929;--triad-eee:#252525;--triad-f1f1f1:#202020;--triad-f2f2f2:#202020;--triad-f3f3f3:#202020;--triad-fff:#202020;--triad-ffffff:#202020;--triad-0007:#0002;--triad-91ce9e:#24733b;--triad-e99a96:#9f332b;--triad-e3a79b:#9f332b;--triad-ffb5a8:#a13126;--triad-321f20:#fcebea;--triad-e6c19a:#855315;--triad-e3b279:#855315;}
  *{box-sizing:border-box}body{margin:0;background:var(--triad-141414);color:var(--triad-f1f1f1);font:15px system-ui}main{max-width:620px;margin:auto;padding:20px 20px 100px}h1{font-weight:500;letter-spacing:-1px}h2{font-size:18px;font-weight:500}small,label{color:var(--triad-aaaaaa)}section{background:var(--triad-202020);border:1px solid var(--triad-343434);border-radius:15px;padding:16px;margin:12px 0}input,button,select{font:inherit;color:inherit;background:var(--triad-292929);border:1px solid var(--triad-424242);border-radius:8px;padding:10px;max-width:100%}input[type=number]{width:100px}button{cursor:pointer}button.primary{background:var(--triad-e5e5e5);color:var(--triad-171717);width:100%;margin-top:10px}nav{position:fixed;bottom:0;left:0;right:0;background:var(--triad-202020);display:flex;justify-content:center;gap:3px;padding:10px}nav button{font-size:12px;padding:10px 6px}.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:10px 0}.green{color:var(--triad-e5e5e5)}.muted{color:var(--triad-aaaaaa)}progress{width:100%;accent-color:var(--triad-e5e5e5)}details{margin:10px 0}p{line-height:1.5}nav{padding:9px 0 calc(9px + env(safe-area-inset-bottom));border-top:1px solid var(--triad-343434);gap:0;background:var(--triad-141414)}nav button{width:min(25%,155px);height:48px;background:none;border:0;color:var(--triad-ffffff);display:grid;place-items:center;position:relative}nav svg{width:26px;height:26px}nav button.selected{color:var(--triad-ffffff)}nav button.selected:after{content:'';position:absolute;bottom:0;width:4px;height:4px;border-radius:50%;background:var(--triad-e5e5e5)}.subnav{display:flex;gap:6px;margin:20px 0 8px;border-bottom:1px solid var(--triad-343434)}.subnav button{flex:1;background:none;border:0;border-radius:0;color:var(--triad-aaaaaa);padding:12px 4px;font-size:13px}.subnav button.selected{color:var(--triad-ffffff);border-bottom:2px solid var(--triad-e5e5e5)}nav button.selected:after{display:none}nav button{color:var(--triad-fff)}nav button.selected svg{stroke-width:2.2}nav button.selected,nav button:active,nav button:focus{background:transparent;box-shadow:none}nav button{-webkit-tap-highlight-color:transparent}nav button:focus-visible{outline:1px solid var(--triad-aaa);outline-offset:-3px}nav button{width:24%;max-width:145px}input,select{min-width:0}input[type=checkbox]{accent-color:var(--triad-ddd)}select{max-width:100%}.datebar{display:flex;align-items:center;justify-content:space-between;margin:0 0 16px;gap:8px}.datebar button{background:transparent;border:none}.datebar .date{font-size:15px;display:flex;gap:9px;align-items:center}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.calendar button{padding:10px 0;background:none;border:0}.calendar button.chosen{background:var(--triad-eee);color:var(--triad-111)}.calendar button.realToday{outline:1px solid var(--triad-999)}.calendar small{padding:6px 0}.mealedit{border-top:1px solid var(--triad-383838);padding:12px 0}.mealedit select{width:100%;margin:7px 0}.mealedit input{width:88px}button.primary{font-weight:600}.warn{color:var(--triad-e6c19a)}.row>label{flex:1}h1{margin-top:8px}main{padding-top:calc(16px + env(safe-area-inset-top))}textarea{border:1px solid var(--triad-444)}.mealcard{border-top:1px solid var(--triad-383838);padding:15px 0}.mealcard:first-of-type{border-top:0}.mealname{display:flex;align-items:center;gap:8px;flex:1;min-width:0}.mealname input{flex:none}.mealname select{flex:1;width:100%;background:var(--triad-272727);min-width:0;font-size:14px}.macrogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;margin:12px 0}.macrogrid .metric{font-size:12px;color:var(--triad-bbb)}.metric strong{color:var(--triad-f3f3f3);font-weight:500}.meter{height:5px;background:var(--triad-424242);border-radius:4px;overflow:hidden;margin:6px 0}.meter i{height:100%;display:block;background:var(--triad-ddd);border-radius:4px}.mealfoot{display:flex;justify-content:space-between;align-items:center;gap:8px}.mealfoot input{width:72px}.recipeswitch{display:flex;gap:8px;margin:12px 0}.recipeswitch button{flex:1}
 .cookday{padding:10px 0;border-top:1px solid var(--triad-383838);margin-top:10px}
@@ -930,7 +930,9 @@ function gapDataRows(eatenOnly=false){
 function gapSwapOptions(t,m){
  let result=[],base=planScore(t.a,t.k,m),rows=daily();
  rows.forEach((old,slot)=>{if(!old||old.eaten||!s.recipes[old.r])return;
+ let context=reviewDaySources(true,slot);
  for(let {r,i} of savedRecipes()){
+ if(context.groups.has('seafood')&&r.items.some(([name,qty])=>qty>0&&reviewSourceGroup(name)==='seafood'))continue;
  if(i===old.r||!canPlanRecipe(r,slot))continue;
  let z=nutrition(r);if(z.unknown||z.k<=0)continue;
  let next=rows.map((x,j)=>j===slot?{r:i,slot,mult:1,portionBase:1,eaten:false}:x?{...x,mult:x.eaten||x.manualPortion?x.mult:(x.portionBase??x.mult??1)}:null);
@@ -964,10 +966,43 @@ function reviewEatenFoods(){
  for(let x of extras())if(x.eaten&&x.qty>0)put(x.name,extraMealSlot(x));
  return map
 }
+// Diversify nutrition suggestions using the ingredients actually recorded for this date.
+function reviewFoodIdentity(name){
+ return String(importedNutritionName(name)||ingredientNutritionKey(name)).normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase()
+}
+function reviewSourceGroup(name){
+ let key=(String(name||'')+' '+reviewFoodIdentity(name)).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ if(/\b(?:fish|cod|salmon|mackerel|tuna|sardines?|herring|trout|hake|haddock|pollock|tilapia|anchov(?:y|ies)|halibut|sea bass|sea bream|shrimp|prawns?|crab|lobster|mussels?|oysters?|squid|octopus|seafood|hal|hekk)\b|lazac|tokehal|makrela|tonhal|szardinia|pisztrang|hering|tengeri hal|garnela|kagylo|polip|harcsa|ponty|sullo|csuka/.test(key))return 'seafood';
+ if(isEgg(name)||/\beggs?\b|tojas/.test(key))return 'eggs';
+ if(/\b(?:chicken|turkey|duck|goose|poultry)\b|csirke|pulyka|kacsa|liba/.test(key)&&!/\bfat\b|zsir/.test(key))return 'poultry';
+ if(/\b(?:beef|pork|lamb|veal|venison|meat|bacon|ham|sausage)\b|marha|sertes|barany|sonka|kolbasz/.test(key)&&!/\bfat\b|zsir/.test(key))return 'meat';
+ if(/\b(?:soy|soya|tofu|tempeh|edamame)\b|szoja/.test(key))return 'soy';
+ if(/\b(?:beans?|lentils?|chickpeas?|legumes?|peas)\b|lencse|csicseriborso|bab\b|borso/.test(key))return 'legumes';
+ if(/\b(?:almond|oat|rice|coconut|plant)\s+(?:drink|milk|yogurt|yoghurt)\b|mandulaital|kokuszjoghurt/.test(key))return 'plant drinks';
+ if(/\b(?:milk|yogurt|yoghurt|cheese|kefir|cottage cheese|quark)\b|tej\b|joghurt|sajt|turo/.test(key))return 'dairy';
+ let category=stashCategory(name);
+ if(category==='Nuts & seeds')return 'nuts and seeds';
+ if(category==='Side dishes')return 'starches';
+ let glyph=foodIconRules.find(([,rule])=>rule.test(key))?.[0];
+ if(category==='Vegetables'||category==='Fruits')return glyph&&glyph!=='food'?category+':'+glyph:category+':'+reviewFoodIdentity(name);
+ return category==='Other'?'other:'+reviewFoodIdentity(name):category
+}
+function reviewDaySources(includePlanned=false,exceptSlot=null){
+ let names=new Set(),groups=new Set();
+ function put(name,qty){if(Number(qty)>0){names.add(reviewFoodIdentity(name));groups.add(reviewSourceGroup(name))}}
+ for(let meal of planned())if(meal.slot!==exceptSlot&&(meal.eaten||includePlanned))for(let [n,g] of meal.recipe.items)put(n,g*(meal.mult??1));
+ for(let x of extras())if(x.eaten||includePlanned)put(x.name,x.qty);
+ return {names,groups}
+}
+function reviewDiversity(name,context){
+ let group=reviewSourceGroup(name),repeat=context.names.has(reviewFoodIdentity(name)),sameSource=context.groups.has(group);
+ return {group,repeat,sameSource,allowed:!(group==='seafood'&&sameSource),weight:repeat?.35:sameSource?.65:1}
+}
 function reviewCandidates(gaps){
- let eaten=reviewEatenFoods(),out=[],seen=new Set();
+ let eaten=reviewEatenFoods(),context=reviewDaySources(gapBasis==='planned'),out=[],seen=new Set();
  for(let name of nutritionFoodNames()){
   let key=stockKey(name);if(seen.has(key))continue;seen.add(key);
+  let diversity=reviewDiversity(name,context);if(!diversity.allowed)continue;
   let ref=nutritionReference(name),p=reviewFoodPortions(name);if(!ref||!p.length)continue;
   let z=nutrition({items:[[name,100,0]]});if(z.unknown||!(z.k>0))continue;
   let available=gapAvailable(name),price=draftIngredientPrice(name);
@@ -977,24 +1012,24 @@ function reviewCandidates(gaps){
    let cover=values.map((v,i)=>Math.min(1,v/Math.max(.001,gaps[i].target-gaps[i].value)));
    // Score how broadly ordinary portions contribute; never disqualify food just because energy is above a target.
    let score=cover.reduce((a,v,i)=>a+v*Math.min(1,(gaps[i].target-gaps[i].value)/gaps[i].target*4),0);
-   if(score>0)out.push({name,qty,price,inStock,k:z.k*qty/100,values,cover,score,earlier:eaten.get(key)?[...eaten.get(key).slots]:[]})
+   if(score>0)out.push({name,qty,price,inStock,k:z.k*qty/100,values,cover,score,...diversity,earlier:eaten.get(key)?[...eaten.get(key).slots]:[]})
   }
  }
  return out
 }
 function reviewBestFoods(candidates,gaps){
- let rest=gaps.map(g=>g.target-g.value),ideas=[],used=new Set();
+ let rest=gaps.map(g=>g.target-g.value),ideas=[],used=new Set(),usedGroups=new Set();
  for(let j=0;j<3;j++){
-  let rank=candidates.filter(x=>!used.has(stockKey(x.name))).map(x=>({x,score:x.values.reduce((a,v,i)=>a+Math.min(rest[i],v)/gaps[i].target,0)*(x.inStock?1.06:1)})).sort((a,b)=>b.score-a.score||a.x.qty-b.x.qty);
+  let rank=candidates.filter(x=>!used.has(reviewFoodIdentity(x.name))&&!(x.group==='seafood'&&usedGroups.has(x.group))).map(x=>({x,score:x.values.reduce((a,v,i)=>a+Math.min(rest[i],v)/gaps[i].target,0)*(x.inStock?1.06:1)*x.weight*(usedGroups.has(x.group)?.6:1)})).sort((a,b)=>b.score-a.score||a.x.qty-b.x.qty);
   if(!rank.length||rank[0].score<.01)break;
-  let x=rank[0].x;ideas.push(x);used.add(stockKey(x.name));rest=rest.map((v,i)=>Math.max(0,v-x.values[i]))
+  let x=rank[0].x;ideas.push(x);used.add(reviewFoodIdentity(x.name));usedGroups.add(x.group);rest=rest.map((v,i)=>Math.max(0,v-x.values[i]))
  }
  return ideas
 }
 function reviewForNutrient(candidates,gaps,i,earlier=false){
  let g=gaps[i],need=g.target-g.value;
  let list=candidates.filter(x=>x.values[i]>0&&(!earlier||x.earlier.length)).sort((a,b)=>{
-  let score=x=>Math.min(x.values[i]/need,1)+(x.inStock?.04:0)+Math.min(.04,x.score*.005);
+  let score=x=>(Math.min(x.values[i]/need,1)+(x.inStock?.04:0)+Math.min(.04,x.score*.005))*(earlier?1:x.weight);
   return score(b)-score(a)||a.qty-b.qty
  });
  return list[0]||null
@@ -1032,10 +1067,11 @@ function gapDialogView(){
  if(!gaps.length)html+='<p>Tracked reference goals reached'+(t.unknown||t.microUnknown?' in the available data':'')+'.</p>';
  else {
   html+=`<div class=gap-source-switch><button class="${!gapStashOnly?'primary':''}" aria-pressed="${!gapStashOnly}" onclick="setGapSource(false)">Best match</button><button class="${gapStashOnly?'primary':''}" aria-pressed="${gapStashOnly}" onclick="setGapSource(true)">Food Stash only</button></div><h2>${past?'Ideas for next time':'Food ideas'}</h2><small>Optional portions, if hungry or planning a meal. Choose what suits you; intake references are averages, not a daily pass/fail test.</small>`;
-  html+=ideas.length?ideas.map(x=>reviewFoodRow(x,gaps)).join(''):'<p class=muted>No suitable food data'+(gapStashOnly?' in stock. Try Best match.':'.')+'</p>';
+  if(reviewDaySources(!actual).groups.has('seafood'))html+='<small>Fish or seafood is already included today. Other sources are suggested below.</small>';
+  html+=ideas.length?ideas.map(x=>reviewFoodRow(x,gaps)).join(''):'<p class=muted>No suitable varied alternative'+(gapStashOnly?' in stock. Try Best match.':'.')+'</p>';
   html+='<h2>By nutrient</h2>'+gaps.map((g,i)=>{
    let best=reviewForNutrient(candidates,gaps,i),earlier=actual?reviewForNutrient(candidates,gaps,i,true):null;
-   return `<details class=reviewnutrient><summary><span>${esc(g.label)}</span><strong>${reviewNumber(g.value)} / ${reviewNumber(g.target)} ${g.unit}</strong></summary><div class=meter><i style="width:${Math.min(100,g.value/g.target*100)}%"></i></div><small>${reviewNumber(g.target-g.value)} ${g.unit} below reference</small>${best?reviewFoodRow(best,gaps,i):'<p class=muted>No suitable match'+(gapStashOnly?' in stock':'')+'.</p>'}${earlier&&stockKey(earlier.name)!==stockKey(best?.name||'')?'<small>Could have included more with an earlier meal:</small>'+reviewFoodRow(earlier,gaps,i,true):''}</details>`
+   return `<details class=reviewnutrient><summary><span>${esc(g.label)}</span><strong>${reviewNumber(g.value)} / ${reviewNumber(g.target)} ${g.unit}</strong></summary><div class=meter><i style="width:${Math.min(100,g.value/g.target*100)}%"></i></div><small>${reviewNumber(g.target-g.value)} ${g.unit} below reference</small>${best?reviewFoodRow(best,gaps,i):'<p class=muted>No suitable alternative'+(gapStashOnly?' in stock':'')+'.</p>'}${earlier&&stockKey(earlier.name)!==stockKey(best?.name||'')?'<small>Could have included more with an earlier meal:</small>'+reviewFoodRow(earlier,gaps,i,true):''}</details>`
   }).join('');
  }
  if(swaps.length)html+='<h2>Swap a planned meal</h2>'+swaps.map(x=>`<div class=mealcard><small>${mealNames[x.slot]} · ${esc(recipeDisplayName(s.recipes[x.old]))}</small><div class=row><strong>${esc(recipeDisplayName(s.recipes[x.i]))}</strong><button class=compact onclick="applyGapSwap(${x.slot},${x.i},${x.old})">Swap</button></div></div>`).join('');
