@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Triad Health</title><!-- Increment triad-release with each HTML release for the in-app update prompt. The service worker stays unchanged. --><meta name="triad-release" content="169"><meta name="theme-color" content="#141414"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><style>:root{color-scheme:dark;--triad-141414:#141414;--triad-202020:#202020;--triad-292929:#292929;--triad-272727:#272727;--triad-282828:#282828;--triad-1a1a1a:#1a1a1a;--triad-171717:#171717;--triad-111:#111;--triad-222:#222;--triad-343434:#343434;--triad-383838:#383838;--triad-3a3a3a:#3a3a3a;--triad-424242:#424242;--triad-414141:#414141;--triad-444:#444;--triad-484848:#484848;--triad-303030:#303030;--triad-3c3c3c:#3c3c3c;--triad-555:#555;--triad-626262:#626262;--triad-777:#777;--triad-747474:#747474;--triad-8a8a8a:#8a8a8a;--triad-888:#888;--triad-999:#999;--triad-9a9a9a:#9a9a9a;--triad-aaa:#aaa;--triad-aaaaaa:#aaaaaa;--triad-bbb:#bbb;--triad-b8b8b8:#b8b8b8;--triad-ccc:#ccc;--triad-d4d4d4:#d4d4d4;--triad-ddd:#ddd;--triad-e5e5e5:#e5e5e5;--triad-ededed:#ededed;--triad-eee:#eee;--triad-f1f1f1:#f1f1f1;--triad-f2f2f2:#f2f2f2;--triad-f3f3f3:#f3f3f3;--triad-fff:#fff;--triad-ffffff:#ffffff;--triad-0007:#0007;--triad-91ce9e:#91ce9e;--triad-e99a96:#e99a96;--triad-e3a79b:#e3a79b;--triad-ffb5a8:#ffb5a8;--triad-321f20:#321f20;--triad-e6c19a:#e6c19a;--triad-e3b279:#e3b279;}
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Triad Health</title><!-- Increment triad-release with each HTML release for the in-app update prompt. The service worker stays unchanged. --><meta name="triad-release" content="170"><meta name="theme-color" content="#141414"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><style>:root{color-scheme:dark;--triad-141414:#141414;--triad-202020:#202020;--triad-292929:#292929;--triad-272727:#272727;--triad-282828:#282828;--triad-1a1a1a:#1a1a1a;--triad-171717:#171717;--triad-111:#111;--triad-222:#222;--triad-343434:#343434;--triad-383838:#383838;--triad-3a3a3a:#3a3a3a;--triad-424242:#424242;--triad-414141:#414141;--triad-444:#444;--triad-484848:#484848;--triad-303030:#303030;--triad-3c3c3c:#3c3c3c;--triad-555:#555;--triad-626262:#626262;--triad-777:#777;--triad-747474:#747474;--triad-8a8a8a:#8a8a8a;--triad-888:#888;--triad-999:#999;--triad-9a9a9a:#9a9a9a;--triad-aaa:#aaa;--triad-aaaaaa:#aaaaaa;--triad-bbb:#bbb;--triad-b8b8b8:#b8b8b8;--triad-ccc:#ccc;--triad-d4d4d4:#d4d4d4;--triad-ddd:#ddd;--triad-e5e5e5:#e5e5e5;--triad-ededed:#ededed;--triad-eee:#eee;--triad-f1f1f1:#f1f1f1;--triad-f2f2f2:#f2f2f2;--triad-f3f3f3:#f3f3f3;--triad-fff:#fff;--triad-ffffff:#ffffff;--triad-0007:#0007;--triad-91ce9e:#91ce9e;--triad-e99a96:#e99a96;--triad-e3a79b:#e3a79b;--triad-ffb5a8:#ffb5a8;--triad-321f20:#321f20;--triad-e6c19a:#e6c19a;--triad-e3b279:#e3b279;}
 :root[data-theme=light]{color-scheme:light;--triad-141414:#f5f5f5;--triad-202020:#ffffff;--triad-292929:#eeeeee;--triad-272727:#eeeeee;--triad-282828:#eeeeee;--triad-1a1a1a:#f8f8f8;--triad-171717:#ffffff;--triad-111:#ffffff;--triad-222:#d7d7d7;--triad-343434:#d8d8d8;--triad-383838:#dedede;--triad-3a3a3a:#dedede;--triad-424242:#cccccc;--triad-414141:#dddddd;--triad-444:#d0d0d0;--triad-484848:#d6d6d6;--triad-303030:#eeeeee;--triad-3c3c3c:#d9d9d9;--triad-555:#b9b9b9;--triad-626262:#c6c6c6;--triad-777:#777777;--triad-747474:#888888;--triad-8a8a8a:#888888;--triad-888:#777777;--triad-999:#656565;--triad-9a9a9a:#666666;--triad-aaa:#595959;--triad-aaaaaa:#595959;--triad-bbb:#555555;--triad-b8b8b8:#555555;--triad-ccc:#444444;--triad-d4d4d4:#363636;--triad-ddd:#333333;--triad-e5e5e5:#292929;--triad-ededed:#292929;--triad-eee:#252525;--triad-f1f1f1:#202020;--triad-f2f2f2:#202020;--triad-f3f3f3:#202020;--triad-fff:#202020;--triad-ffffff:#202020;--triad-0007:#0002;--triad-91ce9e:#24733b;--triad-e99a96:#9f332b;--triad-e3a79b:#9f332b;--triad-ffb5a8:#a13126;--triad-321f20:#fcebea;--triad-e6c19a:#855315;--triad-e3b279:#855315;}
  *{box-sizing:border-box}body{margin:0;background:var(--triad-141414);color:var(--triad-f1f1f1);font:15px system-ui}main{max-width:620px;margin:auto;padding:20px 20px 100px}h1{font-weight:500;letter-spacing:-1px}h2{font-size:18px;font-weight:500}small,label{color:var(--triad-aaaaaa)}section{background:var(--triad-202020);border:1px solid var(--triad-343434);border-radius:15px;padding:16px;margin:12px 0}input,button,select{font:inherit;color:inherit;background:var(--triad-292929);border:1px solid var(--triad-424242);border-radius:8px;padding:10px;max-width:100%}input[type=number]{width:100px}button{cursor:pointer}button.primary{background:var(--triad-e5e5e5);color:var(--triad-171717);width:100%;margin-top:10px}nav{position:fixed;bottom:0;left:0;right:0;background:var(--triad-202020);display:flex;justify-content:center;gap:3px;padding:10px}nav button{font-size:12px;padding:10px 6px}.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:10px 0}.green{color:var(--triad-e5e5e5)}.muted{color:var(--triad-aaaaaa)}progress{width:100%;accent-color:var(--triad-e5e5e5)}details{margin:10px 0}p{line-height:1.5}nav{padding:9px 0 calc(9px + env(safe-area-inset-bottom));border-top:1px solid var(--triad-343434);gap:0;background:var(--triad-141414)}nav button{width:min(25%,155px);height:48px;background:none;border:0;color:var(--triad-ffffff);display:grid;place-items:center;position:relative}nav svg{width:26px;height:26px}nav button.selected{color:var(--triad-ffffff)}nav button.selected:after{content:'';position:absolute;bottom:0;width:4px;height:4px;border-radius:50%;background:var(--triad-e5e5e5)}.subnav{display:flex;gap:6px;margin:20px 0 8px;border-bottom:1px solid var(--triad-343434)}.subnav button{flex:1;background:none;border:0;border-radius:0;color:var(--triad-aaaaaa);padding:12px 4px;font-size:13px}.subnav button.selected{color:var(--triad-ffffff);border-bottom:2px solid var(--triad-e5e5e5)}nav button.selected:after{display:none}nav button{color:var(--triad-fff)}nav button.selected svg{stroke-width:2.2}nav button.selected,nav button:active,nav button:focus{background:transparent;box-shadow:none}nav button{-webkit-tap-highlight-color:transparent}nav button:focus-visible{outline:1px solid var(--triad-aaa);outline-offset:-3px}nav button{width:24%;max-width:145px}input,select{min-width:0}input[type=checkbox]{accent-color:var(--triad-ddd)}select{max-width:100%}.datebar{display:flex;align-items:center;justify-content:space-between;margin:0 0 16px;gap:8px}.datebar button{background:transparent;border:none}.datebar .date{font-size:15px;display:flex;gap:9px;align-items:center}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.calendar button{padding:10px 0;background:none;border:0}.calendar button.chosen{background:var(--triad-eee);color:var(--triad-111)}.calendar button.realToday{outline:1px solid var(--triad-999)}.calendar small{padding:6px 0}.mealedit{border-top:1px solid var(--triad-383838);padding:12px 0}.mealedit select{width:100%;margin:7px 0}.mealedit input{width:88px}button.primary{font-weight:600}.warn{color:var(--triad-e6c19a)}.row>label{flex:1}h1{margin-top:8px}main{padding-top:calc(16px + env(safe-area-inset-top))}textarea{border:1px solid var(--triad-444)}.mealcard{border-top:1px solid var(--triad-383838);padding:15px 0}.mealcard:first-of-type{border-top:0}.mealname{display:flex;align-items:center;gap:8px;flex:1;min-width:0}.mealname input{flex:none}.mealname select{flex:1;width:100%;background:var(--triad-272727);min-width:0;font-size:14px}.macrogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;margin:12px 0}.macrogrid .metric{font-size:12px;color:var(--triad-bbb)}.metric strong{color:var(--triad-f3f3f3);font-weight:500}.meter{height:5px;background:var(--triad-424242);border-radius:4px;overflow:hidden;margin:6px 0}.meter i{height:100%;display:block;background:var(--triad-ddd);border-radius:4px}.mealfoot{display:flex;justify-content:space-between;align-items:center;gap:8px}.mealfoot input{width:72px}.recipeswitch{display:flex;gap:8px;margin:12px 0}.recipeswitch button{flex:1}
 .cookday{padding:10px 0;border-top:1px solid var(--triad-383838);margin-top:10px}
@@ -572,6 +572,13 @@ button.ingredient-link:focus-visible,.ingredient-data-icon:focus-visible{outline
 .intakeprogress .intake-values{display:flex;align-items:baseline;justify-content:space-between;gap:3px 6px;flex-wrap:wrap;min-width:0}.intakeprogress .intake-remaining{font-size:11px;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--triad-b8b8b8)}
 .manual-sleep-edit{display:block;margin:7px 0 0 auto}.ingredientnutritiondialog #manualSleepBed,.ingredientnutritiondialog #manualSleepWake{width:100%;min-width:0;font-variant-numeric:tabular-nums}
 .stretchitem .stretchguide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.stretchitem .stretchfigure{background:#19232d;border:0;padding:7px 10px 10px;border-radius:12px}.stretchitem .stretchfigure figcaption{font-size:12px;color:#e3edf4;line-height:1.35}.stretchitem .stretchguide p{font-size:14px;line-height:1.5}.stretchitem .stretchname{font-size:15px;font-weight:600}.stretch-origin{font-size:12px;color:var(--exercise-accent);margin:3px 0 9px}.stretchitem{padding:15px 0}.stretchitem .stretchfigure svg{max-height:208px}.stretchlist .stretchitem .stretchguide{margin:10px 0}@media(max-width:500px){.stretchitem .stretchguide{grid-template-columns:minmax(0,1fr);gap:8px}.stretchitem .stretchfigure svg{max-height:170px}}
+.stretchitem .stretchguide:has(.pose-pair){grid-template-columns:minmax(0,1fr);gap:8px}
+.stretchitem .stretchfigure.pose-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 0;background:#191919;padding:12px 4px 10px;border:1px solid #343434;overflow:hidden}
+.pose-panel{min-width:0;text-align:center;color:#ddd;font-size:12px;line-height:1.35}
+.pose-panel+.pose-panel{border-left:1px solid #383838}
+.stretchitem .pose-pair .pose-panel svg{display:block;width:100%;height:auto;max-height:185px;margin:0 auto 5px}
+.stretchitem .stretchfigure.pose-pair figcaption{grid-column:1/-1;color:#bbb;padding:8px 8px 0;border-top:1px solid #303030}
+.stretchitem .stretch-origin{color:var(--triad-b8b8b8)}
 </style><main><aside id=appUpdate class=app-update hidden role=status><span>Update available</span><button id=reloadApp class=compact>Reload app</button><button id=dismissUpdate class=compact aria-label="Dismiss update">×</button></aside><div id="app"></div></main><div id="bottomStack"><div id="foodDock"></div><nav id="nav"></nav></div><script>
 const defaults={sleep:8,quality:4,work:[],food:[],goal:110,cal:2500,budget:15000,people:1,times:[90,0,45,0,30,0,60],freeze:true,shop:[],plan:[],sessions:[],recipes:[{name:'Seed oatmeal',p:24,k:540,time:5,life:1,items:[['Oats',100,1],['Pumpkin seeds',20,5]]},{name:'Red lentil stew',p:28,k:520,time:30,life:3,items:[['Red lentils',100,1.5],['Carrots',100,.5],['Onion',50,.6]]},{name:'Chickpea stew',p:25,k:550,time:25,life:3,items:[['Chickpeas (dry)',100,1.4],['Tomatoes',150,1]]},{name:'Salmon with potatoes',p:36,k:550,time:25,life:2,items:[['Salmon',150,10],['Potatoes',250,.45],['Broccoli',150,1.5]]},{name:'Egg and lentil bowl',p:32,k:590,time:25,life:3,items:[['Eggs (g)',120,2.2],['Red lentils',80,1.5]]}]};let s;try{s={...defaults,...JSON.parse(localStorage.getItem('equilibrium')||'{}')}}catch{s=defaults}const translations={"Magvas zabkása": "Seed oatmeal", "Vöröslencsés ragu": "Red lentil stew", "Csicseriborsós ragu": "Chickpea stew", "Lazac burgonyával": "Salmon with potatoes", "Tojásos lencsetál": "Egg and lentil bowl", "Zabpehely": "Oats", "Tökmag": "Pumpkin seeds", "Vöröslencse": "Red lentils", "Sárgarépa": "Carrots", "Vöröshagyma": "Onion", "Csicseriborsó (száraz)": "Chickpeas (dry)", "Paradicsom": "Tomatoes", "Lazac": "Salmon", "Burgonya": "Potatoes", "Brokkoli": "Broccoli", "Tojás (g)": "Eggs (g)", "Hétfő": "Monday", "Kedd": "Tuesday", "Szerda": "Wednesday", "Csütörtök": "Thursday", "Péntek": "Friday"}; for(const r of s.recipes){r.name=translations[r.name]||r.name;for(const i of r.items)i[0]=translations[i[0]]||i[0]} for(const x of [...s.shop,...s.food])x.name=translations[x.name]||x.name; let tab='Home';const days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];const $=id=>document.getElementById(id),v=id=>$(id).value,n=id=>Math.max(0,+v(id)||0),esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),ft=x=>Math.round(x).toLocaleString('en-GB')+' HUF',sum=k=>s.food.reduce((a,x)=>a+x[k],0),cost=r=>r.items.reduce((a,x)=>a+x[1]*x[2],0),total=()=>s.shop.reduce((a,x)=>a+(x.on?x.qty*x.price:0),0),ready=()=> (Number.isFinite(hours(currentSleep()))?hours(currentSleep()):s.sleep)<6||(currentSleep()?.quality||s.quality)<2?'Rest or light activity':(Number.isFinite(hours(currentSleep()))?hours(currentSleep()):s.sleep)<7.5||(currentSleep()?.quality||s.quality)<4?'Moderate intensity':'Follow your planned workout if you feel well';function save(){syncLowStock();syncNutritionDate();refreshAutoPortions();localStorage.setItem('equilibrium',JSON.stringify(s));render()}function field(id,label,value,type='number'){return `<div class=row><label>${label}</label><input id=${id} type=${type} ${type==='number'?'step=any min=0':''} value="${esc(value)}"></div>`}function add(r,count=1){r.items.forEach(([name,qty,price])=>{let x=s.shop.find(x=>stockKey(x.name)===stockKey(name)&&!x.done&&x.on);if(x){delete x.autoRefill;x.qty+=qty*count}else s.shop.push({name,qty:qty*count,price,on:true,done:false})})}function generate(){s.people=Math.max(1,n('people'));s.budget=n('budget');s.freeze=$('freeze').checked;s.times=days.map((_,i)=>n('t'+i));if(s.mealPreferences.some(x=>x.length)){generatePreferredWeek();return}let breakfasts=savedRecipes().filter(x=>x.r.slots.includes(0)),breakfastSpent=0;s.plan=days.map((_,i)=>{let b=breakfasts[i%breakfasts.length];if(!b||breakfastSpent+cost(b.r)*s.people>s.budget)return [null,null,null];breakfastSpent+=cost(b.r)*s.people;return [{r:b.i,source:i},null,null]});s.sessions=[];let remaining=s.times.map((t,i)=>Math.max(0,t-(s.plan[i][0]?s.recipes[s.plan[i][0].r].time:0))),spent=breakfastSpent;for(let d=0;d<7;d++){while(remaining[d]>=25){let opts=s.recipes.map((r,i)=>({...r,i})).filter(r=>r.saved&&r.slots.some(i=>i>0)&&r.time<=remaining[d]).sort((a,b)=>cost(a)-cost(b));if(!opts.length)break;let r=opts[s.sessions.length%opts.length],slots=[];for(let j=d;j<7&&j<d+(s.freeze?7:r.life);j++)for(let m=1;m<3;m++)if(!s.plan[j][m]&&r.slots.includes(m))slots.push([j,m]);let count=Math.min(6,slots.length,Math.floor((s.budget-spent)/Math.max(1,cost(r)*s.people)));if(count<=0)break;slots.slice(0,count).forEach(([j,m])=>s.plan[j][m]={r:r.i,source:d,frozen:j-d>=r.life});spent+=count*cost(r)*s.people;remaining[d]-=r.time;s.sessions.push({d,r:r.i,count:count*s.people,time:r.time})}}let available=s.budget-spent;for(let [d,meals] of s.plan.entries()){if(meals.some(m=>!m))continue;let energy=meals.reduce((a,m)=>a+nutrition(effectiveRecipe(m)).k,0),base=meals.reduce((a,m)=>a+cost(effectiveRecipe(m))*s.people,0);let scale=Math.max(1,Math.min(3,Math.floor(workoutTargets(d,true).cal/Math.max(1,energy)*4)/4,Math.floor((1+available/Math.max(1,base))*4)/4));meals.forEach(m=>m.mult=scale);available-=base*(scale-1)}s.weeks[monday(today())]={plan:s.plan,people:s.people,times:[...s.times],budget:s.budget,freeze:s.freeze};save()}
 
@@ -1519,27 +1526,489 @@ const stretchDB={
   "how": "Lie on your back. Hold behind one thigh and slowly bring that knee toward your chest. Let the other leg rest comfortably."
  }
 };
-const stretchPoses={"chest":["M82 34L77 61","M76 61L63 79 42 98H53 M81 34L65 49 69 63","M78 61L99 75 102 98H114 M83 34L111 38 111 15",[85,20],"M111 8V101H18",[87,37,96,39],[84,53,102,53],"Keep the elbow level with or below your shoulder."],"shoulder":["M80 35V91","M58 36L51 64 72 49","M102 36L74 46 36 49 M58 36L51 64 69 43",[80,18],"",[102,36,93,39],[57,27,34,32],"Support the upper arm above the elbow."],"triceps":["M80 55V99","M61 55H99 M99 55L102 15 83 46","M61 55L54 19 101 14",[80,37],"",[101,48,102,26],[128,18,111,18],"Keep the ribs down and the neck relaxed."],"lat":["M48 54L85 57","M48 54L39 78 36 99H47 M85 57L108 54 136 52","M48 54L56 76 51 99H63 M85 57L111 59 136 53",[99,61],"M120 57H151 M146 57V102H10",[62,52,81,54],[46,38,25,38],"Move the hips back. Keep the neck long."],"forearm":["M35 37L35 91","M36 39L72 72 114 66","M36 37L76 37 116 37 118 65 M106 68L123 65",[35,20],"",[78,40,107,40],[134,39,135,60],"Keep the palm up and fingers pointing down."],"biceps":["M80 36L80 89","M80 36L101 59 104 83","M80 36L52 50 25 57 25 46",[83,19],"M21 7V102",[74,41,57,49],[99,32,122,32],"Turn away slightly. Keep the shoulder low."],"quad":["M78 33L77 59","M78 33L99 42 122 39 M77 59L84 79 84 98H95","M77 59L73 80 51 61 47 54 M78 33L59 42 51 61",[79,19],"M14 102H148 M125 25V102",[79,62,76,76],[34,79,44,63],"Keep the knees close and hips level."],"ham":["M37 92L76 92","M76 92L110 96 139 96 143 88 M38 92L54 65 80 69","M76 92L84 54 94 18 103 16 M38 92L56 76 85 65",[23,92],"M8 102H152",[73,82,79,59],[82,21,65,28],"Hold behind the thigh, away from the knee."],"hip":["M74 32L74 60","M74 60L53 96 21 96 13 99 M74 32L96 54 105 60","M74 60L108 60 108 97H121 M74 32L86 52 102 58",[74,18],"M9 102H145 M39 101H64",[74,59,68,70],[89,39,109,39],"Feel the stretch on the kneeling side."],"glute":["M36 92L75 92","M75 92L99 51 130 78 139 74 M36 92L55 64 93 58","M75 92L62 47 97 55 106 62 M36 92L58 75 88 68",[22,92],"M9 102H150",[72,90,68,78],[97,36,73,30],"Rest the ankle above the opposite knee."],"calf":["M93 32L75 59","M75 59L107 72 104 98H116 M93 32L114 34 137 30","M75 59L53 78 30 98H44 M93 32L115 44 137 40",[100,19],"M141 6V102H10",[50,77,34,92],[110,56,128,56],"Keep the back heel planted and toes forward."],"core":["M73 94Q99 91 108 61","M73 94L42 95 14 97 M108 61L116 98H145","M73 94L45 98 18 98 M108 61L105 97H136",[115,48],"M8 102H152",[91,92,107,73],[137,76,137,55],"Keep the pelvis resting on the mat."],"back":["M37 92L75 92","M75 92L109 96 138 96 143 87 M38 92L46 64 66 54","M75 92L60 55 98 64 104 71 M37 92L42 64 60 53",[23,92],"M8 102H152",[56,86,72,86],[78,40,53,40],"Keep the head and shoulders on the floor."],"adductor":["M80 34V72","M80 72L40 82 71 98H80 M80 72L120 82 89 98H80","M63 37L55 62 75 93 M97 37L105 62 85 93",[80,18],"M13 104H147",[73,77,51,83],[32,58,32,74],"Let the knees drop naturally."],"trifectaBridge":["M43 92L75 69","M42 92 69 70 100 48 123 99h13 M43 92 66 99h18","M43 92 75 69 103 49 121 97h16 M43 92 64 96h20",[30,90],"M10 100h140",[],[],"Lift hips · shoulders and feet grounded"],"trifectaLeg":["M65 34L66 63","M63 33 49 47 M67 63 108 63 111 88h13","M65 34 66 63 106 63 109 88h13 M65 34 55 46 47 45",[65,21],"M32 45h58 M36 45v56 M85 45v56 M17 101h128 M32 45v-20",[],[],"Stable arms · lift bent knees"],"trifectaTwist":["M66 51L65 93","M67 93 98 72 115 97h10 M65 54 41 72 39 100 M66 52 77 63 95 72","M66 51 65 93 112 97h24 M65 93 91 61 108 96h11 M65 51 83 63 95 69",[68,38],"M10 101h140",[],[],"One leg straight · gentle trunk rotation"]};
+const stretchPoses={
+ "chest": {
+  "start": [
+   "M82 34L82 61",
+   "M82 61L74 80 70 98H81 M82 34L71 49 74 64",
+   "M82 61L90 80 92 98H103 M82 34L111 38 111 15",
+   [
+    82,
+    20
+   ]
+  ],
+  "hold": [
+   "M95 34L85 61",
+   "M85 61L71 80 58 98H69 M95 34L80 49 82 66",
+   "M85 61L111 74 114 98H126 M95 34L111 38 111 15",
+   [
+    97,
+    20
+   ]
+  ],
+  "support": "M111 8V101H18",
+  "zone": [
+   96,
+   36,
+   103,
+   38
+  ],
+  "note": "Keep the elbow level with or below your shoulder."
+ },
+ "shoulder": {
+  "start": [
+   "M80 35V91",
+   "M58 36L46 61 46 86",
+   "M102 36L126 46 148 50",
+   [
+    80,
+    18
+   ]
+  ],
+  "hold": [
+   "M80 35V91",
+   "M58 36L49 62 68 45",
+   "M102 36L74 46 36 49 M49 62L68 45",
+   [
+    80,
+    18
+   ]
+  ],
+  "support": "",
+  "zone": [
+   102,
+   36,
+   93,
+   39
+  ],
+  "note": "Support the upper arm above the elbow."
+ },
+ "triceps": {
+  "start": [
+   "M80 55V99",
+   "M99 55L104 16 86 43",
+   "M61 55L46 76 41 99",
+   [
+    80,
+    37
+   ]
+  ],
+  "hold": [
+   "M80 55V99",
+   "M99 55L104 16 86 43",
+   "M61 55L54 19 104 16",
+   [
+    80,
+    37
+   ]
+  ],
+  "support": "",
+  "zone": [
+   100,
+   48,
+   103,
+   26
+  ],
+  "note": "Keep the ribs down and the neck relaxed."
+ },
+ "lat": {
+  "start": [
+   "M61 61L92 36",
+   "M61 61L48 79 42 99H53 M92 36L114 42 136 52",
+   "M61 61L60 79 55 99H67 M92 36L110 48 136 53",
+   [
+    103,
+    27
+   ]
+  ],
+  "hold": [
+   "M48 54L85 57",
+   "M48 54L39 78 36 99H47 M85 57L108 54 136 52",
+   "M48 54L56 76 51 99H63 M85 57L111 59 136 53",
+   [
+    99,
+    61
+   ]
+  ],
+  "support": "M120 57H151 M146 57V102H10",
+  "zone": [
+   62,
+   52,
+   81,
+   54
+  ],
+  "note": "Move the hips back. Keep the neck long."
+ },
+ "forearm": {
+  "start": [
+   "M35 37L35 91",
+   "M36 39L64 73 97 65",
+   "M36 37L76 37 116 37 142 37",
+   [
+    35,
+    20
+   ]
+  ],
+  "hold": [
+   "M35 37L35 91",
+   "M36 39L72 72 114 66",
+   "M36 37L76 37 116 37 118 65 M106 68L123 65",
+   [
+    35,
+    20
+   ]
+  ],
+  "support": "",
+  "zone": [
+   78,
+   40,
+   107,
+   40
+  ],
+  "note": "Keep the palm up and fingers pointing down."
+ },
+ "biceps": {
+  "start": [
+   "M65 36L65 89",
+   "M65 36L86 59 89 83",
+   "M65 36L42 42 25 57 25 46",
+   [
+    65,
+    19
+   ]
+  ],
+  "hold": [
+   "M80 36L80 89",
+   "M80 36L101 59 104 83",
+   "M80 36L52 50 25 57 25 46",
+   [
+    83,
+    19
+   ]
+  ],
+  "support": "M21 7V102",
+  "zone": [
+   74,
+   41,
+   57,
+   49
+  ],
+  "note": "Turn away slightly. Keep the shoulder low."
+ },
+ "quad": {
+  "start": [
+   "M78 33L77 59",
+   "M78 33L99 42 122 39 M77 59L84 79 84 98H95",
+   "M77 59L70 79 65 98H76 M78 33L67 49 64 66",
+   [
+    79,
+    19
+   ]
+  ],
+  "hold": [
+   "M78 33L77 59",
+   "M78 33L99 42 122 39 M77 59L84 79 84 98H95",
+   "M77 59L73 80 51 61 47 54 M78 33L59 42 51 61",
+   [
+    79,
+    19
+   ]
+  ],
+  "support": "M14 102H148 M125 25V102",
+  "zone": [
+   79,
+   62,
+   76,
+   76
+  ],
+  "note": "Keep the knees close and hips level."
+ },
+ "ham": {
+  "start": [
+   "M37 92L76 92",
+   "M76 92L110 96 139 96 143 88 M38 92L54 65 80 69",
+   "M76 92L84 54 119 70 126 62 M38 92L56 76 85 65",
+   [
+    23,
+    92
+   ]
+  ],
+  "hold": [
+   "M37 92L76 92",
+   "M76 92L110 96 139 96 143 88 M38 92L54 65 80 69",
+   "M76 92L84 54 94 18 103 16 M38 92L56 76 85 65",
+   [
+    23,
+    92
+   ]
+  ],
+  "support": "M8 102H152",
+  "zone": [
+   73,
+   82,
+   79,
+   59
+  ],
+  "note": "Hold behind the thigh, away from the knee."
+ },
+ "hip": {
+  "start": [
+   "M54 28L53 58",
+   "M53 58L53 96 21 96 13 99 M54 28L72 50 89 59",
+   "M53 58L90 60 108 97H121 M54 28L65 52 88 58",
+   [
+    54,
+    14
+   ]
+  ],
+  "hold": [
+   "M74 32L74 60",
+   "M74 60L53 96 21 96 13 99 M74 32L96 54 105 60",
+   "M74 60L108 60 108 97H121 M74 32L86 52 102 58",
+   [
+    74,
+    18
+   ]
+  ],
+  "support": "M9 102H145 M39 101H64",
+  "zone": [
+   74,
+   59,
+   68,
+   70
+  ],
+  "note": "Feel the stretch on the kneeling side."
+ },
+ "glute": {
+  "start": [
+   "M36 92L75 92",
+   "M75 92L102 57 132 97H144 M36 92L56 97H78",
+   "M75 92L68 49 101 60 109 67 M36 92L54 97H74",
+   [
+    22,
+    92
+   ]
+  ],
+  "hold": [
+   "M36 92L75 92",
+   "M75 92L99 51 130 78 139 74 M36 92L55 64 93 58",
+   "M75 92L62 47 97 55 106 62 M36 92L58 75 88 68",
+   [
+    22,
+    92
+   ]
+  ],
+  "support": "M9 102H150",
+  "zone": [
+   72,
+   90,
+   68,
+   78
+  ],
+  "note": "Rest the ankle above the opposite knee."
+ },
+ "calf": {
+  "start": [
+   "M93 33L85 60",
+   "M85 60L98 79 104 98H116 M93 33L114 34 137 30",
+   "M85 60L78 80 72 98H86 M93 33L115 44 137 40",
+   [
+    96,
+    19
+   ]
+  ],
+  "hold": [
+   "M93 32L75 59",
+   "M75 59L107 72 104 98H116 M93 32L114 34 137 30",
+   "M75 59L53 78 30 98H44 M93 32L115 44 137 40",
+   [
+    100,
+    19
+   ]
+  ],
+  "support": "M141 6V102H10",
+  "zone": [
+   50,
+   77,
+   34,
+   92
+  ],
+  "note": "Keep the back heel planted and toes forward."
+ },
+ "core": {
+  "start": [
+   "M73 94L108 92",
+   "M73 94L42 95 14 97 M108 92L95 98H134",
+   "M73 94L45 98 18 98 M108 92L102 97H136",
+   [
+    123,
+    92
+   ]
+  ],
+  "hold": [
+   "M73 94Q99 91 108 61",
+   "M73 94L42 95 14 97 M108 61L116 98H145",
+   "M73 94L45 98 18 98 M108 61L105 97H136",
+   [
+    115,
+    48
+   ]
+  ],
+  "support": "M8 102H152",
+  "zone": [
+   91,
+   92,
+   107,
+   73
+  ],
+  "note": "Keep the pelvis resting on the mat."
+ },
+ "back": {
+  "start": [
+   "M37 92L75 92",
+   "M75 92L109 96 138 96 143 87 M38 92L56 97H78",
+   "M75 92L101 61 132 97H143 M37 92L58 96H82",
+   [
+    23,
+    92
+   ]
+  ],
+  "hold": [
+   "M37 92L75 92",
+   "M75 92L109 96 138 96 143 87 M38 92L46 64 66 54",
+   "M75 92L60 55 98 64 104 71 M37 92L42 64 60 53",
+   [
+    23,
+    92
+   ]
+  ],
+  "support": "M8 102H152",
+  "zone": [
+   56,
+   86,
+   72,
+   86
+  ],
+  "note": "Keep the head and shoulders on the floor."
+ },
+ "adductor": {
+  "start": [
+   "M80 34V72",
+   "M80 72L55 52 71 98H80 M80 72L105 52 89 98H80",
+   "M63 37L55 62 75 93 M97 37L105 62 85 93",
+   [
+    80,
+    18
+   ]
+  ],
+  "hold": [
+   "M80 34V72",
+   "M80 72L40 82 71 98H80 M80 72L120 82 89 98H80",
+   "M63 37L55 62 75 93 M97 37L105 62 85 93",
+   [
+    80,
+    18
+   ]
+  ],
+  "support": "M13 104H147",
+  "zone": [
+   73,
+   77,
+   51,
+   83
+  ],
+  "note": "Let the knees drop naturally."
+ },
+ "trifectaBridge": {
+  "start": [
+   "M43 92L81 92",
+   "M81 92L103 62 121 97H137",
+   "M43 92L64 96H84",
+   [
+    30,
+    90
+   ]
+  ],
+  "hold": [
+   "M43 92L75 69",
+   "M42 92 69 70 100 48 123 99h13 M43 92 66 99h18",
+   "M75 69L103 49 121 97H137 M43 92L64 96H84",
+   [
+    30,
+    90
+   ]
+  ],
+  "support": "M10 100h140",
+  "zone": [],
+  "note": "Lift hips · shoulders and feet grounded"
+ },
+ "trifectaLeg": {
+  "start": [
+   "M65 34L66 63",
+   "M65 34L82 67 M66 63L83 91 89 98H101",
+   "M65 34L48 67 M66 63L77 92 75 98H87",
+   [
+    65,
+    21
+   ]
+  ],
+  "hold": [
+   "M65 34L66 63",
+   "M65 34L82 67 M66 63L101 60 106 88H118",
+   "M65 34L48 67 M66 63L98 55 105 82H117",
+   [
+    65,
+    21
+   ]
+  ],
+  "support": "M36 70H91 M43 70V102 M85 70V102 M17 102H144",
+  "zone": [],
+  "note": "Stable arms · lift bent knees"
+ },
+ "trifectaTwist": {
+  "start": [
+   "M65 51L65 93",
+   "M65 93L112 97H136 M65 51L84 72 101 94",
+   "M65 93L91 61 108 96H119 M65 51L79 59 91 63",
+   [
+    65,
+    38
+   ]
+  ],
+  "hold": [
+   "M59 51L65 93",
+   "M65 93L112 97H136 M59 51L40 72 38 98",
+   "M65 93L91 61 108 96H119 M59 51L77 65 92 64",
+   [
+    54,
+    38
+   ]
+  ],
+  "support": "M10 101h140",
+  "zone": [],
+  "note": "One leg straight · gentle trunk rotation"
+ }
+};
 function stretchIllustration(k){
- let [torso,far,near,[x,y],support,zone,arrow,note]=stretchPoses[k];
- let path=(d,c,w)=>d?'<path d="'+d+'" stroke="'+c+'" stroke-width="'+w+'"/>':'';
- let line=([x,y,u,v])=>'M'+x+' '+y+'L'+u+' '+v;
- let [ax,ay,bx,by]=arrow,angle=Math.atan2(by-ay,bx-ax)*180/Math.PI;
- let upper=['shoulder','triceps','forearm','biceps'].includes(k);
- let shape=upper&&k!=='forearm'&&k!=='biceps';
- return `<figure class=stretchfigure><svg viewBox="0 0 160 110" role="img" aria-label="${esc(stretchDB[k].name+' — '+note)}" xmlns="http://www.w3.org/2000/svg"><g stroke-linecap="round" stroke-linejoin="round" fill="none">
- ${path(support,'#63707b',2.2)}
- ${path(far,'#718697',7)}
- ${path(torso,'#506a83',shape?34:15)}
- ${path(torso,'#7494ab',shape?28:12)}
- ${shape?path('M61 '+(y+18)+'h38','#7494ab',12):''}
- ${k==='adductor'?path('M63 37H97','#7494ab',10):''}
- ${path('M'+x+' '+(y+6)+'v9','#ebd0b9',6)}
- <ellipse cx="${x}" cy="${y}" rx="7.5" ry="9" fill="#eed1b6"/><path d="M${x-7.5} ${y}q-2 -12 11 -9l4 4q-6 -1 -10 3l-2 5Z" fill="#38485c"/>
- ${path(near,'#1b2835',9)}${path(near,'#ebd0b9',6.8)}
- ${zone.length?path(line(zone),'#ff9061',6.5):''}
- ${arrow.length?path(line(arrow),'#7fe4cb',2.3)+'<path transform="translate('+bx+' '+by+') rotate('+angle+')" d="M-5 -4L0 0 -5 4" stroke="#7fe4cb" stroke-width="2.3"/>':''}
- </g></svg><figcaption>${esc(note)}</figcaption></figure>`
+ const pose=stretchPoses[k],name=stretchDB[k].name;
+ function panel(frame,label){
+  const [torso,far,near,[x,y]]=pose[frame],front=['shoulder','triceps','adductor'].includes(k);
+  const stroke=(d,color,width)=>d?'<path d="'+d+'" stroke="'+color+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>':'';
+  const [tx,ty]=torso.slice(1).split(/[LQV]/)[0].split(' ').map(Number);
+  const body='#d5d5d5',ink='#ededed',shadow='#969696';
+  let trunk=front?'<path fill="'+body+'" d="M60 '+(ty+1)+'q20 -8 40 0l-6 28 1 '+(k==='adductor'?10:15)+'h-30l1 -15Z"/>':stroke(torso,body,14);
+  let [u,v,p,q]=pose.zone;
+  return `<div class=pose-panel><svg viewBox="0 0 160 110" role="img" aria-label="${esc(name+' · '+label)}" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  ${stroke(pose.support,'#646464',1.8)}
+  ${stroke(far,shadow,7)}
+  ${stroke('M'+x+' '+y+'L'+tx+' '+ty,body,7)}
+  ${trunk}
+  <ellipse cx="${x}" cy="${y}" rx="7.5" ry="8.8" fill="${ink}"/>
+  ${stroke(near,'#262626',9)}${stroke(near,ink,6.6)}
+  ${frame==='hold'&&pose.zone.length?stroke('M'+u+' '+v+'L'+p+' '+q,'#ee5353',6):''}
+  </g></svg><span>${label}</span></div>`
+ }
+ return `<figure class="stretchfigure pose-pair">${panel('start','Start')}${panel('hold','Hold')}<figcaption>${esc(pose.note)}</figcaption></figure>`
 }
 // Food stash uses grams and the same ingredient names as the recipes.
 s.stash=Array.isArray(s.stash)?s.stash:[];
@@ -2056,7 +2525,7 @@ function stretchItemMarkup(k,reasons=[]){let x=stretchDB[k],isMobility=trifectaK
 function stretchView(plan=stretchPlan()){
  let note=plan.unknown?`<p class=stretchnote>Choose a stretch focus in Set routine for ${esc(plan.unknownNames.join(', '))}.</p>`:'';
  if(!plan.keys.length)return note||'<p class=muted>No stretches planned for this day.</p>';
- return `<p class=stretchnote>${plan.completed?'Based on checked exercises':'Preview for the planned workout'} · Orange shows the target area. Green arrows show movement. Cool down first. Breathe slowly, hold without bouncing and stop if painful.</p>${note}<div class=stretchlist>${plan.keys.map(k=>stretchItemMarkup(k,plan.reasons[k])).join('')}</div><a class=stretchnote href="https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20546848" target="_blank" rel="noopener">Mayo Clinic · Stretching guide ↗</a>`
+ return `<p class=stretchnote>${plan.completed?'Based on checked exercises':'Preview for the planned workout'} · Red marks the stretch area. Cool down first. Breathe slowly, hold without bouncing and stop if painful.</p>${note}<div class=stretchlist>${plan.keys.map(k=>stretchItemMarkup(k,plan.reasons[k])).join('')}</div><a class=stretchnote href="https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20546848" target="_blank" rel="noopener">Mayo Clinic · Stretching guide ↗</a>`
 }
 function trifectaView(){return `<p class=stretchnote>Beginner holds adapted from Paul Wade, <i>Convict Conditioning 2</i>, ch. 14–17. Prefer separate mobility/rest days, or practise when you feel fresh; not a mandatory cool-down. Keep every hold easy, rest between repeats, and stop before fatigue or pain. Shorter holds are fine.</p><div class=stretchlist>${trifectaKeys.map(stretchItemMarkup).join('')}</div>`}
 
