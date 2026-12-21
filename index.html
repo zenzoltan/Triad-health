@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Triad Health</title><!-- Increment triad-release with each HTML release for the in-app update prompt. The service worker stays unchanged. --><meta name="triad-release" content="170"><meta name="theme-color" content="#141414"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><style>:root{color-scheme:dark;--triad-141414:#141414;--triad-202020:#202020;--triad-292929:#292929;--triad-272727:#272727;--triad-282828:#282828;--triad-1a1a1a:#1a1a1a;--triad-171717:#171717;--triad-111:#111;--triad-222:#222;--triad-343434:#343434;--triad-383838:#383838;--triad-3a3a3a:#3a3a3a;--triad-424242:#424242;--triad-414141:#414141;--triad-444:#444;--triad-484848:#484848;--triad-303030:#303030;--triad-3c3c3c:#3c3c3c;--triad-555:#555;--triad-626262:#626262;--triad-777:#777;--triad-747474:#747474;--triad-8a8a8a:#8a8a8a;--triad-888:#888;--triad-999:#999;--triad-9a9a9a:#9a9a9a;--triad-aaa:#aaa;--triad-aaaaaa:#aaaaaa;--triad-bbb:#bbb;--triad-b8b8b8:#b8b8b8;--triad-ccc:#ccc;--triad-d4d4d4:#d4d4d4;--triad-ddd:#ddd;--triad-e5e5e5:#e5e5e5;--triad-ededed:#ededed;--triad-eee:#eee;--triad-f1f1f1:#f1f1f1;--triad-f2f2f2:#f2f2f2;--triad-f3f3f3:#f3f3f3;--triad-fff:#fff;--triad-ffffff:#ffffff;--triad-0007:#0007;--triad-91ce9e:#91ce9e;--triad-e99a96:#e99a96;--triad-e3a79b:#e3a79b;--triad-ffb5a8:#ffb5a8;--triad-321f20:#321f20;--triad-e6c19a:#e6c19a;--triad-e3b279:#e3b279;}
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Triad Health</title><!-- Increment triad-release with each HTML release for the in-app update prompt. The service worker stays unchanged. --><meta name="triad-release" content="171"><meta name="theme-color" content="#141414"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><style>:root{color-scheme:dark;--triad-141414:#141414;--triad-202020:#202020;--triad-292929:#292929;--triad-272727:#272727;--triad-282828:#282828;--triad-1a1a1a:#1a1a1a;--triad-171717:#171717;--triad-111:#111;--triad-222:#222;--triad-343434:#343434;--triad-383838:#383838;--triad-3a3a3a:#3a3a3a;--triad-424242:#424242;--triad-414141:#414141;--triad-444:#444;--triad-484848:#484848;--triad-303030:#303030;--triad-3c3c3c:#3c3c3c;--triad-555:#555;--triad-626262:#626262;--triad-777:#777;--triad-747474:#747474;--triad-8a8a8a:#8a8a8a;--triad-888:#888;--triad-999:#999;--triad-9a9a9a:#9a9a9a;--triad-aaa:#aaa;--triad-aaaaaa:#aaaaaa;--triad-bbb:#bbb;--triad-b8b8b8:#b8b8b8;--triad-ccc:#ccc;--triad-d4d4d4:#d4d4d4;--triad-ddd:#ddd;--triad-e5e5e5:#e5e5e5;--triad-ededed:#ededed;--triad-eee:#eee;--triad-f1f1f1:#f1f1f1;--triad-f2f2f2:#f2f2f2;--triad-f3f3f3:#f3f3f3;--triad-fff:#fff;--triad-ffffff:#ffffff;--triad-0007:#0007;--triad-91ce9e:#91ce9e;--triad-e99a96:#e99a96;--triad-e3a79b:#e3a79b;--triad-ffb5a8:#ffb5a8;--triad-321f20:#321f20;--triad-e6c19a:#e6c19a;--triad-e3b279:#e3b279;}
 :root[data-theme=light]{color-scheme:light;--triad-141414:#f5f5f5;--triad-202020:#ffffff;--triad-292929:#eeeeee;--triad-272727:#eeeeee;--triad-282828:#eeeeee;--triad-1a1a1a:#f8f8f8;--triad-171717:#ffffff;--triad-111:#ffffff;--triad-222:#d7d7d7;--triad-343434:#d8d8d8;--triad-383838:#dedede;--triad-3a3a3a:#dedede;--triad-424242:#cccccc;--triad-414141:#dddddd;--triad-444:#d0d0d0;--triad-484848:#d6d6d6;--triad-303030:#eeeeee;--triad-3c3c3c:#d9d9d9;--triad-555:#b9b9b9;--triad-626262:#c6c6c6;--triad-777:#777777;--triad-747474:#888888;--triad-8a8a8a:#888888;--triad-888:#777777;--triad-999:#656565;--triad-9a9a9a:#666666;--triad-aaa:#595959;--triad-aaaaaa:#595959;--triad-bbb:#555555;--triad-b8b8b8:#555555;--triad-ccc:#444444;--triad-d4d4d4:#363636;--triad-ddd:#333333;--triad-e5e5e5:#292929;--triad-ededed:#292929;--triad-eee:#252525;--triad-f1f1f1:#202020;--triad-f2f2f2:#202020;--triad-f3f3f3:#202020;--triad-fff:#202020;--triad-ffffff:#202020;--triad-0007:#0002;--triad-91ce9e:#24733b;--triad-e99a96:#9f332b;--triad-e3a79b:#9f332b;--triad-ffb5a8:#a13126;--triad-321f20:#fcebea;--triad-e6c19a:#855315;--triad-e3b279:#855315;}
  *{box-sizing:border-box}body{margin:0;background:var(--triad-141414);color:var(--triad-f1f1f1);font:15px system-ui}main{max-width:620px;margin:auto;padding:20px 20px 100px}h1{font-weight:500;letter-spacing:-1px}h2{font-size:18px;font-weight:500}small,label{color:var(--triad-aaaaaa)}section{background:var(--triad-202020);border:1px solid var(--triad-343434);border-radius:15px;padding:16px;margin:12px 0}input,button,select{font:inherit;color:inherit;background:var(--triad-292929);border:1px solid var(--triad-424242);border-radius:8px;padding:10px;max-width:100%}input[type=number]{width:100px}button{cursor:pointer}button.primary{background:var(--triad-e5e5e5);color:var(--triad-171717);width:100%;margin-top:10px}nav{position:fixed;bottom:0;left:0;right:0;background:var(--triad-202020);display:flex;justify-content:center;gap:3px;padding:10px}nav button{font-size:12px;padding:10px 6px}.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:10px 0}.green{color:var(--triad-e5e5e5)}.muted{color:var(--triad-aaaaaa)}progress{width:100%;accent-color:var(--triad-e5e5e5)}details{margin:10px 0}p{line-height:1.5}nav{padding:9px 0 calc(9px + env(safe-area-inset-bottom));border-top:1px solid var(--triad-343434);gap:0;background:var(--triad-141414)}nav button{width:min(25%,155px);height:48px;background:none;border:0;color:var(--triad-ffffff);display:grid;place-items:center;position:relative}nav svg{width:26px;height:26px}nav button.selected{color:var(--triad-ffffff)}nav button.selected:after{content:'';position:absolute;bottom:0;width:4px;height:4px;border-radius:50%;background:var(--triad-e5e5e5)}.subnav{display:flex;gap:6px;margin:20px 0 8px;border-bottom:1px solid var(--triad-343434)}.subnav button{flex:1;background:none;border:0;border-radius:0;color:var(--triad-aaaaaa);padding:12px 4px;font-size:13px}.subnav button.selected{color:var(--triad-ffffff);border-bottom:2px solid var(--triad-e5e5e5)}nav button.selected:after{display:none}nav button{color:var(--triad-fff)}nav button.selected svg{stroke-width:2.2}nav button.selected,nav button:active,nav button:focus{background:transparent;box-shadow:none}nav button{-webkit-tap-highlight-color:transparent}nav button:focus-visible{outline:1px solid var(--triad-aaa);outline-offset:-3px}nav button{width:24%;max-width:145px}input,select{min-width:0}input[type=checkbox]{accent-color:var(--triad-ddd)}select{max-width:100%}.datebar{display:flex;align-items:center;justify-content:space-between;margin:0 0 16px;gap:8px}.datebar button{background:transparent;border:none}.datebar .date{font-size:15px;display:flex;gap:9px;align-items:center}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.calendar button{padding:10px 0;background:none;border:0}.calendar button.chosen{background:var(--triad-eee);color:var(--triad-111)}.calendar button.realToday{outline:1px solid var(--triad-999)}.calendar small{padding:6px 0}.mealedit{border-top:1px solid var(--triad-383838);padding:12px 0}.mealedit select{width:100%;margin:7px 0}.mealedit input{width:88px}button.primary{font-weight:600}.warn{color:var(--triad-e6c19a)}.row>label{flex:1}h1{margin-top:8px}main{padding-top:calc(16px + env(safe-area-inset-top))}textarea{border:1px solid var(--triad-444)}.mealcard{border-top:1px solid var(--triad-383838);padding:15px 0}.mealcard:first-of-type{border-top:0}.mealname{display:flex;align-items:center;gap:8px;flex:1;min-width:0}.mealname input{flex:none}.mealname select{flex:1;width:100%;background:var(--triad-272727);min-width:0;font-size:14px}.macrogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;margin:12px 0}.macrogrid .metric{font-size:12px;color:var(--triad-bbb)}.metric strong{color:var(--triad-f3f3f3);font-weight:500}.meter{height:5px;background:var(--triad-424242);border-radius:4px;overflow:hidden;margin:6px 0}.meter i{height:100%;display:block;background:var(--triad-ddd);border-radius:4px}.mealfoot{display:flex;justify-content:space-between;align-items:center;gap:8px}.mealfoot input{width:72px}.recipeswitch{display:flex;gap:8px;margin:12px 0}.recipeswitch button{flex:1}
 .cookday{padding:10px 0;border-top:1px solid var(--triad-383838);margin-top:10px}
@@ -579,7 +579,7 @@ button.ingredient-link:focus-visible,.ingredient-data-icon:focus-visible{outline
 .stretchitem .pose-pair .pose-panel svg{display:block;width:100%;height:auto;max-height:185px;margin:0 auto 5px}
 .stretchitem .stretchfigure.pose-pair figcaption{grid-column:1/-1;color:#bbb;padding:8px 8px 0;border-top:1px solid #303030}
 .stretchitem .stretch-origin{color:var(--triad-b8b8b8)}
-</style><main><aside id=appUpdate class=app-update hidden role=status><span>Update available</span><button id=reloadApp class=compact>Reload app</button><button id=dismissUpdate class=compact aria-label="Dismiss update">×</button></aside><div id="app"></div></main><div id="bottomStack"><div id="foodDock"></div><nav id="nav"></nav></div><script>
+.stretchitem .stretchname{min-width:0}.stretchitem .stretch-choice{width:100%;min-width:0;max-width:100%;margin:0;padding:7px 0;background:transparent;color:inherit;font:inherit;border:0;text-overflow:ellipsis}.stretch-choice option{background:var(--triad-202020)}.stretchitem .stretchfigure.pose-pair{border:none;box-shadow:none}.pose-pair svg *{outline:none}.stretch-switch{display:flex;align-items:center;gap:4px}.stretchitem .stretch-switch .stretch-fav{background:none;border:0;padding:3px;color:inherit;font-size:20px;line-height:1.2}.stretchitem .stretch-switch .stretch-fav[aria-pressed=true]{color:var(--exercise-accent)}</style><main><aside id=appUpdate class=app-update hidden role=status><span>Update available</span><button id=reloadApp class=compact>Reload app</button><button id=dismissUpdate class=compact aria-label="Dismiss update">×</button></aside><div id="app"></div></main><div id="bottomStack"><div id="foodDock"></div><nav id="nav"></nav></div><script>
 const defaults={sleep:8,quality:4,work:[],food:[],goal:110,cal:2500,budget:15000,people:1,times:[90,0,45,0,30,0,60],freeze:true,shop:[],plan:[],sessions:[],recipes:[{name:'Seed oatmeal',p:24,k:540,time:5,life:1,items:[['Oats',100,1],['Pumpkin seeds',20,5]]},{name:'Red lentil stew',p:28,k:520,time:30,life:3,items:[['Red lentils',100,1.5],['Carrots',100,.5],['Onion',50,.6]]},{name:'Chickpea stew',p:25,k:550,time:25,life:3,items:[['Chickpeas (dry)',100,1.4],['Tomatoes',150,1]]},{name:'Salmon with potatoes',p:36,k:550,time:25,life:2,items:[['Salmon',150,10],['Potatoes',250,.45],['Broccoli',150,1.5]]},{name:'Egg and lentil bowl',p:32,k:590,time:25,life:3,items:[['Eggs (g)',120,2.2],['Red lentils',80,1.5]]}]};let s;try{s={...defaults,...JSON.parse(localStorage.getItem('equilibrium')||'{}')}}catch{s=defaults}const translations={"Magvas zabkása": "Seed oatmeal", "Vöröslencsés ragu": "Red lentil stew", "Csicseriborsós ragu": "Chickpea stew", "Lazac burgonyával": "Salmon with potatoes", "Tojásos lencsetál": "Egg and lentil bowl", "Zabpehely": "Oats", "Tökmag": "Pumpkin seeds", "Vöröslencse": "Red lentils", "Sárgarépa": "Carrots", "Vöröshagyma": "Onion", "Csicseriborsó (száraz)": "Chickpeas (dry)", "Paradicsom": "Tomatoes", "Lazac": "Salmon", "Burgonya": "Potatoes", "Brokkoli": "Broccoli", "Tojás (g)": "Eggs (g)", "Hétfő": "Monday", "Kedd": "Tuesday", "Szerda": "Wednesday", "Csütörtök": "Thursday", "Péntek": "Friday"}; for(const r of s.recipes){r.name=translations[r.name]||r.name;for(const i of r.items)i[0]=translations[i[0]]||i[0]} for(const x of [...s.shop,...s.food])x.name=translations[x.name]||x.name; let tab='Home';const days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];const $=id=>document.getElementById(id),v=id=>$(id).value,n=id=>Math.max(0,+v(id)||0),esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),ft=x=>Math.round(x).toLocaleString('en-GB')+' HUF',sum=k=>s.food.reduce((a,x)=>a+x[k],0),cost=r=>r.items.reduce((a,x)=>a+x[1]*x[2],0),total=()=>s.shop.reduce((a,x)=>a+(x.on?x.qty*x.price:0),0),ready=()=> (Number.isFinite(hours(currentSleep()))?hours(currentSleep()):s.sleep)<6||(currentSleep()?.quality||s.quality)<2?'Rest or light activity':(Number.isFinite(hours(currentSleep()))?hours(currentSleep()):s.sleep)<7.5||(currentSleep()?.quality||s.quality)<4?'Moderate intensity':'Follow your planned workout if you feel well';function save(){syncLowStock();syncNutritionDate();refreshAutoPortions();localStorage.setItem('equilibrium',JSON.stringify(s));render()}function field(id,label,value,type='number'){return `<div class=row><label>${label}</label><input id=${id} type=${type} ${type==='number'?'step=any min=0':''} value="${esc(value)}"></div>`}function add(r,count=1){r.items.forEach(([name,qty,price])=>{let x=s.shop.find(x=>stockKey(x.name)===stockKey(name)&&!x.done&&x.on);if(x){delete x.autoRefill;x.qty+=qty*count}else s.shop.push({name,qty:qty*count,price,on:true,done:false})})}function generate(){s.people=Math.max(1,n('people'));s.budget=n('budget');s.freeze=$('freeze').checked;s.times=days.map((_,i)=>n('t'+i));if(s.mealPreferences.some(x=>x.length)){generatePreferredWeek();return}let breakfasts=savedRecipes().filter(x=>x.r.slots.includes(0)),breakfastSpent=0;s.plan=days.map((_,i)=>{let b=breakfasts[i%breakfasts.length];if(!b||breakfastSpent+cost(b.r)*s.people>s.budget)return [null,null,null];breakfastSpent+=cost(b.r)*s.people;return [{r:b.i,source:i},null,null]});s.sessions=[];let remaining=s.times.map((t,i)=>Math.max(0,t-(s.plan[i][0]?s.recipes[s.plan[i][0].r].time:0))),spent=breakfastSpent;for(let d=0;d<7;d++){while(remaining[d]>=25){let opts=s.recipes.map((r,i)=>({...r,i})).filter(r=>r.saved&&r.slots.some(i=>i>0)&&r.time<=remaining[d]).sort((a,b)=>cost(a)-cost(b));if(!opts.length)break;let r=opts[s.sessions.length%opts.length],slots=[];for(let j=d;j<7&&j<d+(s.freeze?7:r.life);j++)for(let m=1;m<3;m++)if(!s.plan[j][m]&&r.slots.includes(m))slots.push([j,m]);let count=Math.min(6,slots.length,Math.floor((s.budget-spent)/Math.max(1,cost(r)*s.people)));if(count<=0)break;slots.slice(0,count).forEach(([j,m])=>s.plan[j][m]={r:r.i,source:d,frozen:j-d>=r.life});spent+=count*cost(r)*s.people;remaining[d]-=r.time;s.sessions.push({d,r:r.i,count:count*s.people,time:r.time})}}let available=s.budget-spent;for(let [d,meals] of s.plan.entries()){if(meals.some(m=>!m))continue;let energy=meals.reduce((a,m)=>a+nutrition(effectiveRecipe(m)).k,0),base=meals.reduce((a,m)=>a+cost(effectiveRecipe(m))*s.people,0);let scale=Math.max(1,Math.min(3,Math.floor(workoutTargets(d,true).cal/Math.max(1,energy)*4)/4,Math.floor((1+available/Math.max(1,base))*4)/4));meals.forEach(m=>m.mult=scale);available-=base*(scale-1)}s.weeks[monday(today())]={plan:s.plan,people:s.people,times:[...s.times],budget:s.budget,freeze:s.freeze};save()}
 
 const dateKey=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
@@ -1404,7 +1404,7 @@ function saveTrainingDay(){let cfg=s.trainingDays[editDay];cfg.minutes=Math.min(
 function saveExercise(){let addedKg=ccReadWeight('edit');if(addedKg===null)return;let name=v('exname').trim();if(!name){alert('Enter exercise name.');return}let old=s.routine[editDay][editingExercise],x={...old,id:old?.id||'ex-'+Date.now()+'-'+Math.random().toString(36).slice(2,8),name,variant:v('variant').trim(),muscle:v('stretchMuscle')||'auto',addedKg,sets:Math.min(100,Math.max(1,Math.round(n('sets')))),reps:Math.min(1000,Math.max(1,Math.round(n('reps'))))};if(editingExercise>=0)s.routine[editDay][editingExercise]=x;else s.routine[editDay].push(x);editingExercise=-1;showExerciseForm=false;save()}
 function saveWorkoutProfile(){let weight=n('trainingWeight');if(weight&& (weight<30||weight>300)){alert('Enter a valid adult weight.');return}if(s.profile&&weight&&weight!==s.profile.weight){if(weight/(s.profile.height/100)**2<18.5){alert('For underweight adults, use a clinician-guided nutrition target rather than this generic calculator.');return}s.profile.weight=weight;let p=s.profile;s.cal=Math.round((10*weight+6.25*p.height-5*p.age+(p.sex==='male'?5:-161))*p.activity/10)*10;s.goal=Math.round(weight*(p.activity>=1.55?1.6:1.2))}s.trainingWeight=weight;s.trainingEnergyMode=v('energyMode');save()}
 function exerciseSettingsView(){let cfg=s.trainingDays[editDay],x=s.routine[editDay][editingExercise]||{};return `<div class=settingscompact><div class=headingrow><h1>Set routine</h1><button onclick="closeExerciseSettings()">Done</button></div><section><h2>Weekly routine</h2><div class=dayswitch>${days.map((d,i)=>`<button class="${i===editDay?'active':''} ${copyPending&&i!==copyPending.d?'copytarget':''}" data-routine-day="${i}" aria-label="${d}" onclick="clickRoutineDay(${i})">${d.slice(0,3)}</button>`).join('')}</div><div class=row><h2>${days[editDay]}</h2><button class=compact onclick="openProgressions(editDay)">Progressions · Big Six</button><button class=compact onclick="beginExerciseEdit(-1)">+ Add</button></div>${exerciseRows(editDay)}${s.routine[editDay].length?'<p class=routine-hint>Hold an exercise and drag it onto another day to copy.</p>':''}${copyNotice?`<div class=routine-notice><span>${esc(copyNotice)}</span><button onclick="cancelRoutineCopy()">${copyPending?'Cancel':'Dismiss'}</button></div>`:''}${removedExercise?`<div class=row><small>Exercise removed</small><button class=compact onclick="undoRemoveExercise()">Undo</button></div>`:''}${showExerciseForm?`<div class=editform><h2>${editingExercise<0?'Add exercise':'Edit exercise'}</h2>${field('exname','Exercise',x.name||'','text')}${field('variant','Variation',x.variant||'','text')}<label>Stretch focus</label><select class=stretchselect id=stretchMuscle>${stretchFocusOptions.map(([v,l])=>`<option value="${v}" ${(x.muscle||'auto')===v?'selected':''}>${l}</option>`).join('')}</select>${Number.isInteger(x.progressionFamily)?ccTierControl('edit',x.progressionFamily,x.progressionLevel,ccTier(x.progressionFamily,x.progressionLevel,x.sets,x.reps)):''}${ccEditQuantityField('sets','Sets',x.sets||3,x)}${ccEditQuantityField('reps',x.unit==='s'?'Seconds per set':'Reps',x.reps||10,x)}${ccWeightFields('edit',x.addedKg)}<button class=primary onclick="saveExercise()">${editingExercise<0?'Add exercise':'Save exercise'}</button><button class=compact onclick="cancelExerciseEdit()">Cancel</button></div>`:''}</section><section><details><summary>Session settings</summary>${field('trainingMinutes','Total duration (min)',cfg.minutes)}<div class=row><label>Intensity</label><select id=trainingMet>${metOptions.map(([v,l])=>`<option value="${v}" ${cfg.met===v?'selected':''}>${l}</option>`).join('')}</select></div><div class=row style="${sectionOn('Daily')?'':'display:none'}"><label>Meal after workout</label><select id=postMeal>${mealNames.map((l,i)=>`<option value="${i}" ${cfg.postMeal===i?'selected':''}>${l}</option>`).join('')}</select></div><button class=primary onclick="saveTrainingDay()">Save session settings</button><p class=muted>Duration includes rests. Choose overall session intensity, not just the hardest set.</p></details></section><section style="${sectionOn('Daily')?'':'display:none'}"><details><summary>Nutrition connection</summary>${field('trainingWeight','Body weight (kg)',bodyWeight()||'')}<div><label>Base calorie target</label><select id=energyMode style="width:100%;margin-top:8px"><option value=average ${s.trainingEnergyMode==='average'?'selected':''}>Includes usual workouts</option><option value=baseline ${s.trainingEnergyMode==='baseline'?'selected':''}>Excludes planned workouts</option></select></div><button class=primary onclick="saveWorkoutProfile()">Save nutrition settings</button><p class=muted>The first option adds only above-average workout expenditure; the second adds estimated active calories. Live targets update when exercises are checked. Menus plan for the whole scheduled session.</p><details><summary>Estimate methods</summary><p class=muted>Active energy uses (MET − 1) × 3.5 × kg ÷ 200 × minutes. Session energy is apportioned by completed sets as a rough estimate. The suggested protein target increases with logged session completion towards the higher of your personal base target and a general training-day estimate (automatic increases capped at 2 g/kg/day). Recovery protein is included in the daily total. These are general estimates, not individual medical prescriptions.</p><p><a style="color:var(--triad-ddd)" href="https://pacompendium.com/conditioning-exercise/" target="_blank" rel="noopener">2024 activity MET reference</a></p><p><a style="color:var(--triad-ddd)" href="https://pubmed.ncbi.nlm.nih.gov/28642676/" target="_blank" rel="noopener">Protein and exercise reference</a></p></details></details></section></div>`}
-const stretchFocusOptions=[['auto','Automatic – exercise name'],['push','Chest / shoulders / triceps'],['pull','Back / biceps / forearms'],['legs','Quads / glutes / calves'],['hinge','Hamstrings / glutes'],['core','Core / hip flexors'],['cardio','Running / cycling / legs'],['full','Full body'],['back','Lower back'],['shoulder','Shoulders'],['calf','Calves'],['forearm','Forearms'],['hip','Hip flexors'],['none','No stretch suggestions']];
+const stretchFocusOptions=[['auto','Automatic – exercise name'],['chest','Chest'],['triceps','Triceps'],['biceps','Biceps'],['lat','Lats'],['quad','Quadriceps'],['ham','Hamstrings'],['glute','Glutes'],['adductor','Inner thighs'],['push','Chest / shoulders / triceps'],['pull','Back / biceps / forearms'],['legs','Quads / glutes / calves'],['hinge','Hamstrings / glutes'],['core','Core / hip flexors'],['cardio','Running / cycling / legs'],['full','Full body'],['back','Lower back'],['shoulder','Shoulders'],['calf','Calves'],['forearm','Forearms'],['hip','Hip flexors'],['none','No stretch suggestions']];
 const stretchDB={
  "trifectaBridge": {
   "name": "Short bridge hold",
@@ -1428,11 +1428,11 @@ const stretchDB={
   "how": "Sit with one leg extended and the other knee bent, foot flat inside the straight knee. Turn your torso gently toward the bent leg, supporting yourself with a hand behind you. Do not lever or force the rotation. Switch sides."
  },
  "chest": {
-  "name": "Doorway chest stretch",
-  "area": "Chest & front shoulders",
+  "name": "Chest opening · shoulder height",
+  "area": "Chest · mid fibres",
   "s": 30,
   "sides": 2,
-  "how": "Rest one forearm on the frame. Step through slowly until you feel the front of the chest stretch."
+  "how": "Stand beside a doorframe. Rest one forearm on it, elbow level with the shoulder. Keep the elbow still and turn your chest slightly away. Stop at a light pull across the chest."
  },
  "shoulder": {
   "name": "Cross-body shoulder stretch",
@@ -1524,6 +1524,118 @@ const stretchDB={
   "s": 30,
   "sides": 2,
   "how": "Lie on your back. Hold behind one thigh and slowly bring that knee toward your chest. Let the other leg rest comfortably."
+ },
+ "pecLow": {
+  "name": "Low reach · 45°",
+  "area": "Chest · upper fibres",
+  "s": 30,
+  "sides": 2,
+  "how": "Stand beside a wall. Rest your palm diagonally below shoulder height, elbow soft. Turn your torso slowly away from the fixed hand. Keep the shoulder relaxed."
+ },
+ "pecHigh": {
+  "name": "High reach · 135°",
+  "area": "Chest · lower fibres",
+  "s": 30,
+  "sides": 2,
+  "how": "Stand beside a wall. Rest your palm diagonally above shoulder height, elbow soft. Turn your torso slowly away from the fixed hand. Skip this angle if reaching overhead feels uncomfortable."
+ },
+ "pecFloor": {
+  "name": "Chest opening · lying down",
+  "area": "Chest · mid fibres",
+  "s": 30,
+  "sides": 1,
+  "how": "Lie on your back with a small towel rolled lengthwise between your shoulder blades. Support your head. Rest your hands behind your head and let the elbows open slowly."
+ },
+ "soleus": {
+  "name": "Bent-knee calf stretch",
+  "area": "Calves",
+  "s": 30,
+  "sides": 2,
+  "how": "Face a wall in a short split stance. Bend both knees a little, keeping the rear heel down. Ease into a stretch lower in the calf."
+ },
+ "hamSeat": {
+  "name": "Seated hamstring stretch",
+  "area": "Back of thigh",
+  "s": 30,
+  "sides": 2,
+  "how": "Sit on a stable chair near the edge. Extend one leg, heel down. Tilt forward from the hips with a long back."
+ },
+ "quadSide": {
+  "name": "Side-lying thigh stretch",
+  "area": "Front of thigh",
+  "s": 30,
+  "sides": 2,
+  "how": "Lie on your side with the lower leg bent and your head supported. Hold the upper ankle and gently guide the heel toward your seat."
+ },
+ "hipStand": {
+  "name": "Standing hip flexor stretch",
+  "area": "Front of hip",
+  "s": 30,
+  "sides": 2,
+  "how": "Take a split stance and gently tuck your pelvis. Bend the front knee slightly and shift forward while keeping the torso upright."
+ },
+ "gluteSeat": {
+  "name": "Seated figure four",
+  "area": "Glutes & outer hip",
+  "s": 30,
+  "sides": 2,
+  "how": "Sit on a stable chair. Rest one ankle on the opposite thigh above the knee. Lean forward slightly from the hips."
+ },
+ "latSide": {
+  "name": "Overhead side reach",
+  "area": "Lats & upper back",
+  "s": 30,
+  "sides": 2,
+  "how": "Reach one arm up and gently lean away from it. Keep both feet planted and your chest facing forward."
+ },
+ "wristDown": {
+  "name": "Wrist extensor stretch",
+  "area": "Forearm extensors",
+  "s": 30,
+  "sides": 2,
+  "how": "Extend one arm palm down. Bend your wrist so the fingers point down. Gently draw your hand toward you with the opposite hand. Stop if tingling starts."
+ },
+ "backDouble": {
+  "name": "Double knee hug",
+  "area": "Lower back & glutes",
+  "s": 30,
+  "sides": 1,
+  "how": "Lie on your back. Bring one knee up at a time. Hold behind both thighs and ease them toward your chest."
+ },
+ "innerStand": {
+  "name": "Side weight shift",
+  "area": "Inner thighs",
+  "s": 30,
+  "sides": 2,
+  "how": "Stand with feet wide. Shift toward one bent knee, keeping the other leg long and both feet flat."
+ },
+ "tricepsFree": {
+  "name": "Unassisted overhead reach",
+  "area": "Triceps",
+  "s": 30,
+  "sides": 2,
+  "how": "Raise one arm and bend the elbow, letting the hand move down the upper back. Keep the other arm relaxed."
+ },
+ "shoulderFree": {
+  "name": "Active cross-body reach",
+  "area": "Rear shoulder",
+  "s": 30,
+  "sides": 2,
+  "how": "Bring one arm across the chest under its own power. Keep the other arm down and the neck relaxed."
+ },
+ "bicepsFree": {
+  "name": "Open palm reach",
+  "area": "Biceps & front shoulder",
+  "s": 30,
+  "sides": 1,
+  "how": "Stand tall. Turn your palms forward and gently reach your straight arms slightly behind you."
+ },
+ "coreStand": {
+  "name": "Standing overhead reach",
+  "area": "Abdominals",
+  "s": 30,
+  "sides": 1,
+  "how": "Reach both arms upward. Lengthen the front of the torso without leaning back. Skip if your shoulders feel pinched."
  }
 };
 const stretchPoses={
@@ -1553,7 +1665,8 @@ const stretchPoses={
    103,
    38
   ],
-  "note": "Keep the elbow level with or below your shoulder."
+  "note": "Top view · turn away from the supported arm.",
+  "top": true
  },
  "shoulder": {
   "start": [
@@ -1987,24 +2100,516 @@ const stretchPoses={
   "support": "M10 101h140",
   "zone": [],
   "note": "One leg straight · gentle trunk rotation"
+ },
+ "pecLow": {
+  "start": [
+   "M82 50V94",
+   "M65 51L60 72 61 95",
+   "M99 51L118 71 137 90",
+   [
+    82,
+    33
+   ]
+  ],
+  "hold": [
+   "M75 50L80 94",
+   "M60 51L49 70 42 91",
+   "M92 51L115 71 137 90",
+   [
+    66,
+    33
+   ]
+  ],
+  "zone": [
+   79,
+   49,
+   92,
+   50
+  ],
+  "support": "M140 5V102",
+  "note": "Front view · keep the hand in place as you turn away.",
+  "wide": true
+ },
+ "pecHigh": {
+  "start": [
+   "M82 50V94",
+   "M65 51L60 72 61 95",
+   "M99 51L118 31 137 12",
+   [
+    82,
+    33
+   ]
+  ],
+  "hold": [
+   "M75 50L80 94",
+   "M60 51L49 70 42 91",
+   "M92 51L115 31 137 12",
+   [
+    66,
+    33
+   ]
+  ],
+  "zone": [
+   80,
+   60,
+   93,
+   55
+  ],
+  "support": "M140 5V102",
+  "note": "Front view · keep the hand in place as you turn away.",
+  "wide": true
+ },
+ "pecFloor": {
+  "start": [
+   "M80 35V91",
+   "M62 36L64 13 73 18",
+   "M98 36L96 13 87 18",
+   [
+    80,
+    18
+   ]
+  ],
+  "hold": [
+   "M80 35V91",
+   "M62 36L38 19 73 15",
+   "M98 36L122 19 87 15",
+   [
+    80,
+    18
+   ]
+  ],
+  "zone": [
+   85,
+   40,
+   98,
+   37
+  ],
+  "support": "M80 32V96",
+  "note": "View from above · let gravity lower the elbows.",
+  "wide": true
+ },
+ "soleus": {
+  "start": [
+   "M93 33L85 60",
+   "M85 60L98 79 104 98H116 M93 33L114 34 137 30",
+   "M85 60L78 80 72 98H86 M93 33L115 44 137 40",
+   [
+    96,
+    19
+   ]
+  ],
+  "hold": [
+   "M96 38L76 65",
+   "M76 65L109 76 104 98H116 M96 38L115 35 137 30",
+   "M76 65L78 82 62 98H76 M96 38L116 45 137 40",
+   [
+    102,
+    24
+   ]
+  ],
+  "zone": [
+   76,
+   84,
+   66,
+   94
+  ],
+  "support": "M141 6V102H10",
+  "note": "Keep both feet pointing forward."
+ },
+ "hamSeat": {
+  "start": [
+   "M55 32L55 64",
+   "M55 64L85 65 85 98H99 M55 32L68 55 80 61",
+   "M55 64L91 79 131 98 136 89 M55 32L65 56 81 64",
+   [
+    55,
+    18
+   ]
+  ],
+  "hold": [
+   "M79 40L55 64",
+   "M55 64L85 65 85 98H99 M79 40L89 56 82 63",
+   "M55 64L91 79 131 98 136 89 M79 40L84 64 101 77",
+   [
+    90,
+    31
+   ]
+  ],
+  "zone": [
+   62,
+   69,
+   87,
+   79
+  ],
+  "support": "M22 71H70 M28 71V102H148 M65 71V102",
+  "note": "Keep the extended knee soft."
+ },
+ "quadSide": {
+  "start": [
+   "M35 69H75",
+   "M75 69L99 94 132 95 M35 69L28 93 19 77",
+   "M75 69L111 69 143 69 144 61 M35 69L58 61 81 59",
+   [
+    20,
+    69
+   ]
+  ],
+  "hold": [
+   "M35 69H75",
+   "M75 69L99 94 132 95 M35 69L28 93 19 77",
+   "M75 69L111 69 84 44 74 42 M35 69L59 48 84 44",
+   [
+    20,
+    69
+   ]
+  ],
+  "zone": [
+   80,
+   72,
+   106,
+   72
+  ],
+  "support": "M7 101H151 M7 81H30",
+  "note": "Keep the thighs aligned and avoid arching."
+ },
+ "hipStand": {
+  "start": [
+   "M69 32L69 60",
+   "M69 60L50 80 32 98H44",
+   "M69 60L88 78 105 98H117 M69 32L83 48 71 59",
+   [
+    69,
+    18
+   ]
+  ],
+  "hold": [
+   "M87 36L87 64",
+   "M87 64L59 81 32 98H44",
+   "M87 64L112 74 105 98H117 M87 36L101 52 89 63",
+   [
+    87,
+    22
+   ]
+  ],
+  "zone": [
+   88,
+   62,
+   78,
+   70
+  ],
+  "support": "M15 102H140",
+  "note": "Feel the front of the hip on the trailing side."
+ },
+ "gluteSeat": {
+  "start": [
+   "M67 31L67 65",
+   "M67 65L101 65 102 98H116",
+   "M67 65L54 43 98 60 108 57 M67 31L85 44 97 60",
+   [
+    67,
+    17
+   ]
+  ],
+  "hold": [
+   "M84 37L67 65",
+   "M67 65L101 65 102 98H116",
+   "M67 65L54 43 98 60 108 57 M84 37L102 45 98 60",
+   [
+    94,
+    25
+   ]
+  ],
+  "zone": [
+   64,
+   65,
+   58,
+   54
+  ],
+  "support": "M35 72H86 M40 72V102H136 M81 72V102",
+  "note": "Relax the raised knee. Avoid pressing it down."
+ },
+ "latSide": {
+  "start": [
+   "M80 53V94",
+   "M65 54L58 74 59 96",
+   "M95 54L100 29 101 7",
+   [
+    80,
+    36
+   ]
+  ],
+  "hold": [
+   "M66 54L80 94",
+   "M51 58L45 79 48 98",
+   "M81 49L72 23 48 10",
+   [
+    59,
+    38
+   ]
+  ],
+  "zone": [
+   83,
+   56,
+   89,
+   79
+  ],
+  "support": "",
+  "note": "Use a comfortable range and breathe normally.",
+  "wide": true
+ },
+ "wristDown": {
+  "start": [
+   "M35 37L35 91",
+   "M36 39L64 73 97 65",
+   "M36 37L76 37 116 37 142 37",
+   [
+    35,
+    20
+   ]
+  ],
+  "hold": [
+   "M35 37L35 91",
+   "M36 39L72 72 112 61",
+   "M36 37L76 37 116 37 108 62 M102 65L113 60",
+   [
+    35,
+    20
+   ]
+  ],
+  "zone": [
+   79,
+   34,
+   107,
+   34
+  ],
+  "support": "",
+  "note": "Use a comfortable range and breathe normally.",
+  "wide": false
+ },
+ "backDouble": {
+  "start": [
+   "M37 92L75 92",
+   "M75 92L110 61 138 97H148",
+   "M75 92L101 61 132 97H143 M37 92L58 96H82",
+   [
+    23,
+    92
+   ]
+  ],
+  "hold": [
+   "M37 92L75 92",
+   "M75 92L68 50 103 58 111 64 M38 92L46 64 66 54",
+   "M75 92L60 55 98 64 104 71 M37 92L42 64 60 53",
+   [
+    23,
+    92
+   ]
+  ],
+  "zone": [
+   56,
+   86,
+   72,
+   86
+  ],
+  "support": "M8 102H152",
+  "note": "Use a comfortable range and breathe normally.",
+  "wide": false
+ },
+ "innerStand": {
+  "start": [
+   "M80 34V62",
+   "M80 62L57 80 35 98H24",
+   "M80 62L103 80 125 98H136 M66 36L54 50 70 60 M94 36L106 50 90 60",
+   [
+    80,
+    18
+   ]
+  ],
+  "hold": [
+   "M105 41L94 69",
+   "M94 69L64 84 35 98H24",
+   "M94 69L125 73 125 98H136 M91 43L84 57 87 69 M119 43L131 58 114 66",
+   [
+    109,
+    25
+   ]
+  ],
+  "zone": [
+   88,
+   73,
+   67,
+   84
+  ],
+  "support": "",
+  "note": "Use a comfortable range and breathe normally.",
+  "wide": true
+ },
+ "tricepsFree": {
+  "start": [
+   "M80 55V99",
+   "M99 55L108 29 110 6",
+   "M61 55L46 76 41 99",
+   [
+    80,
+    37
+   ]
+  ],
+  "hold": [
+   "M80 55V99",
+   "M99 55L104 16 86 43",
+   "M61 55L46 76 41 99",
+   [
+    80,
+    37
+   ]
+  ],
+  "zone": [
+   100,
+   48,
+   103,
+   26
+  ],
+  "support": "",
+  "note": "Use a comfortable range and breathe normally.",
+  "wide": true
+ },
+ "shoulderFree": {
+  "start": [
+   "M80 35V91",
+   "M58 36L46 61 46 86",
+   "M102 36L126 46 148 50",
+   [
+    80,
+    18
+   ]
+  ],
+  "hold": [
+   "M80 35V91",
+   "M58 36L46 61 46 86",
+   "M102 36L74 46 36 49",
+   [
+    80,
+    18
+   ]
+  ],
+  "zone": [
+   102,
+   36,
+   93,
+   39
+  ],
+  "support": "",
+  "note": "Use a comfortable range and breathe normally.",
+  "wide": true
+ },
+ "bicepsFree": {
+  "start": [
+   "M78 32V93",
+   "M78 32L86 60 88 90",
+   "M78 32L75 60 74 90",
+   [
+    78,
+    17
+   ]
+  ],
+  "hold": [
+   "M78 32V93",
+   "M78 32L68 60 56 88",
+   "M78 32L60 57 44 81",
+   [
+    78,
+    17
+   ]
+  ],
+  "zone": [
+   76,
+   38,
+   64,
+   55
+  ],
+  "support": "",
+  "note": "Use a comfortable range and breathe normally.",
+  "wide": false
+ },
+ "coreStand": {
+  "start": [
+   "M80 54V94",
+   "M62 54L54 77 51 98",
+   "M98 54L106 77 109 98",
+   [
+    80,
+    37
+   ]
+  ],
+  "hold": [
+   "M80 54V94",
+   "M62 54L57 29 54 7",
+   "M98 54L103 29 106 7",
+   [
+    80,
+    37
+   ]
+  ],
+  "zone": [
+   80,
+   69,
+   80,
+   89
+  ],
+  "support": "",
+  "note": "Use a comfortable range and breathe normally.",
+  "wide": true
  }
 };
+const stretchVariants={"chest":["chest","pecLow","pecHigh","pecFloor"],"calf":["calf","soleus"],"ham":["ham","hamSeat"],"quad":["quad","quadSide"],"hip":["hip","hipStand"],"glute":["glute","gluteSeat"],"lat":["lat","latSide"],"forearm":["forearm","wristDown"],"back":["back","backDouble"],"adductor":["adductor","innerStand"],"triceps":["triceps","tricepsFree"],"shoulder":["shoulder","shoulderFree"],"biceps":["biceps","bicepsFree"],"core":["core","coreStand"]};
+function chosenStretch(k){
+ let options=stretchVariants[k]||[k],day=s.stretchChoices?.[today()]?.[k],fav=s.stretchPreferences?.[k];
+ return options.includes(day)?day:options.find(id=>s.stretchDone[today()+'-'+id])||(options.includes(fav)?fav:k==='chest'?'pecFloor':k)
+}
+function chooseStretch(k,pick){
+ if(!stretchVariants[k]?.includes(pick))return;
+ if(stretchVariants[k].includes(stretchClock?.key))stretchClock=null;
+ s.stretchChoices??={};s.stretchChoices[today()]={...s.stretchChoices[today()],[k]:pick};keepStretchOpen(pick);
+ let old=document.getElementById('stretchChoice-'+k)?.getBoundingClientRect().top;save();
+ let el=document.getElementById('stretchChoice-'+k);if(el&&Number.isFinite(old))window.scrollBy(0,el.getBoundingClientRect().top-old)
+}
+function preferStretch(base,k){
+ if(!stretchVariants[base]?.includes(k))return;
+ s.stretchPreferences??={};if(s.stretchPreferences[base]===k)delete s.stretchPreferences[base];else s.stretchPreferences[base]=k;
+ s.stretchChoices??={};s.stretchChoices[today()]={...s.stretchChoices[today()],[base]:k};save()
+}
+function stretchChoice(k){
+ let base=Object.keys(stretchVariants).find(b=>stretchVariants[b].includes(k));if(!base)return '';
+ let fav=s.stretchPreferences?.[base]===k;
+ return `<span class=stretch-switch><select class="stretchselect stretch-choice" id="stretchChoice-${base}" aria-label="Choose a stretch for ${esc(stretchDB[base].area)}" onchange="chooseStretch('${base}',this.value)">${stretchVariants[base].map(id=>`<option value="${id}" ${k===id?'selected':''}>${esc(stretchDB[id].name)}</option>`).join('')}</select><button class=stretch-fav title="Use this variation by default" aria-label="Use this variation by default" aria-pressed="${fav}" onclick="preferStretch('${base}','${k}')">${fav?'★':'☆'}</button></span>`
+}
 function stretchIllustration(k){
  const pose=stretchPoses[k],name=stretchDB[k].name;
  function panel(frame,label){
-  const [torso,far,near,[x,y]]=pose[frame],front=['shoulder','triceps','adductor'].includes(k);
+  const [torso,far,near,[x,y]]=pose[frame],front=pose.wide||['shoulder','triceps','adductor'].includes(k);
   const stroke=(d,color,width)=>d?'<path d="'+d+'" stroke="'+color+'" stroke-width="'+width+'" stroke-linecap="round" stroke-linejoin="round"/>':'';
-  const [tx,ty]=torso.slice(1).split(/[LQV]/)[0].split(' ').map(Number);
+  const [tx,ty]=torso.slice(1).split(/[LQVH]/)[0].split(' ').map(Number);
   const body='#d5d5d5',ink='#ededed',shadow='#969696';
-  let trunk=front?'<path fill="'+body+'" d="M60 '+(ty+1)+'q20 -8 40 0l-6 28 1 '+(k==='adductor'?10:15)+'h-30l1 -15Z"/>':stroke(torso,body,14);
+  let trunk=pose.wide?stroke(torso,body,23)+stroke('M'+(tx-15)+' '+(ty+1)+'h30',body,10):front?'<path fill="'+body+'" d="M60 '+(ty+1)+'q20 -8 40 0l-6 28 1 '+(k==='adductor'?10:15)+'h-30l1 -15Z"/>':stroke(torso,body,14);
   let [u,v,p,q]=pose.zone;
+  if(pose.top){
+   let hold=frame==='hold';
+   return `<div class=pose-panel><svg viewBox="0 0 160 110" role="img" aria-label="${esc(name+' · '+label+' · top view')}" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round">
+    ${stroke('M134 45V102','#646464',4)}
+    ${stroke(hold?'M60 39L39 26 24 40':'M56 59L36 66 27 81',shadow,8)}
+    ${stroke(hold?'M60 39L99 69':'M56 59H104',body,21)}
+    ${stroke(hold?'M99 69L132 59':'M104 59L132 59',ink,9)}
+    ${hold?stroke('M93 60L103 64','#ee5353',6):''}
+    <g transform="translate(${hold?'79 54':'80 59'}) rotate(${hold?37:0})"><circle r="13" fill="#eeeeee"/><path d="M-5 10L0 19 5 10Z" fill="#eeeeee"/></g>
+   </g></svg><span>${label}</span></div>`
+  }
   return `<div class=pose-panel><svg viewBox="0 0 160 110" role="img" aria-label="${esc(name+' · '+label)}" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
   ${stroke(pose.support,'#646464',1.8)}
   ${stroke(far,shadow,7)}
   ${stroke('M'+x+' '+y+'L'+tx+' '+ty,body,7)}
   ${trunk}
   <ellipse cx="${x}" cy="${y}" rx="7.5" ry="8.8" fill="${ink}"/>
-  ${stroke(near,'#262626',9)}${stroke(near,ink,6.6)}
+  ${stroke(near,ink,6.6)}
   ${frame==='hold'&&pose.zone.length?stroke('M'+u+' '+v+'L'+p+' '+q,'#ee5353',6):''}
   </g></svg><span>${label}</span></div>`
  }
@@ -2477,16 +3082,25 @@ function stashViewMode(){return stashRecipePicking||s.stashViewMode==='list'?'li
 function setStashViewMode(mode){let next=mode==='list'?'list':'group';if(stashRecipePicking){if(next==='list')return;stashRecipePicking=false;stashRecipeSelection.clear();stashBestRecipeIndex=-1;stashBestRecipeNotice=''}else if(stashViewMode()===next)return;s.stashViewMode=next;save()}
 function stashViewButtons(){let mode=stashViewMode();return `<div class=shop-view-switch role=group aria-label="Food Stash view"><button type=button class=infobutton aria-label="List view" title="List view" aria-pressed="${mode==='list'}" onclick="setStashViewMode('list')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden=true><path d="M8 5h12M8 12h12M8 19h12M4 5h.01M4 12h.01M4 19h.01"/></svg></button><button type=button class=infobutton aria-label="Grouped view" title="Grouped view" aria-pressed="${mode==='group'}" onclick="setStashViewMode('group')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden=true><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h10M7 17.5h10"/></svg></button></div>`}
 function stashView(){let items=s.stash.map((x,i)=>({x,i})).filter(({x})=>x.qty>.001),flat=stashViewMode()==='list';return `<div class="stash-screen ${stashRecipePicking?'stash-recipe-picking':''}"><section class=stash-inventory><div class=stashsummaryrow>${stashViewButtons()}<div class=stashcontrols><button id=stashInfoButton class=infobutton aria-label="Food Stash information" title="Food Stash information" aria-expanded="${stashInfoOpen}" onclick="toggleStashInfo()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg></button><div class=stashicons><button type=button class="infobutton stash-recipe-picker-icon" aria-label="Make food from stash" title="Make food from stash" aria-pressed="${stashRecipePicking}" onclick="toggleStashRecipePicker()" ${items.length?'':'disabled'}><svg aria-hidden=true viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="10" cy="11" rx="8" ry="3.5"/><path d="M2 11q2 6 8 6t8-6M20 3v6m-3-3h6"/></svg></button><button class=infobutton aria-label="Add ingredient" title="Add ingredient" onclick="openStashAdd()"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></button></div></div></div><div id=stashInfoPanel class=nutritioninfo ${stashInfoOpen?'':'hidden'}><p class=muted>At 33% remaining or less, Shop List automatically adds the amount needed to refill. Purchased items enter the stash once. Checking a planned meal as eaten deducts the available ingredients; unchecking restores that exact amount. Each colored bar shows the remaining amount relative to the stock just after the latest refill. Existing stock starts at 100% in this version. Quantity edits that increase stock start a new full bar. A unit uses its entered weight or volume for ingredient deductions; eggs use an estimated 50 g per piece. Liquid quantities use the app’s approximate 1 ml = 1 g convention. Check freshness separately. Ingredients are sorted by estimated perishability; the most perishable foods come first. Equal-priority items are sorted by remaining quantity. Grouped view ranks categories by their most perishable item; drag order breaks category ties. This is not an expiry date estimate.</p></div>${stashImportMessage?`<p class=receipt-notice role=status>${esc(stashImportMessage)}</p>`: ''}${missingStashNutrition(items)}${(flat?flatStashGroups(items):groupedStash(items)).map(group=>`<${flat?'div':'details'} class="stashgroup ${flat?'stash-flat-group':''}" data-group="${esc(group.name)}" ${flat?'':`data-stash-reorder ${stashOpenGroups.has(group.name)?'open':''} ontoggle="toggleStashGroup(this)"`}>${flat?'':`<summary ${stashDragAttrs('group',group.name)}>${foodIcon(stashCategoryIcons[group.name])}<span class=stashgrouplabel>${group.name}</span><small class=stashgroupcount>${group.items.length}</small><span class=stashgroupchevron aria-hidden=true>${chevron}</span></summary>`}${group.items.map(({x,i})=>stashRecipePicking?`<div class=stashitem><label class="stashrow stash-recipe-pick-row"><input type=checkbox aria-label="Include ${esc(displayFoodName(x.name))}" ${stashRecipeSelection.has(stockKey(x.name))?'checked':''} onchange="selectStashRecipeIngredient(${i},this.checked)"><span class=stashname>${foodLabel(x.name,null,false)}</span><small class=stash-recipe-qty>${stashDisplayValue(x)} ${stashMeasure(x)}</small><small class=stash-recipe-price>${ft((Number(x.price)||0)*x.qty)}</small></label>${stashMeter(x)}</div>`:`<div class=stashitem><div class=stashrow><span class=stashname title="${esc(displayFoodName(x.name))}">${foodLabel(x.name,x.qty,true,true)}</span><div class=stashamount><input aria-label="Available (${stashMeasure(x)}) — ${esc(displayFoodName(x.name))}" type=number inputmode=decimal min=0 step=any value="${stashDisplayValue(x)}" onchange="setStashQuantity(${i},this.value)"><span class=stashunit>${stashMeasure(x)}</span></div><div class=stashprice><input aria-label="Total remaining stock price for ${esc(displayFoodName(x.name))}" title="Total value of remaining quantity" type=number min=0 step=any inputmode=decimal value="${Math.round((Number(x.price)||0)*x.qty*100)/100}" onchange="setStashPrice(${i},this.value)"><small>Ft</small></div><button class=stashremove aria-label="Remove ${esc(displayFoodName(x.name))}" title="Remove ${esc(displayFoodName(x.name))}" onclick="s.stash.splice(${i},1);save()">×</button></div>${stashMeter(x)}</div>`).join('')}</${flat?'div':'details'}>`).join('')||'<p class=muted>No ingredients yet. Check purchased items in Shop List or tap + to add one.</p>'}</section>${stashRecipePicking?`<section class=stash-recipe-results id=inlineStashRecipeMatches>${inlineStashRecipeMatches()}</section>`:receiptHistoryView(true)+stashTotalsView()}</div>`}
-const stretchGroups={push:['chest','triceps'],pull:['lat','biceps','forearm'],legs:['quad','glute','calf'],hinge:['ham','glute'],core:['core','hip'],cardio:['calf','quad','hip'],full:['quad','chest','lat','glute','calf','hip'],back:['back'],shoulder:['shoulder'],calf:['calf'],forearm:['forearm'],hip:['hip'],none:[]};
+const stretchGroups={chest:['chest'],triceps:['triceps'],biceps:['biceps'],lat:['lat'],quad:['quad'],ham:['ham'],glute:['glute'],adductor:['adductor'],push:['chest','triceps'],pull:['lat','biceps','forearm'],legs:['quad','glute','calf'],hinge:['ham','glute'],core:['core','hip'],cardio:['calf','quad','hip'],full:['quad','chest','lat','glute','calf','hip'],back:['back'],shoulder:['shoulder'],calf:['calf'],forearm:['forearm'],hip:['hip'],none:[]};
 function normalizeExercise(v){return String(v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
 function classifyStretch(x){
  let focus=x.muscle||'auto',family=Number.isInteger(x.progressionFamily)?progressions[x.progressionFamily]:null;
  if(focus!=='auto'&&(!family||focus!==family.muscle))return stretchGroups[focus]||[];
  let name=normalizeExercise([x.name,x.variant].filter(Boolean).join(' ')).replace(/[-_]/g,' ');
  let rules=[
+ [/burpee|negyutemu/,['chest','quad','calf']],
+ [/mountain climber|hegymaszo/,['hip','shoulder','calf']],
+ [/chest fly|tarogatas/,['chest']],
+ [/reverse fly|face pull/,['shoulder']],
+ [/wrist extension|csuklofeszit/,['forearm']],
+ [/wall headstand|crow stand|wall handstand|kezallas tartas/,['shoulder','forearm']],
+ [/hanging.*(?:leg|knee|frog).*raise|fugges.*(?:labemel|terdemel)/,['hip','core','forearm']],
  [/handstand|kezallas|pike push|shoulder press|overhead press|vallbol/,['shoulder','triceps','forearm']],
  [/dead ?lift|felhuzas|good morning|merevlabas|romanian|hip hinge|\brdl\b/,['ham','glute']],
- [/bridge|hidazas|\bhid\b|hip thrust|csipoemel|farizom/,['glute','hip']],
+ [/glute bridge|hip thrust|short bridge|csipoemel|farizom/,['glute','hip']],
+ [/bridge|hidazas|\bhid\b/,['glute','shoulder','forearm']],
+ [/horizontal pull|horizontalis huzas/,['shoulder','lat','biceps']],
  [/pull ?up|chin ?up|huzodzkod|lat pull|lehuzas|vertical pull/,['lat','biceps','forearm']],
  [/\brows?\b|evez|horizontal pull/,['shoulder','lat','biceps']],
  [/push ?up|fekvotamasz|bench press|fekvenyom|tolodzkod|\bdips?\b/,['chest','triceps']],
@@ -2498,17 +3112,17 @@ function classifyStretch(x){
  [/plank|haspres|crunch|\bcore\b|hasizom/,['core']],
  [/cycling|bike|kerekpar|bicikl/,['quad','hip','glute']],
  [/\brun(?:ning)?\b|futas|jog|kocog|sprint/,['calf','quad','hip','ham']],
- [/walk|seta|jump|ugral/,['calf','quad']],
+ [/walk|seta/,['calf','hip']],[/jump|ugral|ugras/,['calf','quad']],
  [/hamstring|combhajlit|leg curl/,['ham']],[/leg extension|combfeszit/,['quad']],
  [/bicep|karhajlit/,['biceps']],[/tricep|karnyujt/,['triceps']],[/forearm|alkar|wrist|grip|dead hang|fugges/,['forearm']],
- [/mellizom|chest/,['chest']],[/shoulder|vallizom|lateral raise/,['shoulder']],[/spine training|gerinctorna|back extension|hatnyujtas/,['back']]
+ [/mellizom|chest/,['chest']],[/shoulder|vallizom|lateral raise/,['shoulder']],[/back extension|hiperhajlitas|hathajlitas/,['back','glute']],[/spine training|gerinctorna|hatnyujtas/,['back']]
  ];
  let match=rules.find(([re])=>re.test(name));return match?match[1]:family?stretchGroups[family.muscle]:null
 }
 function stretchPlan(d=weekday()){
  let routine=dayRoutine(d),done=d===weekday()?routine.filter(isCompleted):[],active=done.length?done:routine,unknownNames=[],reasons={},keys=[];
  for(let x of active){let matches=classifyStretch(x);if(!matches){unknownNames.push(x.name);continue}
- for(let k of matches){if(!reasons[k]){keys.push(k);reasons[k]=[]}if(!reasons[k].includes(x.name))reasons[k].push(x.name)}}
+ for(let base of matches){let k=chosenStretch(base);if(!reasons[k]){keys.push(k);reasons[k]=[]}if(!reasons[k].includes(x.name))reasons[k].push(x.name)}}
  return {keys,unknown:!!unknownNames.length,unknownNames,reasons,completed:!!done.length}
 }
 let stretchClock=null;
@@ -2521,11 +3135,11 @@ function stretchReset(){keepStretchOpen(stretchClock?.key);stretchClock=null;ren
 function stretchNextSide(k){keepStretchOpen(k);let item=stretchDB[k];if(!item)return;stretchClock={key:k,left:item.s,deadline:Date.now()+item.s*1000,side:2};render()}
 function stretchClockMarkup(k){let item=stretchDB[k],clock=stretchClock?.key===k?stretchClock:null,left=clock?stretchClockLeft():item.s;return `<div class=stretchclock><span class=readout id="stretchClock-${k}">${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}</span>${item.sides===2?`<small>Side ${clock?.side||1}/2</small>`:''}${clock?.deadline?`<button onclick="stretchPause()">Pause</button>`:`<button onclick="stretchStart('${k}')">${clock&&left>0?'Resume':'Start'}</button>`}${clock&&left===0&&item.sides===2&&clock.side===1?`<button onclick="stretchNextSide('${k}')">Next side</button>`:''}${clock?`<button onclick="stretchReset()">Reset</button>`:''}</div>`}
 setInterval(()=>{if(!stretchClock?.deadline)return;let left=stretchClockLeft(),element=$('stretchClock-'+stretchClock.key);if(element)element.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');if(left===0){stretchClock.left=0;stretchClock.deadline=0;if(tab==='Exercise'&&!exerciseSettings)render()}},250)
-function stretchItemMarkup(k,reasons=[]){let x=stretchDB[k],isMobility=trifectaKeys.includes(k);return `<div class=stretchitem><div class=row><input type=checkbox aria-label="Complete stretch" ${s.stretchDone[today()+'-'+k]?'checked':''} onchange="s.stretchDone[today()+'-${k}']=this.checked;keepStretchOpen('${k}');save()"><span class=stretchname>${x.name}</span><span class=stretchtime>${x.sides===2?'2 × ':isMobility?'2 × ':''}${x.s}s</span></div><small>${x.area}</small>${Array.isArray(reasons)&&reasons.length?`<div class=stretch-origin>${esc(reasons.join(" · "))}</div>`:""}<div class=stretchguide>${stretchIllustration(k)}<p>${x.how}</p></div>${stretchClockMarkup(k)}</div>`}
+function stretchItemMarkup(k,reasons=[]){let x=stretchDB[k],isMobility=trifectaKeys.includes(k);return `<div class=stretchitem><div class=row><input type=checkbox aria-label="Complete stretch" ${s.stretchDone[today()+'-'+k]?'checked':''} onchange="s.stretchDone[today()+'-${k}']=this.checked;keepStretchOpen('${k}');save()"><span class=stretchname>${stretchChoice(k)||x.name}</span><span class=stretchtime>${x.sides===2?'2 × ':isMobility?'2 × ':''}${x.s}s</span></div><small>${x.area}</small>${Array.isArray(reasons)&&reasons.length?`<div class=stretch-origin>${esc(reasons.join(" · "))}</div>`:""}<div class=stretchguide>${stretchIllustration(k)}<p>${x.how}</p></div>${stretchClockMarkup(k)}</div>`}
 function stretchView(plan=stretchPlan()){
  let note=plan.unknown?`<p class=stretchnote>Choose a stretch focus in Set routine for ${esc(plan.unknownNames.join(', '))}.</p>`:'';
  if(!plan.keys.length)return note||'<p class=muted>No stretches planned for this day.</p>';
- return `<p class=stretchnote>${plan.completed?'Based on checked exercises':'Preview for the planned workout'} · Red marks the stretch area. Cool down first. Breathe slowly, hold without bouncing and stop if painful.</p>${note}<div class=stretchlist>${plan.keys.map(k=>stretchItemMarkup(k,plan.reasons[k])).join('')}</div><a class=stretchnote href="https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20546848" target="_blank" rel="noopener">Mayo Clinic · Stretching guide ↗</a>`
+ return `<p class=stretchnote>${plan.completed?'Based on checked exercises':'Preview for the planned workout'} · Red marks the target. Choose a variation and star it to make it your default. Cool down first. Breathe slowly, hold without bouncing and stop if painful.</p>${note}<div class=stretchlist>${plan.keys.map(k=>stretchItemMarkup(k,plan.reasons[k])).join('')}</div><a class=stretchnote href="https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20546848" target="_blank" rel="noopener">Mayo Clinic · Stretching guide ↗</a>`
 }
 function trifectaView(){return `<p class=stretchnote>Beginner holds adapted from Paul Wade, <i>Convict Conditioning 2</i>, ch. 14–17. Prefer separate mobility/rest days, or practise when you feel fresh; not a mandatory cool-down. Keep every hold easy, rest between repeats, and stop before fatigue or pain. Shorter holds are fine.</p><div class=stretchlist>${trifectaKeys.map(stretchItemMarkup).join('')}</div>`}
 
