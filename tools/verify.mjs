@@ -464,6 +464,40 @@ async function runTests(cdp, url) {
   console.log('BENCHMARKS (ms):', JSON.stringify(bench));
   console.log('VIEW SWITCHES (ms):', JSON.stringify(timings));
 
+  // 3b. Home '+' opens grouped multi-select Food Stash picker (no Search food input)
+  await cdp.eval(`(() => {
+    go('Home');
+    document.querySelector('.quick-meal-add').click();
+  })()`);
+  await new Promise(r => setTimeout(r, 80));
+  const stashPickerCheck = await cdp.eval(`(() => {
+    const d = document.querySelector('#homeFoodPicker');
+    if (!d || !d.open) return { ok: false, reason: 'dialog closed' };
+    const hasSearch = !!d.querySelector('input[type=search]');
+    const boxes = [...d.querySelectorAll('input[type=checkbox]')];
+    if (boxes.length < 2) return { ok: false, reason: 'not enough stash items: ' + boxes.length };
+    boxes[0].click();
+    return { hasSearch, count: boxes.length, ok: !hasSearch && d.querySelector('#homeStashCommit').textContent.includes('1') };
+  })()`);
+  assert(stashPickerCheck.ok, 'Home stash picker check failed: ' + JSON.stringify(stashPickerCheck));
+  await cdp.eval(`(() => {
+    const boxes = [...document.querySelectorAll('#homeFoodPicker input[type=checkbox]')];
+    boxes[1].click();
+  })()`);
+  await new Promise(r => setTimeout(r, 60));
+  await cdp.shot('home-stash-picker-360');
+  const multiAddCheck = await cdp.eval(`(() => {
+    const before = (s.nutritionExtras[today()] || []).length;
+    document.querySelector('#homeStashCommit').click();
+    const after = (s.nutritionExtras[today()] || []).length;
+    const hasUndo = !!document.querySelector('#undoToast button');
+    if (hasUndo) document.querySelector('#undoToast button').click();
+    const afterUndo = (s.nutritionExtras[today()] || []).length;
+    return { before, after, afterUndo, hasUndo, ok: after === before + 2 && hasUndo && afterUndo === before };
+  })()`);
+  assert(multiAddCheck.ok, 'Multi-add + undo failed: ' + JSON.stringify(multiAddCheck));
+  console.log('HOME STASH MULTI-PICKER: PASS', JSON.stringify(multiAddCheck));
+
   // Verify zero console/page errors
   assert(errors.length === 0, 'Uncaught page errors: ' + errors.join('; '));
   console.log('ALL CHECKS PASSED WITH 0 ERRORS.');
