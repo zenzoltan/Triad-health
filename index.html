@@ -793,6 +793,18 @@ body:has(#undoToast) main{padding-bottom:calc(172px + env(safe-area-inset-bottom
 .stats-full[data-stat=nutrition] .statpanel section[data-stat=nutrition],.stats-full[data-stat=sleep] .statpanel section[data-stat=sleep],.stats-full[data-stat=exercise] .statpanel section[data-stat=exercise],.stats-full[data-stat=spending] .statpanel section[data-stat=spending]{display:block}
 .stats-full .statpanel section[data-stat]{margin:0 -16px 12px;padding:8px 12px 12px;border-left:1px solid var(--triad-424242);border-right:1px solid var(--triad-424242);border-bottom:1px solid var(--triad-424242);background:var(--triad-202020)}
 .stats-full .statpanel section[data-stat] .nutrition-toggles{margin-top:8px}
+
+ /* Statistics: one continuous frame with the period tabs integrated into its top edge */
+ .stats-full .statpanel{box-sizing:border-box;margin:4px 10px 10px;padding:0 12px calc(74px + env(safe-area-inset-bottom));border:1px solid var(--triad-424242);border-radius:14px;background:var(--triad-202020);overflow:hidden!important}
+ .stats-full .stats-period-tabs{margin:0 -12px;padding:0;display:flex;gap:0;border:0;border-bottom:1px solid var(--triad-424242);border-radius:13px 13px 0 0;overflow:hidden;background:var(--triad-202020)}
+ .stats-full .stats-period-tabs button{flex:1 1 0;min-width:0;min-height:42px;padding:8px 4px;margin:0;border:0;border-right:1px solid var(--triad-424242);border-radius:0;background:transparent;color:var(--triad-aaa);font-size:13px}
+ .stats-full .stats-period-tabs button:last-child{border-right:0}
+ .stats-full .stats-period-tabs button[aria-selected=true]{background:var(--triad-292929);color:var(--triad-f1f1f1);font-weight:600}
+ .stats-full .stats-period-tabs button[aria-selected=true]:after{display:none}
+ .stats-full .stats-period-date{margin:8px 0 6px}
+ .stats-full .statpanel section[data-stat]{margin:0 0 12px;padding:8px 0 12px;border:0;border-bottom:1px solid var(--triad-343434);border-radius:0;background:transparent}
+ .stats-full .stats-bottom-nav{margin:12px -12px calc(-1 * (74px + env(safe-area-inset-bottom)));border-top:1px solid var(--triad-343434)}
+
 </style><main><aside id=appUpdate class=app-update hidden role=status><span>Update available</span><button id=reloadApp class=compact>Reload app</button><button id=dismissUpdate class=compact aria-label="Dismiss update">×</button></aside><div id="app"></div></main><div id="bottomStack"><div id="foodDock"></div><nav id="nav"></nav></div><script>
 const defaults={sleep:8,quality:4,work:[],food:[],goal:115,cal:2800,budget:15000,people:1,times:[90,0,45,0,30,0,60],freeze:true,shop:[],plan:[],sessions:[],recipes:[{name:'Seed oatmeal',p:24,k:540,time:5,life:1,items:[['Oats',100,1],['Pumpkin seeds',20,5]]},{name:'Red lentil stew',p:28,k:520,time:30,life:3,items:[['Red lentils',100,1.5],['Carrots',100,.5],['Onion',50,.6]]},{name:'Chickpea stew',p:25,k:550,time:25,life:3,items:[['Chickpeas (dry)',100,1.4],['Tomatoes',150,1]]},{name:'Salmon with potatoes',p:36,k:550,time:25,life:2,items:[['Salmon',150,10],['Potatoes',250,.45],['Broccoli',150,1.5]]},{name:'Egg and lentil bowl',p:32,k:590,time:25,life:3,items:[['Eggs (g)',120,2.2],['Red lentils',80,1.5]]}]};let s,storedState;
 function storageFailure(message,raw){
