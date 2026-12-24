@@ -4210,13 +4210,19 @@ function toggleStatsNutrition(id,n){
 let statsExerciseSelected='';
 function statsExerciseBalance(rows,workouts){
  const available=new Map();
- for(let [,w] of workouts)for(let x of Object.values(w.items||{}))if(x?.done?.some(Boolean))available.set(x.name,x.unit||'reps');
+ // Show every exercise type the user has configured or recorded, not only
+ // exercises completed inside the currently selected Statistics period.
+ const addItems=items=>{for(let x of Object.values(items||{})){if(x?.name)available.set(x.name,x.unit||'reps')}};
+ for(let day of s.routine||[])addItems(day);
+ for(let w of Object.values(s.workoutOverrides||{}))addItems(w?.items);
+ for(let w of Object.values(s.workSessions||{}))addItems(w?.items);
+ for(let [,w] of workouts)addItems(w?.items);
  const options=[...available].sort((a,b)=>a[0].localeCompare(b[0]));
- if(!options.length){statsExerciseSelected='';return '<div class=nutrition-empty>No completed exercise data in this period.</div>'}
+ if(!options.length){statsExerciseSelected='';return '<div class=nutrition-empty>No exercise types configured or recorded yet.</div>'}
  if(!options.some(([name])=>name===statsExerciseSelected))statsExerciseSelected=options[0][0];
  const unit=available.get(statsExerciseSelected)||'reps';
  const series=pastSets(statsExerciseSelected,unit,shift(rows.at(-1)?.k||today(),1)).filter(x=>rows.some(r=>r.k===x.date)).reverse();
- const buttons=options.map(([name])=>'<button type=button class="nutrition-toggle '+(name===statsExerciseSelected?'active':'')+'" style="--nutrient-color:var(--exercise-accent)" aria-pressed="'+(name===statsExerciseSelected)+'" onclick="selectStatsExercise('+JSON.stringify(name).replace(/</g,'\\u003c')+','+Math.max(1,rows.length)+')">'+esc(name)+'</button>').join('');
+ const buttons=options.map(([name])=>'<button type=button class="nutrition-toggle '+(name===statsExerciseSelected?'active':'')+'" style="--nutrient-color:var(--exercise-accent)" aria-pressed="'+(name===statsExerciseSelected)+'" onclick="selectStatsExercise(&quot;'+esc(name)+'&quot;,'+Math.max(1,rows.length)+')">'+esc(name)+'</button>').join('');
  const total=series.reduce((n,x)=>n+(+x.total||0),0),best=series.reduce((a,x)=>!a||x.total>a.total?x:a,null);
  const insights=series.length?statInsights([{label:'Total '+statsExerciseSelected.toLowerCase(),value:Math.round(total).toLocaleString('en-GB')+' '+unit},{label:'Average per session',value:(total/series.length).toFixed(1)+' '+unit},{label:'Best session',value:best.total+' '+unit},{label:'Recorded sessions',value:series.length}]):'';
  return '<div class=nutrition-toggles>'+buttons+'</div>'+(series.length?statBars(series.map(a=>[a.date.slice(5),a.total]),unit):'<div class=nutrition-empty>No '+esc(statsExerciseSelected.toLowerCase())+' sessions in this period.</div>')+insights;
