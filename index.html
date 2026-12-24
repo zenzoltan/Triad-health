@@ -4164,7 +4164,7 @@ function statsNutritionBalance(rows){
   const last=points.at(-1),pct=last&&last.goals[m.id]>0?Math.round(value(last,m))+'%':'—';
   return '<div class="row"><span style="color:'+m.color+'">'+m.name+'</span><strong>'+pct+'</strong></div>';
  }).join('');
- return '<section data-stat=nutrition><h3>Nutrition · ideal intake</h3><div class="nutrition-toggles">'+buttons+'</div><div class=nutrition-balance-chart>'+(selected.length?svg:'<div class="nutrition-empty">Select one or more nutrients to display their lines.</div>')+'</div>'+(selected.length?'<div class="nutrition-legend">'+summaries+'</div>':'')+'<small>The dashed line marks 100% of the daily target. Each active button shows its nutrient in the matching line color.</small>'+(points.some(x=>x.partial)?'<small>Some food nutrition values are incomplete.</small>':'')+'</section>';
+ return '<section data-stat=nutrition><h3>Nutrition · ideal intake</h3><div class="nutrition-toggles">'+buttons+'</div><div class=nutrition-balance-chart>'+(selected.length?svg:'<div class="nutrition-empty">Select one or more nutrients to display their lines.</div>')+'</div>'+(selected.length?'<div class="nutrition-legend">'+summaries+'</div>':'')+'<small></small>'+(points.some(x=>x.partial)?'<small>Some food nutrition values are incomplete.</small>':'')+'</section>';
 }
 function toggleStatsNutrition(id,n){
  statsNutritionMetrics=statsNutritionMetrics.includes(id)?statsNutritionMetrics.filter(x=>x!==id):[...statsNutritionMetrics,id];
