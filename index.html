@@ -864,6 +864,20 @@ s.trainingEnergyMode=s.trainingEnergyMode||'average';
 s.trainingWeight=Number(s.trainingWeight)||0;
 s.routine.forEach((xs,d)=>xs.forEach((x,i)=>{if(!x.id)x.id='legacy-'+d+'-'+i;if(x.legacyIndex===undefined&&x.id.startsWith('legacy-'))x.legacyIndex=i}));
 
+/* Canonical exercise names keep Statistics and historical sessions consistent. */
+function canonicalExerciseName(value){
+ const name=String(value||'').trim(),key=name.toLowerCase().replace(/[_-]+/g,' ').replace(/\s+/g,' ');
+ const aliases={'abs training':'Leg raise','ab training':'Leg raise','leg raise':'Leg raise','spine training':'Bridge','bridge':'Bridge','squat':'Squats','squats':'Squats'};
+ return aliases[key]||name;
+}
+function normalizeExerciseItems(items){
+ for(const x of Object.values(items||{}))if(x&&typeof x==='object'&&x.name)x.name=canonicalExerciseName(x.name);
+}
+for(const xs of s.routine||[])normalizeExerciseItems(xs);
+for(const w of Object.values(s.workoutOverrides||{}))normalizeExerciseItems(w?.items);
+for(const w of Object.values(s.workSessions||{}))normalizeExerciseItems(w?.items);
+
+
 s.weeks=s.weeks||{};if(s.plan.length&&!Object.keys(s.weeks).length)s.weeks[monday(realToday())]={plan:s.plan,people:s.people,times:s.times,budget:s.budget,freeze:s.freeze};
 s.profile=s.profile||null;
 const today=()=>selectedDate, currentSleep=()=>s.sleepLog[today()], daily=()=>s.daily[today()]??weekMeals(today()), hours=x=>{if(!x?.bed||!x?.wake)return NaN;let h=(new Date(x.wake)-new Date(x.bed))/3600000;return h>0&&h<=24?h:NaN};
@@ -4150,7 +4164,7 @@ function priceDelta(x){let old=lastPaid(x.name),d=old?x.price/old-1:0;return !x.
 function adjustDelay(delta){changeQuickSleepPlan('delay',Math.min(1439,Math.max(0,quickSleepPlan().delay+delta)));render()}
 function workDay(){return (s.workSessions??={})[today()]??={items:{}}}
 function workItem(x){let w=workDay(),a=w.items[x.id];if(a?.name===x.name&&a.reps.length===Number(x.sets)){a.weights??=a.reps.map(()=>a.weight||0);return a;}return w.items[x.id]={name:x.name,unit:x.unit||'reps',weight:+x.addedKg||0,weights:Array.from({length:x.sets},()=>+x.addedKg||0),reps:Array.from({length:x.sets},()=>+x.reps),done:Array.from({length:x.sets},()=>!!isCompleted(x))}}
-function pastSets(name,unit,before=today()){let out=[];for(let date of Object.keys(s.workSessions||{}).sort().reverse()){if(date>=before)continue;for(let a of Object.values(s.workSessions[date]?.items||{})){if(a?.name!==name||a?.unit!==unit)continue;let values=(a.reps||[]).filter((_,i)=>a.done?.[i]);if(values.length)out.push({date,values,weight:a.weight,total:values.reduce((sum,v)=>sum+v,0)})}}return out}
+function pastSets(name,unit,before=today()){let grouped=new Map();for(let date of Object.keys(s.workSessions||{}).sort().reverse()){if(date>=before)continue;for(let a of Object.values(s.workSessions[date]?.items||{})){if(!a||canonicalExerciseName(a.name)!==canonicalExerciseName(name)||a.unit!==unit)continue;let values=(a.reps||[]).filter((_,i)=>a.done?.[i]);if(!values.length)continue;let row=grouped.get(date)||{date,values:[],weight:0,total:0};row.values.push(...values);row.weight=Math.max(row.weight,+a.weight||0);row.total+=values.reduce((sum,v)=>sum+v,0);grouped.set(date,row)}}return [...grouped.values()].sort((a,b)=>b.date.localeCompare(a.date))}
 function setControls(x,i){let a=s.workSessions?.[today()]?.items[x.id]?workItem(x):null,last=pastSets(x.name,x.unit||'reps')[0];return `<div class=set-buttons>${Array.from({length:x.sets},(_,j)=>`<button aria-label="Set ${j+1}" aria-pressed="${a?.done[j]??!!isCompleted(x)}" onclick="toggleSet(${i},${j})">${j+1}</button>`).join('')}${toolIcon('edit','Reps, time and load',`editSets(${i})`)}${a&&a.done.some(Boolean)?`<small>${a.reps.map((v,j)=>a.done[j]?v+((a.weights?.[j]||0)?" +"+a.weights[j]+"kg":""):"").filter(Boolean).join(" · ")} ${esc(a.unit)}</small>`:''}</div>${last?`<small class=muted>Last · ${last.values.join(' · ')} ${esc(x.unit||'reps')} · +${last.weight} kg</small>`:''}`}
 function editSets(i){let x=dayRoutine(weekday())[i],a=workItem(x);uiDialog(x.name,a.reps.map((v,j)=>`<div class=row><label>${j+1} · ${esc(a.unit)}<input type=number min=1 value="${v}" onchange="editSetValue(${i},${j},'reps',this.value)"></label><label>kg<input type=number min=0 step=any value="${a.weights[j]}" onchange="editSetValue(${i},${j},'weights',this.value)"></label></div>`).join('')+`<label class=row>Rest seconds<input type=number min=5 max=900 value="${a.restSeconds||s.restSeconds||90}" onchange="workItem(dayRoutine(weekday())[${i}]).restSeconds=Math.max(5,Math.min(900,+this.value||90));writeState()"></label>`)}
 
