@@ -1034,6 +1034,7 @@ function importedNutritionName(name){return importedNutritionAliases[importedNut
 function importedNutritionInfo(name){let n=importedNutritionName(name);return n?importedNutritionMeta[n]:null}
 const ingredientPrices={'Chicken breast':3200,'Wheat flour':450,'Breadcrumbs':1200,'White rice (dry)':900,'Sour cherry compote':2200,'Rice flour':1800,'Almond flour':6500,'Walnuts':4400,'Oat cream':2200,'Tapioca starch':1800,'Dates':4200,'Baking powder':3000,'Pizza dough':1600,'Venison sausage':12000,'Artichoke hearts':5000,'Vegan cheese':7000,'Red kidney beans (canned, drained)':1800,'Sweetcorn':1500,'Tomato sauce':1100,'Red onion':700,'Chili powder':20000,'Radish':1000,'Cucumber':1000,'Rye bread':1500,'Duck fat':4000,'Goose fat':4500,'Oats':900,'Pumpkin seeds':4500,'Red lentils':1500,'Carrots':450,'Onion':550,'Chickpeas (dry)':1400,'Tomatoes':1100,'Salmon':8500,'Potatoes':450,'Broccoli':1400,'Eggs (g)':2200,'Brown rice (dry)':950,'Whole wheat pasta (dry)':1200,'Whole grain bread':1050,'White beans (dry)':1400,'Green peas':1100,'Spinach':1400,'Bell pepper':1500,'Apple':650,'Orange':850,'Frozen berries':2900,'Almonds':4500,'Walnuts':4400,'Tahini':3500,'Fortified almond drink':850,'Avocado':2200,'Sardines (canned, drained)':4200,'Mackerel':3700,'Cabbage':450,'Buckwheat (dry)':1600,'Chia seeds':3400};
 Object.assign(ingredientPrices,{'Carp':3500,'Sweet paprika':10000,'Salt':200});
+Object.assign(ingredientPrices,{'Salami':7000,'Cheddar cheese':4500});
 const mealNames=['Breakfast','Lunch','Dinner'];
 function starter(name,slots,time,life,ingredients,method,saved=true){return {name,slots,time,life,items:ingredients.map(([n,g])=>[n,g,ingredientPrices[n]/1000]),method,saved,origin:'starter'}}
 const starters=[
@@ -1063,6 +1064,11 @@ if(!s.recipeV11){
  const schnitzel=starter('Breaded chicken with rice & sour cherry compote',[1,2],45,2,[['Chicken breast',180],['Wheat flour',15],['Eggs (g)',25],['Breadcrumbs',25],['Duck fat',12],['White rice (dry)',80],['Sour cherry compote',100]],'Rinse the rice and cook it in lightly salted water until tender. Pound the chicken breast to an even thickness. Coat it in flour, dip it in beaten egg, then cover with breadcrumbs. Fry in moderately hot duck fat until golden and fully cooked through, turning once; drain briefly. Serve with the cooked rice and sour cherry compote. Quantities are for one generous serving; frying-fat absorption is estimated at 12 g.');
  if(!s.recipes.some(r=>r.name===schnitzel.name))s.recipes.push(schnitzel);
  s.recipeV11=true;
+}
+if(!s.recipeV12){
+ const sandwich=starter('Salami & cheese sandwich',[0],5,1,[['Whole grain bread',80],['Salami',30],['Cheddar cheese',25]],'Layer the salami and cheddar cheese on the whole-grain bread. Quantities are an estimated one-sandwich portion; adjust them to the actual slices and product labels.');
+ if(!s.recipes.some(r=>r.name===sandwich.name))s.recipes.push(sandwich);
+ s.recipeV12=true;
 }
 if(!s.recipeV10){
  const cake=starter('Rice flour, almond & walnut cream cake',[0,1,2],55,3,[['Rice flour',160],['Almond flour',80],['Walnuts',100],['Oat cream',180],['Tapioca starch',35],['Dates',100],['Baking powder',8]],'Preheat the oven to 175°C. Soak the dates in a little warm water until soft, then blend them with the oat cream and walnuts into a smooth walnut cream. Mix the rice flour, almond flour, tapioca starch and baking powder. Fold the wet mixture into the dry ingredients until evenly combined. Transfer to a lined small cake tin and bake for 30–35 minutes, until set and a skewer comes out mostly clean. Cool completely before slicing. Makes about 8 slices.');
@@ -1133,6 +1139,11 @@ function generatePreferredWeek(snap){
  save();undoToast(snap,'Week updated')
 }
 
+// Generic USDA-style reference estimates per 100 g; exact values vary by brand and recipe.
+Object.assign(db,{
+'Salami':[22.6,1.6,33.7,12.5,16.5,2.1,0,10,1.4,20,280,2.5,0,0,1.5,.2,1.6,3],
+'Cheddar cheese':[24.9,1.3,33.1,21.1,9.4,.9,0,721,.68,28,98,3.1,265,0,.6,.7,1.1,18]
+});
 function genericNutritionReference(name){let imported=importedNutritionName(name);if(imported)return db[imported];if(isEgg(name))return db['Eggs (g)'];if(Object.hasOwn(db,name)&&Array.isArray(db[name]))return db[name];let key=String(name||'').trim().normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();if(/^(?:savoy cabbage(?: \(raw\))?|kelkaposzta(?: \(nyers\))?)$/.test(key))return db['Savoy cabbage'];if(/^(?:savoy cabbage \((?:cooked|steamed|boiled)\)|(?:cooked|steamed|boiled) savoy cabbage|(?:parolt|fott) kelkaposzta|kelkaposzta \((?:parolt|fott)\))$/.test(key))return db['Savoy cabbage (cooked)'];if(/^(?:kale(?: \(raw\))?|fodros kel|fodroskel)$/.test(key))return db.Kale;return Object.keys(db).find(n=>n.toLowerCase()===key)?db[Object.keys(db).find(n=>n.toLowerCase()===key)]:null}
 s.ingredientNutrition=s.ingredientNutrition&&typeof s.ingredientNutrition==='object'&&!Array.isArray(s.ingredientNutrition)?s.ingredientNutrition:{};
 function ingredientNutritionKey(name){return isEgg(name)?'eggs (g)':stockKey(name)}
