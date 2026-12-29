@@ -4423,7 +4423,7 @@ function workoutAction(){
   w.segmentStart=0;
   let following=nextWorkoutSet(w);
   if(following){w.phase='rest';w.rest=now+(a.restSeconds||s.restSeconds||90)*1000}
-  else {w.phase='done';w.rest=0;w.end=now;releaseWakeLock()}
+  else {w.phase='done';w.rest=0;w.end=now;exercisePanel='stretch';releaseWakeLock()}
   save();return
  }
  if(w.phase==='rest'&&w.rest>now)return;
@@ -4433,8 +4433,8 @@ function workoutAction(){
 function workClock(){
  let w=s.workSessions?.[today()]||{},now=Date.now(),next=nextWorkoutSet(w),working=w.phase==='work';
  let elapsed=working?Math.max(0,now-(w.segmentStart||now)):0;
- let action=w.phase==='work'?'Finish set':w.phase==='rest'&&w.rest>now?'Resting · '+elapsedLabel(w.rest-now):next?'Start workout':'Finish workout';
- return `<div class=worktimer>${w.start?`<strong id=elapsed>${elapsedLabel(elapsed)}</strong>`:''}${today()===realToday()?`<button id=workAction onclick="workoutAction()" ${w.phase==='rest'&&w.rest>now?'disabled':''}>${action}</button><label title="Keep screen awake"><input type=checkbox ${s.keepAwake?"checked":""} onchange="s.keepAwake=this.checked;writeState();if(this.checked)requestWorkoutWakeLock();else releaseWakeLock()"> Screen</label><label>Rest <input type=number min=5 max=900 value="${s.restSeconds||90}" onchange="s.restSeconds=Math.max(5,Math.min(900,+this.value||90));writeState();render()"> s</label>${w.phase==='rest'&&w.rest>now?`<strong id=restClock>${elapsedLabel(w.rest-now)}</strong>`:''}`:''}</div>`
+ let action=w.phase==='done'?'Workout complete':w.phase==='work'?'Finish set':w.phase==='rest'&&w.rest>now?'Resting · '+elapsedLabel(w.rest-now):next?'Start workout':'Workout complete';
+ return `<div class=worktimer>${w.start?`<strong id=elapsed>${elapsedLabel(elapsed)}</strong>`:''}${today()===realToday()?`<button id=workAction onclick="workoutAction()" ${w.phase==='done'||(w.phase==='rest'&&w.rest>now)?'disabled':''}>${action}</button><label title="Keep screen awake"><input type=checkbox ${s.keepAwake?"checked":""} onchange="s.keepAwake=this.checked;writeState();if(this.checked)requestWorkoutWakeLock();else releaseWakeLock()"> Screen</label><label>Rest <input type=number min=5 max=900 value="${s.restSeconds||90}" onchange="s.restSeconds=Math.max(5,Math.min(900,+this.value||90));writeState();render()"> s</label>${w.phase==='rest'&&w.rest>now?`<strong id=restClock>${elapsedLabel(w.rest-now)}</strong>`:''}`:''}</div>`
 }
 function sessionSwitch(){workoutAction()}
 function tickWorkout(){
