@@ -4702,24 +4702,24 @@ function toggleRecipeSave(i){let snap=JSON.stringify(s);s.recipes[i].saved=!s.re
 function scaleToStock(i){let r=s.recipes[i],req=quantitiesFor(r.items,1),mult=Math.min(...req.filter(x=>x.qty>0).map(x=>stockAmount(x.name)/x.qty));if(!Number.isFinite(mult)||mult<=0)return alert('Some ingredients are unavailable.');recipeBatchCounts.set(i,Math.min(100,Math.floor(mult*1000)/1000));recipeIngredientsOpen.set(r.variationGroup||'recipe-'+i,true);render()}
 function setFoodSensitivity(key,on){if(!['dairy','soy','sulfites','sulfurFoods','pork','gluten','sugar'].includes(key))return;s.foodSensitivities??={};s.foodSensitivities[key]=!!on;save()}
 function sensitivityMatches(name,key){
- const n=String(name||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
- const sulfurVegetables=/\\b(onion|garlic|leek|shallot|chive|broccoli|broccolini|cauliflower|cabbage|kaposzta|kelkaposzta|brussels sprouts|brussels|kale|curly kale|bok choy|pak choi)\\b/;
- const sulfiteSources=/\\b(sulfite|sulphite|sulfur dioxide|sulphur dioxide|metabisulfite|metabisulphite|e220|e221|e222|e223|e224|e225|e226|e227|e228)\\b/;
+ const n=String(name||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+ const sulfurVegetables=/\b(onion|garlic|leek|shallot|chive|broccoli|broccolini|cauliflower|cabbage|kaposzta|kelkaposzta|brussels sprouts|brussels|kale|curly kale|bok choy|pak choi)\b/;
+ const sulfiteSources=/\b(sulfite|sulphite|sulfur dioxide|sulphur dioxide|metabisulfite|metabisulphite|e220|e221|e222|e223|e224|e225|e226|e227|e228)\b/;
  const patterns={
-  dairy:/\\b(milk|dairy|cheese|cheddar|mozzarella|butter|cream|yogurt|yoghurt|kefir|whey|casein|curd|sour cream|milk powder|lactose)\\b/,
-  soy:/\\b(soy|soya|tofu|tempeh|edamame|miso|soy sauce|soya sauce|soybean)\\b/,
+  dairy:/\b(milk|dairy|cheese|cheddar|mozzarella|butter|cream|yogurt|yoghurt|kefir|whey|casein|curd|sour cream|milk powder|lactose)\b/,
+  soy:/\b(soy|soya|tofu|tempeh|edamame|miso|soy sauce|soya sauce|soybean)\b/,
   sulfurFoods:sulfurVegetables,
   sulfites:new RegExp(sulfiteSources.source.slice(2,-2)+'|'+sulfurVegetables.source.slice(2,-2)),
-  pork:/\\b(pork|ham|bacon|prosciutto|pancetta|lard|pork fat|pork sausage)\\b/,
-  gluten:/\\b(wheat|barley|rye|spelt|durum|semolina|bulgur|couscous|breadcrumb|breadcrumbs|bread|pasta|seitan|malt)\\b/,
-  sugar:/\\b(sugar|sucrose|glucose syrup|corn syrup|fructose|dextrose|maltose|molasses|honey|maple syrup|agave syrup|cane syrup)\\b/
+  pork:/\b(pork|ham|bacon|prosciutto|pancetta|lard|pork fat|pork sausage)\b/,
+  gluten:/\b(wheat|barley|rye|spelt|durum|semolina|bulgur|couscous|breadcrumb|breadcrumbs|bread|pasta|seitan|malt)\b/,
+  sugar:/\b(sugar|sucrose|glucose syrup|corn syrup|fructose|dextrose|maltose|molasses|honey|maple syrup|agave syrup|cane syrup)\b/
  };
  return patterns[key]?.test(n)||false
 }
 function excludedFood(name){
- const n=String(name||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+ const n=String(name||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
  let exclude=(s.excludedFoods||'').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean);
- return exclude.some(x=>n.includes(x.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()))||Object.entries(s.foodSensitivities||{}).some(([key,on])=>on&&sensitivityMatches(n,key))
+ return exclude.some(x=>n.includes(x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()))||Object.entries(s.foodSensitivities||{}).some(([key,on])=>on&&sensitivityMatches(n,key))
 }
 function allowedRecipe(r){
  if(!r||!Array.isArray(r.items))return false;
