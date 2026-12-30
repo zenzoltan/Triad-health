@@ -4702,20 +4702,30 @@ function toggleRecipeSave(i){let snap=JSON.stringify(s);s.recipes[i].saved=!s.re
 function scaleToStock(i){let r=s.recipes[i],req=quantitiesFor(r.items,1),mult=Math.min(...req.filter(x=>x.qty>0).map(x=>stockAmount(x.name)/x.qty));if(!Number.isFinite(mult)||mult<=0)return alert('Some ingredients are unavailable.');recipeBatchCounts.set(i,Math.min(100,Math.floor(mult*1000)/1000));recipeIngredientsOpen.set(r.variationGroup||'recipe-'+i,true);render()}
 function setFoodSensitivity(key,on){if(!['dairy','soy','sulfites','sulfurFoods','pork','gluten','sugar'].includes(key))return;s.foodSensitivities??={};s.foodSensitivities[key]=!!on;save()}
 function sensitivityMatches(name,key){
- let n=String(name||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+ const n=String(name||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+ const sulfurVegetables=/\\b(onion|garlic|leek|shallot|chive|broccoli|broccolini|cauliflower|cabbage|kaposzta|kelkaposzta|brussels sprouts|brussels|kale|curly kale|bok choy|pak choi)\\b/;
+ const sulfiteSources=/\\b(sulfite|sulphite|sulfur dioxide|sulphur dioxide|metabisulfite|metabisulphite|e220|e221|e222|e223|e224|e225|e226|e227|e228)\\b/;
  const patterns={
-  dairy:/\b(milk|dairy|cheese|cheddar|mozzarella|butter|cream|yogurt|yoghurt|kefir|whey|casein|curd|sour cream|milk powder|lactose)\b/,
-  soy:/\b(soy|soya|tofu|tempeh|edamame|miso|soy sauce|soya sauce|soybean)\b/,
-  sulfurFoods:/\b(onion|garlic|leek|shallot|chive|broccoli|broccolini|cauliflower|cabbage|red cabbage|green cabbage|savoy cabbage|brussels sprouts|brussels|kale|curly kale|bok choy|pak choi)\b/,
-  sulfites:/\b(sulfite|sulphite|sulfur dioxide|sulphur dioxide|metabisulfite|metabisulphite|e220|e221|e222|e223|e224|e225|e226|e227|e228)\b/,
-  pork:/\b(pork|ham|bacon|prosciutto|pancetta|lard|pork fat|pork sausage)\b/,
-  gluten:/\b(wheat|barley|rye|spelt|durum|semolina|bulgur|couscous|breadcrumb|breadcrumbs|bread|pasta|seitan|malt)\b/,
-  sugar:/\b(sugar|sucrose|glucose syrup|corn syrup|fructose|dextrose|maltose|molasses|honey|maple syrup|agave syrup|cane syrup)\b/
+  dairy:/\\b(milk|dairy|cheese|cheddar|mozzarella|butter|cream|yogurt|yoghurt|kefir|whey|casein|curd|sour cream|milk powder|lactose)\\b/,
+  soy:/\\b(soy|soya|tofu|tempeh|edamame|miso|soy sauce|soya sauce|soybean)\\b/,
+  sulfurFoods:sulfurVegetables,
+  sulfites:new RegExp(sulfiteSources.source.slice(2,-2)+'|'+sulfurVegetables.source.slice(2,-2)),
+  pork:/\\b(pork|ham|bacon|prosciutto|pancetta|lard|pork fat|pork sausage)\\b/,
+  gluten:/\\b(wheat|barley|rye|spelt|durum|semolina|bulgur|couscous|breadcrumb|breadcrumbs|bread|pasta|seitan|malt)\\b/,
+  sugar:/\\b(sugar|sucrose|glucose syrup|corn syrup|fructose|dextrose|maltose|molasses|honey|maple syrup|agave syrup|cane syrup)\\b/
  };
  return patterns[key]?.test(n)||false
 }
-function excludedFood(name){let exclude=(s.excludedFoods||'').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean);return exclude.some(x=>String(name).toLowerCase().includes(x))||Object.entries(s.foodSensitivities||{}).some(([key,on])=>on&&sensitivityMatches(name,key))}
-function allowedRecipe(r){return !!r?.items&&!r.items.some(([name])=>excludedFood(name))}
+function excludedFood(name){
+ const n=String(name||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+ let exclude=(s.excludedFoods||'').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean);
+ return exclude.some(x=>n.includes(x.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()))||Object.entries(s.foodSensitivities||{}).some(([key,on])=>on&&sensitivityMatches(n,key))
+}
+function allowedRecipe(r){
+ if(!r||!Array.isArray(r.items))return false;
+ if(excludedFood(r.name))return false;
+ return !r.items.some(item=>!Array.isArray(item)||excludedFood(item[0]))
+}
 function profileKeys(){return 'sleep quality work food goal cal people times freeze plan sessions bedtime bedtimeReminderEnabled bedtimeReminderLast breakfastDelayMinutes completed daily fatGoal4 fatGoal5 foldedHome homeCardOrder logs mealPlanTimes mealPreferences menuTargets nightPlans nutritionExtras profile progressionLevels progressionLog routine skipWake sleepDelay sleepLog sleepTargetMinutes stashMode stretchChoices stretchDone stretchPreferences targetWakeTime trainingDays trainingEnergyMode trainingWeight wakeCutoff weeks workSessions workoutOverrides restSeconds excludedFoods foodSensitivities autoStretch'.split(' ')}
 function profileSwitchUI(){let names=s.profileNames||{main:'Me'},id=s.activeProfile||'main';s.foodSensitivities=s.foodSensitivities&&typeof s.foodSensitivities==='object'?s.foodSensitivities:{};let options=[['dairy','Milk and dairy','milk'],['soy','Soy','bean'],['sulfites','Sulfur dioxide / sulfites','bottle'],['sulfurFoods','High-sulfur vegetables','cabbage'],['pork','Pork','meat'],['gluten','Gluten','bread'],['sugar','Added sugar','jar']];return `<section class=generalsettings><details class=settings-category><summary>Profiles</summary><div class=row><select aria-label="Profile" onchange="switchProfile(this.value)">${Object.entries(names).map(([k,v])=>`<option value="${esc(k)}" ${id===k?'selected':''}>${esc(v)}</option>`).join('')}</select>${toolIcon('add','New profile','newProfile()')}</div></details></section><section class=generalsettings><details class=settings-category><summary>Food sensitivities</summary><p class=muted>Choose ingredients to exclude. New recipe suggestions and meal plans will avoid recipes containing these ingredients.</p>${options.map(([key,label,icon])=>`<label class="row sectiontoggle"><span class="sensitivity-label">${foodIcon(icon)}<span>${label}</span></span><input type=checkbox aria-label="${label}" ${s.foodSensitivities[key]?'checked':''} onchange="setFoodSensitivity('${key}',this.checked)"></label>`).join('')}<label class=profile-exclude>Other excluded ingredients<input placeholder="Comma-separated ingredients" value="${esc(s.excludedFoods||'')}" onchange="s.excludedFoods=this.value;save()"></label><small>Check product labels for traces and undeclared ingredients. Recipe filtering depends on the ingredient names recorded in each recipe.</small></details></section>`}
 function newProfile(){let name=prompt('Profile name','');if(!name?.trim())return;s.profileNames??={main:'Me'};let id=lotId();s.profileNames[id]=name.trim();switchProfile(id)}
