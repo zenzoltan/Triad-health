@@ -4674,7 +4674,7 @@ function completeDay(keepPlanned=true){
    next.push({arr:rows,a,k,req,score});
   }
   if(!next.length){s.recipes.length=originalRecipeCount;planNotice='No feasible recipe for '+mealNames[slot]+'. Existing plan kept.';save();return}
-  beam=next.sort((a,b)=>a.score-b.score).slice(0,900);
+  beam=next.sort((a,b)=>a.score-b.score).slice(0,350);
  }
  complete=beam.filter(b=>planMeetsReferences(b.a,b.k,t)).sort((a,b)=>a.score-b.score);
  if(!complete.length){
